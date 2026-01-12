@@ -3403,6 +3403,15 @@ pub const MCO2I2SEnableList = enum {
     true,
     false,
 };
+pub const EnableCSSLSEList = enum {
+    true,
+    false,
+};
+pub const RTCClockSelectionList = enum {
+    RCC_RTCCLKSOURCE_HSE_DIV,
+    RCC_RTCCLKSOURCE_LSE,
+    RCC_RTCCLKSOURCE_LSI,
+};
 pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
     return struct {
         pub const Flags = struct {
@@ -3510,6 +3519,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         };
         //optional extra configurations
         pub const ExtraConfig = struct {
+            EnableCSSLSE: ?EnableCSSLSEList = null,
             RCC_TIM_G1_PRescaler_Selection: ?RCC_TIM_G1_PRescaler_SelectionList = null,
             RCC_TIM_G2_PRescaler_Selection: ?RCC_TIM_G2_PRescaler_SelectionList = null,
             VDD_VALUE: ?f32 = null,
@@ -4415,6 +4425,299 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             EnableHSEDSI: bool = false,
             EnableLSERTC: bool = false,
             MCO2I2SEnable: bool = false,
+            EnableCSSLSE: bool = false,
+            HSEOSCEnable: bool = false, //clock node enable flag
+            LSEOSCEnable: bool = false, //clock node enable flag
+            I2S_CKINEnable: bool = false, //clock node enable flag
+            XBAR7Enable: bool = false, //clock node enable flag
+            XBAR7PredivEnable: bool = false, //clock node enable flag
+            XBAR7FindivEnable: bool = false, //clock node enable flag
+            XBAR7OutputEnable: bool = false, //clock node enable flag
+            XBAR8Enable: bool = false, //clock node enable flag
+            XBAR8PredivEnable: bool = false, //clock node enable flag
+            XBAR8FindivEnable: bool = false, //clock node enable flag
+            XBAR8OutputEnable: bool = false, //clock node enable flag
+            XBAR9Enable: bool = false, //clock node enable flag
+            XBAR9PredivEnable: bool = false, //clock node enable flag
+            XBAR9FindivEnable: bool = false, //clock node enable flag
+            XBAR9OutputEnable: bool = false, //clock node enable flag
+            XBAR10Enable: bool = false, //clock node enable flag
+            XBAR10PredivEnable: bool = false, //clock node enable flag
+            XBAR10FindivEnable: bool = false, //clock node enable flag
+            XBAR10OutputEnable: bool = false, //clock node enable flag
+            XBAR11Enable: bool = false, //clock node enable flag
+            XBAR11PredivEnable: bool = false, //clock node enable flag
+            XBAR11FindivEnable: bool = false, //clock node enable flag
+            XBAR11OutputEnable: bool = false, //clock node enable flag
+            XBAR12Enable: bool = false, //clock node enable flag
+            XBAR12PredivEnable: bool = false, //clock node enable flag
+            XBAR12FindivEnable: bool = false, //clock node enable flag
+            XBAR12OutputEnable: bool = false, //clock node enable flag
+            XBAR13Enable: bool = false, //clock node enable flag
+            XBAR13PredivEnable: bool = false, //clock node enable flag
+            XBAR13FindivEnable: bool = false, //clock node enable flag
+            XBAR13OutputEnable: bool = false, //clock node enable flag
+            XBAR14Enable: bool = false, //clock node enable flag
+            XBAR14PredivEnable: bool = false, //clock node enable flag
+            XBAR14FindivEnable: bool = false, //clock node enable flag
+            XBAR14OutputEnable: bool = false, //clock node enable flag
+            XBAR15Enable: bool = false, //clock node enable flag
+            XBAR15PredivEnable: bool = false, //clock node enable flag
+            XBAR15FindivEnable: bool = false, //clock node enable flag
+            XBAR15OutputEnable: bool = false, //clock node enable flag
+            XBAR16Enable: bool = false, //clock node enable flag
+            XBAR16PredivEnable: bool = false, //clock node enable flag
+            XBAR16FindivEnable: bool = false, //clock node enable flag
+            XBAR16OutputEnable: bool = false, //clock node enable flag
+            XBAR17Enable: bool = false, //clock node enable flag
+            XBAR17PredivEnable: bool = false, //clock node enable flag
+            XBAR17FindivEnable: bool = false, //clock node enable flag
+            XBAR17OutputEnable: bool = false, //clock node enable flag
+            XBAR18Enable: bool = false, //clock node enable flag
+            XBAR18PredivEnable: bool = false, //clock node enable flag
+            XBAR18FindivEnable: bool = false, //clock node enable flag
+            XBAR18OutputEnable: bool = false, //clock node enable flag
+            XBAR19Enable: bool = false, //clock node enable flag
+            XBAR19PredivEnable: bool = false, //clock node enable flag
+            XBAR19FindivEnable: bool = false, //clock node enable flag
+            XBAR19OutputEnable: bool = false, //clock node enable flag
+            XBAR20Enable: bool = false, //clock node enable flag
+            XBAR20PredivEnable: bool = false, //clock node enable flag
+            XBAR20FindivEnable: bool = false, //clock node enable flag
+            XBAR20OutputEnable: bool = false, //clock node enable flag
+            XBAR21Enable: bool = false, //clock node enable flag
+            XBAR21PredivEnable: bool = false, //clock node enable flag
+            XBAR21FindivEnable: bool = false, //clock node enable flag
+            XBAR21OutputEnable: bool = false, //clock node enable flag
+            XBAR22Enable: bool = false, //clock node enable flag
+            XBAR22PredivEnable: bool = false, //clock node enable flag
+            XBAR22FindivEnable: bool = false, //clock node enable flag
+            XBAR22OutputEnable: bool = false, //clock node enable flag
+            XBAR23Enable: bool = false, //clock node enable flag
+            XBAR23PredivEnable: bool = false, //clock node enable flag
+            XBAR23FindivEnable: bool = false, //clock node enable flag
+            XBAR23OutputEnable: bool = false, //clock node enable flag
+            XBAR24Enable: bool = false, //clock node enable flag
+            XBAR24PredivEnable: bool = false, //clock node enable flag
+            XBAR24FindivEnable: bool = false, //clock node enable flag
+            XBAR24OutputEnable: bool = false, //clock node enable flag
+            XBAR25Enable: bool = false, //clock node enable flag
+            XBAR25PredivEnable: bool = false, //clock node enable flag
+            XBAR25FindivEnable: bool = false, //clock node enable flag
+            XBAR25OutputEnable: bool = false, //clock node enable flag
+            XBAR26Enable: bool = false, //clock node enable flag
+            XBAR26PredivEnable: bool = false, //clock node enable flag
+            XBAR26FindivEnable: bool = false, //clock node enable flag
+            XBAR26OutputEnable: bool = false, //clock node enable flag
+            XBAR27Enable: bool = false, //clock node enable flag
+            XBAR27PredivEnable: bool = false, //clock node enable flag
+            XBAR27FindivEnable: bool = false, //clock node enable flag
+            XBAR27OutputEnable: bool = false, //clock node enable flag
+            XBAR28Enable: bool = false, //clock node enable flag
+            XBAR28PredivEnable: bool = false, //clock node enable flag
+            XBAR28FindivEnable: bool = false, //clock node enable flag
+            XBAR28OutputEnable: bool = false, //clock node enable flag
+            XBAR29Enable: bool = false, //clock node enable flag
+            XBAR29PredivEnable: bool = false, //clock node enable flag
+            XBAR29FindivEnable: bool = false, //clock node enable flag
+            XBAR29OutputEnable: bool = false, //clock node enable flag
+            XBAR30Enable: bool = false, //clock node enable flag
+            XBAR30PredivEnable: bool = false, //clock node enable flag
+            XBAR30FindivEnable: bool = false, //clock node enable flag
+            XBAR30OutputEnable: bool = false, //clock node enable flag
+            XBAR31Enable: bool = false, //clock node enable flag
+            XBAR31PredivEnable: bool = false, //clock node enable flag
+            XBAR31FindivEnable: bool = false, //clock node enable flag
+            XBAR31OutputEnable: bool = false, //clock node enable flag
+            XBAR32Enable: bool = false, //clock node enable flag
+            XBAR32PredivEnable: bool = false, //clock node enable flag
+            XBAR32FindivEnable: bool = false, //clock node enable flag
+            XBAR32OutputEnable: bool = false, //clock node enable flag
+            XBAR34Enable: bool = false, //clock node enable flag
+            XBAR34PredivEnable: bool = false, //clock node enable flag
+            XBAR34FindivEnable: bool = false, //clock node enable flag
+            XBAR34OutputEnable: bool = false, //clock node enable flag
+            XBAR35Enable: bool = false, //clock node enable flag
+            XBAR35PredivEnable: bool = false, //clock node enable flag
+            XBAR35FindivEnable: bool = false, //clock node enable flag
+            XBAR35OutputEnable: bool = false, //clock node enable flag
+            XBAR36Enable: bool = false, //clock node enable flag
+            XBAR36PredivEnable: bool = false, //clock node enable flag
+            XBAR36FindivEnable: bool = false, //clock node enable flag
+            XBAR36OutputEnable: bool = false, //clock node enable flag
+            XBAR37Enable: bool = false, //clock node enable flag
+            XBAR37PredivEnable: bool = false, //clock node enable flag
+            XBAR37FindivEnable: bool = false, //clock node enable flag
+            XBAR37OutputEnable: bool = false, //clock node enable flag
+            XBAR38Enable: bool = false, //clock node enable flag
+            XBAR38PredivEnable: bool = false, //clock node enable flag
+            XBAR38FindivEnable: bool = false, //clock node enable flag
+            XBAR38OutputEnable: bool = false, //clock node enable flag
+            XBAR39Enable: bool = false, //clock node enable flag
+            XBAR39PredivEnable: bool = false, //clock node enable flag
+            XBAR39FindivEnable: bool = false, //clock node enable flag
+            XBAR39OutputEnable: bool = false, //clock node enable flag
+            XBAR40Enable: bool = false, //clock node enable flag
+            XBAR40PredivEnable: bool = false, //clock node enable flag
+            XBAR40FindivEnable: bool = false, //clock node enable flag
+            XBAR40OutputEnable: bool = false, //clock node enable flag
+            XBAR41Enable: bool = false, //clock node enable flag
+            XBAR41PredivEnable: bool = false, //clock node enable flag
+            XBAR41FindivEnable: bool = false, //clock node enable flag
+            XBAR41OutputEnable: bool = false, //clock node enable flag
+            XBAR42Enable: bool = false, //clock node enable flag
+            XBAR42PredivEnable: bool = false, //clock node enable flag
+            XBAR42FindivEnable: bool = false, //clock node enable flag
+            XBAR42OutputEnable: bool = false, //clock node enable flag
+            XBAR46Enable: bool = false, //clock node enable flag
+            XBAR46PredivEnable: bool = false, //clock node enable flag
+            XBAR46FindivEnable: bool = false, //clock node enable flag
+            XBAR46OutputEnable: bool = false, //clock node enable flag
+            XBAR47Enable: bool = false, //clock node enable flag
+            XBAR47PredivEnable: bool = false, //clock node enable flag
+            XBAR47FindivEnable: bool = false, //clock node enable flag
+            XBAR47OutputEnable: bool = false, //clock node enable flag
+            XBAR48Enable: bool = false, //clock node enable flag
+            XBAR48PredivEnable: bool = false, //clock node enable flag
+            XBAR48FindivEnable: bool = false, //clock node enable flag
+            XBAR48OutputEnable: bool = false, //clock node enable flag
+            XBAR49Enable: bool = false, //clock node enable flag
+            XBAR49PredivEnable: bool = false, //clock node enable flag
+            XBAR49FindivEnable: bool = false, //clock node enable flag
+            XBAR49OutputEnable: bool = false, //clock node enable flag
+            XBAR50Enable: bool = false, //clock node enable flag
+            XBAR50PredivEnable: bool = false, //clock node enable flag
+            XBAR50FindivEnable: bool = false, //clock node enable flag
+            XBAR50OutputEnable: bool = false, //clock node enable flag
+            XBAR51Enable: bool = false, //clock node enable flag
+            XBAR51PredivEnable: bool = false, //clock node enable flag
+            XBAR51FindivEnable: bool = false, //clock node enable flag
+            XBAR51OutputEnable: bool = false, //clock node enable flag
+            XBAR52Enable: bool = false, //clock node enable flag
+            XBAR52PredivEnable: bool = false, //clock node enable flag
+            XBAR52FindivEnable: bool = false, //clock node enable flag
+            XBAR52OutputEnable: bool = false, //clock node enable flag
+            XBAR53Enable: bool = false, //clock node enable flag
+            XBAR53PredivEnable: bool = false, //clock node enable flag
+            XBAR53FindivEnable: bool = false, //clock node enable flag
+            XBAR53OutputEnable: bool = false, //clock node enable flag
+            XBAR54Enable: bool = false, //clock node enable flag
+            XBAR54PredivEnable: bool = false, //clock node enable flag
+            XBAR54FindivEnable: bool = false, //clock node enable flag
+            XBAR54OutputEnable: bool = false, //clock node enable flag
+            XBAR55Enable: bool = false, //clock node enable flag
+            XBAR55PredivEnable: bool = false, //clock node enable flag
+            XBAR55FindivEnable: bool = false, //clock node enable flag
+            XBAR55OutputEnable: bool = false, //clock node enable flag
+            XBAR56Enable: bool = false, //clock node enable flag
+            XBAR56PredivEnable: bool = false, //clock node enable flag
+            XBAR56FindivEnable: bool = false, //clock node enable flag
+            XBAR56OutputEnable: bool = false, //clock node enable flag
+            XBAR57Enable: bool = false, //clock node enable flag
+            XBAR57PredivEnable: bool = false, //clock node enable flag
+            XBAR57FindivEnable: bool = false, //clock node enable flag
+            XBAR57OutputEnable: bool = false, //clock node enable flag
+            XBAR58Enable: bool = false, //clock node enable flag
+            XBAR58PredivEnable: bool = false, //clock node enable flag
+            XBAR58FindivEnable: bool = false, //clock node enable flag
+            XBAR58OutputEnable: bool = false, //clock node enable flag
+            XBAR59Enable: bool = false, //clock node enable flag
+            XBAR59PredivEnable: bool = false, //clock node enable flag
+            XBAR59FindivEnable: bool = false, //clock node enable flag
+            XBAR59OutputEnable: bool = false, //clock node enable flag
+            XBAR60Enable: bool = false, //clock node enable flag
+            XBAR60PredivEnable: bool = false, //clock node enable flag
+            XBAR60FindivEnable: bool = false, //clock node enable flag
+            XBAR60OutputEnable: bool = false, //clock node enable flag
+            XBAR61Enable: bool = false, //clock node enable flag
+            XBAR61PredivEnable: bool = false, //clock node enable flag
+            XBAR61FindivEnable: bool = false, //clock node enable flag
+            XBAR61OutputEnable: bool = false, //clock node enable flag
+            XBAR62Enable: bool = false, //clock node enable flag
+            XBAR62PredivEnable: bool = false, //clock node enable flag
+            XBAR62FindivEnable: bool = false, //clock node enable flag
+            XBAR62OutputEnable: bool = false, //clock node enable flag
+            CKINTSEL0Enable: bool = false, //clock node enable flag
+            CKEXTSEL0Enable: bool = false, //clock node enable flag
+            CKINTSEL1Enable: bool = false, //clock node enable flag
+            CKEXTSEL1Enable: bool = false, //clock node enable flag
+            OBS0Enable: bool = false, //clock node enable flag
+            OBS0OutputEnable: bool = false, //clock node enable flag
+            OBS1Enable: bool = false, //clock node enable flag
+            OBS1OutputEnable: bool = false, //clock node enable flag
+            MCO1MultEnable: bool = false, //clock node enable flag
+            MCO1PinEnable: bool = false, //clock node enable flag
+            MCO2MultEnable: bool = false, //clock node enable flag
+            MCO2PinEnable: bool = false, //clock node enable flag
+            DTSOutputEnable: bool = false, //clock node enable flag
+            DSIPHYEnable: bool = false, //clock node enable flag
+            DSIPHYOutputEnable: bool = false, //clock node enable flag
+            DSIBLANEEnable: bool = false, //clock node enable flag
+            DSIBLANEOutputEnable: bool = false, //clock node enable flag
+            USB2PHY1OutputEnable: bool = false, //clock node enable flag
+            USB2PHY2Enable: bool = false, //clock node enable flag
+            USB2PHY2OutputEnable: bool = false, //clock node enable flag
+            USB3PCIPHYEnable: bool = false, //clock node enable flag
+            USB3PCIPHYOutputEnable: bool = false, //clock node enable flag
+            ADC12MultEnable: bool = false, //clock node enable flag
+            ADC12outputEnable: bool = false, //clock node enable flag
+            ADC3MultEnable: bool = false, //clock node enable flag
+            ADC3outputEnable: bool = false, //clock node enable flag
+            LVDSMultEnable: bool = false, //clock node enable flag
+            LVDSoutputEnable: bool = false, //clock node enable flag
+            PLL2SourceEnable: bool = false, //clock node enable flag
+            FREFDIV2Enable: bool = false, //clock node enable flag
+            PLL3SourceEnable: bool = false, //clock node enable flag
+            FREFDIV3Enable: bool = false, //clock node enable flag
+            PLL4SourceEnable: bool = false, //clock node enable flag
+            FREFDIV4Enable: bool = false, //clock node enable flag
+            FBDIV2Enable: bool = false, //clock node enable flag
+            PLL2FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_2Enable: bool = false, //clock node enable flag
+            POSTDIV2_2Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV2Enable: bool = false, //clock node enable flag
+            FBDIV3Enable: bool = false, //clock node enable flag
+            PLL3FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_3Enable: bool = false, //clock node enable flag
+            POSTDIV2_3Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV3Enable: bool = false, //clock node enable flag
+            FBDIV4Enable: bool = false, //clock node enable flag
+            PLL4FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_4Enable: bool = false, //clock node enable flag
+            POSTDIV2_4Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV4Enable: bool = false, //clock node enable flag
+            PLL5SourceEnable: bool = false, //clock node enable flag
+            FREFDIV5Enable: bool = false, //clock node enable flag
+            FBDIV5Enable: bool = false, //clock node enable flag
+            PLL5FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_5Enable: bool = false, //clock node enable flag
+            POSTDIV2_5Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV5Enable: bool = false, //clock node enable flag
+            PLL6SourceEnable: bool = false, //clock node enable flag
+            FREFDIV6Enable: bool = false, //clock node enable flag
+            FBDIV6Enable: bool = false, //clock node enable flag
+            PLL6FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_6Enable: bool = false, //clock node enable flag
+            POSTDIV2_6Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV6Enable: bool = false, //clock node enable flag
+            PLL7SourceEnable: bool = false, //clock node enable flag
+            FREFDIV7Enable: bool = false, //clock node enable flag
+            FBDIV7Enable: bool = false, //clock node enable flag
+            PLL7FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_7Enable: bool = false, //clock node enable flag
+            POSTDIV2_7Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV7Enable: bool = false, //clock node enable flag
+            PLL8SourceEnable: bool = false, //clock node enable flag
+            FREFDIV8Enable: bool = false, //clock node enable flag
+            FBDIV8Enable: bool = false, //clock node enable flag
+            PLL8FRACVEnable: bool = false, //clock node enable flag
+            POSTDIV1_8Enable: bool = false, //clock node enable flag
+            POSTDIV2_8Enable: bool = false, //clock node enable flag
+            FOUTPOSTDIV8Enable: bool = false, //clock node enable flag
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -4719,6 +5022,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             PLL6CSG: ?PLL6CSGList = null, //from extra RCC references
             PLL7CSG: ?PLL7CSGList = null, //from extra RCC references
             PLL8CSG: ?PLL8CSGList = null, //from extra RCC references
+            RTCClockSelection: ?RTCClockSelectionList = null, //from extra RCC references
         };
 
         pub const Tree_Output = struct {
@@ -4726,7 +5030,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -5284,6 +5588,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             var APB2DIV_4: bool = false;
             var TimG1PrescalerEnabled: bool = false;
             var TimG2PrescalerEnabled: bool = false;
+            var RCC_LSECSS_ENABLED: bool = false;
 
             //Clock node bases
 
@@ -13879,6 +14184,18 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 }
                 break :blk if (config_val) |i| @as(f32, @floatFromInt(i)) else 5000;
             };
+            const RTCClockSelectionValue: ?RTCClockSelectionList = blk: {
+                const conf_item = config.RTCClockSelection;
+                if (conf_item) |item| {
+                    switch (item) {
+                        .RCC_RTCCLKSOURCE_HSE_DIV => RTCCLKSOURCE_HSE_DIV = true,
+                        .RCC_RTCCLKSOURCE_LSE => RTCCLKSOURCE_LSE = true,
+                        .RCC_RTCCLKSOURCE_LSI => RTCCLKSOURCE_LSI = true,
+                    }
+                }
+
+                break :blk conf_item orelse null;
+            };
             const LSEUsedValue: ?f32 = blk: {
                 if (D3PERCLKSource_LSE or (config.flags.RTC_Used and RTCCLKSOURCE_LSE) or XBAR0_LSE or XBAR1_LSE or XBAR2_LSE or XBAR3_LSE or XBAR4_LSE or XBAR5_LSE or XBAR6_LSE or XBAR7_LSE or check_MCU("XBAR8_LSE") or check_MCU("XBAR9_LSE") or check_MCU("XBAR10_LSE") or check_MCU("XBAR11_LSE") or check_MCU("XBAR12_LSE") or check_MCU("XBAR13_LSE") or check_MCU("XBAR14_LSE") or check_MCU("XBAR15_LSE") or check_MCU("XBAR16_LSE") or check_MCU("XBAR17_LSE") or check_MCU("XBAR18_LSE") or check_MCU("XBAR19_LSE") or check_MCU("XBAR20_LSE") or check_MCU("XBAR21_LSE") or check_MCU("XBAR22_LSE") or check_MCU("XBAR23_LSE") or check_MCU("XBAR24_LSE") or check_MCU("XBAR25_LSE") or check_MCU("XBAR26_LSE") or check_MCU("XBAR27_LSE") or check_MCU("XBAR28_LSE") or check_MCU("XBAR29_LSE") or check_MCU("XBAR30_LSE") or check_MCU("XBAR31_LSE") or check_MCU("XBAR32_LSE") or check_MCU("XBAR33_LSE") or check_MCU("XBAR34_LSE") or check_MCU("XBAR35_LSE") or check_MCU("XBAR36_LSE") or check_MCU("XBAR37_LSE") or check_MCU("XBAR38_LSE") or check_MCU("XBAR39_LSE") or XBAR40_LSE or XBAR41_LSE or check_MCU("XBAR42_LSE") or check_MCU("XBAR43_LSE") or check_MCU("XBAR44_LSE") or check_MCU("XBAR45_LSE") or check_MCU("XBAR46_LSE") or check_MCU("XBAR47_LSE") or check_MCU("XBAR48_LSE") or check_MCU("XBAR49_LSE") or check_MCU("XBAR50_LSE") or check_MCU("XBAR51_LSE") or check_MCU("XBAR52_LSE") or check_MCU("XBAR53_LSE") or check_MCU("XBAR54_LSE") or check_MCU("XBAR55_LSE") or check_MCU("XBAR56_LSE") or check_MCU("XBAR57_LSE") or check_MCU("XBAR58_LSE") or check_MCU("XBAR59_LSE") or check_MCU("XBAR60_LSE") or XBAR61_LSE or XBAR62_LSE or check_MCU("XBAR63_LSE")) {
                     break :blk 1;
@@ -15165,6 +15482,34 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     break :blk item;
                 }
                 const item: MCO2I2SEnableList = .false;
+                break :blk item;
+            };
+            const EnableCSSLSEValue: ?EnableCSSLSEList = blk: {
+                if ((((check_ref(@TypeOf(RTCClockSelectionValue), RTCClockSelectionValue, .RCC_RTCCLKSOURCE_LSE, .@"="))) and (config.flags.RTCUsed_ForRCC))) {
+                    const conf_item = config.extra.EnableCSSLSE;
+                    if (conf_item) |item| {
+                        switch (item) {
+                            .true => RCC_LSECSS_ENABLED = true,
+                            .false => {},
+                        }
+                    }
+
+                    break :blk conf_item orelse .false;
+                }
+                const item: EnableCSSLSEList = .false;
+                const conf_item = config.extra.EnableCSSLSE;
+                if (conf_item) |i| {
+                    if (item != i) {
+                        return comptime_fail_or_error(error.InvalidConfig,
+                            \\
+                            \\Error on {s} | expr: {s} diagnostic: {s} 
+                            \\Expected Fixed List Value: {s} found {any}
+                            \\note: the current condition limits the choice to only one list item,
+                            \\select the expected option or leave the value as null.
+                            \\
+                        , .{ "EnableCSSLSE", "Else", "No Extra Log", "false", i });
+                    }
+                }
                 break :blk item;
             };
 
@@ -23848,6 +24193,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.PLL6CSG = PLL6CSGValue;
             ref_out.PLL7CSG = PLL7CSGValue;
             ref_out.PLL8CSG = PLL8CSGValue;
+            ref_out.RTCClockSelection = RTCClockSelectionValue;
             ref_out.flags.HSEByPass = config.flags.HSEByPass;
             ref_out.flags.HSEDIGByPass = config.flags.HSEDIGByPass;
             ref_out.flags.HSEOscillator = config.flags.HSEOscillator;
@@ -24071,6 +24417,299 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.EnableHSEDSI = check_ref(?EnableHSEDSIList, EnableHSEDSIValue, .true, .@"=");
             ref_out.flags.EnableLSERTC = check_ref(?EnableLSERTCList, EnableLSERTCValue, .true, .@"=");
             ref_out.flags.MCO2I2SEnable = check_ref(?MCO2I2SEnableList, MCO2I2SEnableValue, .true, .@"=");
+            ref_out.flags.EnableCSSLSE = check_ref(?EnableCSSLSEList, EnableCSSLSEValue, .true, .@"=");
+            ref_out.flags.HSEOSCEnable = HSEOSC.is_enabled();
+            ref_out.flags.LSEOSCEnable = LSEOSC.is_enabled();
+            ref_out.flags.I2S_CKINEnable = I2S_CKIN.is_enabled();
+            ref_out.flags.XBAR7Enable = XBAR7.is_enabled();
+            ref_out.flags.XBAR7PredivEnable = XBAR7Prediv.is_enabled();
+            ref_out.flags.XBAR7FindivEnable = XBAR7Findiv.is_enabled();
+            ref_out.flags.XBAR7OutputEnable = XBAR7Output.is_enabled();
+            ref_out.flags.XBAR8Enable = XBAR8.is_enabled();
+            ref_out.flags.XBAR8PredivEnable = XBAR8Prediv.is_enabled();
+            ref_out.flags.XBAR8FindivEnable = XBAR8Findiv.is_enabled();
+            ref_out.flags.XBAR8OutputEnable = XBAR8Output.is_enabled();
+            ref_out.flags.XBAR9Enable = XBAR9.is_enabled();
+            ref_out.flags.XBAR9PredivEnable = XBAR9Prediv.is_enabled();
+            ref_out.flags.XBAR9FindivEnable = XBAR9Findiv.is_enabled();
+            ref_out.flags.XBAR9OutputEnable = XBAR9Output.is_enabled();
+            ref_out.flags.XBAR10Enable = XBAR10.is_enabled();
+            ref_out.flags.XBAR10PredivEnable = XBAR10Prediv.is_enabled();
+            ref_out.flags.XBAR10FindivEnable = XBAR10Findiv.is_enabled();
+            ref_out.flags.XBAR10OutputEnable = XBAR10Output.is_enabled();
+            ref_out.flags.XBAR11Enable = XBAR11.is_enabled();
+            ref_out.flags.XBAR11PredivEnable = XBAR11Prediv.is_enabled();
+            ref_out.flags.XBAR11FindivEnable = XBAR11Findiv.is_enabled();
+            ref_out.flags.XBAR11OutputEnable = XBAR11Output.is_enabled();
+            ref_out.flags.XBAR12Enable = XBAR12.is_enabled();
+            ref_out.flags.XBAR12PredivEnable = XBAR12Prediv.is_enabled();
+            ref_out.flags.XBAR12FindivEnable = XBAR12Findiv.is_enabled();
+            ref_out.flags.XBAR12OutputEnable = XBAR12Output.is_enabled();
+            ref_out.flags.XBAR13Enable = XBAR13.is_enabled();
+            ref_out.flags.XBAR13PredivEnable = XBAR13Prediv.is_enabled();
+            ref_out.flags.XBAR13FindivEnable = XBAR13Findiv.is_enabled();
+            ref_out.flags.XBAR13OutputEnable = XBAR13Output.is_enabled();
+            ref_out.flags.XBAR14Enable = XBAR14.is_enabled();
+            ref_out.flags.XBAR14PredivEnable = XBAR14Prediv.is_enabled();
+            ref_out.flags.XBAR14FindivEnable = XBAR14Findiv.is_enabled();
+            ref_out.flags.XBAR14OutputEnable = XBAR14Output.is_enabled();
+            ref_out.flags.XBAR15Enable = XBAR15.is_enabled();
+            ref_out.flags.XBAR15PredivEnable = XBAR15Prediv.is_enabled();
+            ref_out.flags.XBAR15FindivEnable = XBAR15Findiv.is_enabled();
+            ref_out.flags.XBAR15OutputEnable = XBAR15Output.is_enabled();
+            ref_out.flags.XBAR16Enable = XBAR16.is_enabled();
+            ref_out.flags.XBAR16PredivEnable = XBAR16Prediv.is_enabled();
+            ref_out.flags.XBAR16FindivEnable = XBAR16Findiv.is_enabled();
+            ref_out.flags.XBAR16OutputEnable = XBAR16Output.is_enabled();
+            ref_out.flags.XBAR17Enable = XBAR17.is_enabled();
+            ref_out.flags.XBAR17PredivEnable = XBAR17Prediv.is_enabled();
+            ref_out.flags.XBAR17FindivEnable = XBAR17Findiv.is_enabled();
+            ref_out.flags.XBAR17OutputEnable = XBAR17Output.is_enabled();
+            ref_out.flags.XBAR18Enable = XBAR18.is_enabled();
+            ref_out.flags.XBAR18PredivEnable = XBAR18Prediv.is_enabled();
+            ref_out.flags.XBAR18FindivEnable = XBAR18Findiv.is_enabled();
+            ref_out.flags.XBAR18OutputEnable = XBAR18Output.is_enabled();
+            ref_out.flags.XBAR19Enable = XBAR19.is_enabled();
+            ref_out.flags.XBAR19PredivEnable = XBAR19Prediv.is_enabled();
+            ref_out.flags.XBAR19FindivEnable = XBAR19Findiv.is_enabled();
+            ref_out.flags.XBAR19OutputEnable = XBAR19Output.is_enabled();
+            ref_out.flags.XBAR20Enable = XBAR20.is_enabled();
+            ref_out.flags.XBAR20PredivEnable = XBAR20Prediv.is_enabled();
+            ref_out.flags.XBAR20FindivEnable = XBAR20Findiv.is_enabled();
+            ref_out.flags.XBAR20OutputEnable = XBAR20Output.is_enabled();
+            ref_out.flags.XBAR21Enable = XBAR21.is_enabled();
+            ref_out.flags.XBAR21PredivEnable = XBAR21Prediv.is_enabled();
+            ref_out.flags.XBAR21FindivEnable = XBAR21Findiv.is_enabled();
+            ref_out.flags.XBAR21OutputEnable = XBAR21Output.is_enabled();
+            ref_out.flags.XBAR22Enable = XBAR22.is_enabled();
+            ref_out.flags.XBAR22PredivEnable = XBAR22Prediv.is_enabled();
+            ref_out.flags.XBAR22FindivEnable = XBAR22Findiv.is_enabled();
+            ref_out.flags.XBAR22OutputEnable = XBAR22Output.is_enabled();
+            ref_out.flags.XBAR23Enable = XBAR23.is_enabled();
+            ref_out.flags.XBAR23PredivEnable = XBAR23Prediv.is_enabled();
+            ref_out.flags.XBAR23FindivEnable = XBAR23Findiv.is_enabled();
+            ref_out.flags.XBAR23OutputEnable = XBAR23Output.is_enabled();
+            ref_out.flags.XBAR24Enable = XBAR24.is_enabled();
+            ref_out.flags.XBAR24PredivEnable = XBAR24Prediv.is_enabled();
+            ref_out.flags.XBAR24FindivEnable = XBAR24Findiv.is_enabled();
+            ref_out.flags.XBAR24OutputEnable = XBAR24Output.is_enabled();
+            ref_out.flags.XBAR25Enable = XBAR25.is_enabled();
+            ref_out.flags.XBAR25PredivEnable = XBAR25Prediv.is_enabled();
+            ref_out.flags.XBAR25FindivEnable = XBAR25Findiv.is_enabled();
+            ref_out.flags.XBAR25OutputEnable = XBAR25Output.is_enabled();
+            ref_out.flags.XBAR26Enable = XBAR26.is_enabled();
+            ref_out.flags.XBAR26PredivEnable = XBAR26Prediv.is_enabled();
+            ref_out.flags.XBAR26FindivEnable = XBAR26Findiv.is_enabled();
+            ref_out.flags.XBAR26OutputEnable = XBAR26Output.is_enabled();
+            ref_out.flags.XBAR27Enable = XBAR27.is_enabled();
+            ref_out.flags.XBAR27PredivEnable = XBAR27Prediv.is_enabled();
+            ref_out.flags.XBAR27FindivEnable = XBAR27Findiv.is_enabled();
+            ref_out.flags.XBAR27OutputEnable = XBAR27Output.is_enabled();
+            ref_out.flags.XBAR28Enable = XBAR28.is_enabled();
+            ref_out.flags.XBAR28PredivEnable = XBAR28Prediv.is_enabled();
+            ref_out.flags.XBAR28FindivEnable = XBAR28Findiv.is_enabled();
+            ref_out.flags.XBAR28OutputEnable = XBAR28Output.is_enabled();
+            ref_out.flags.XBAR29Enable = XBAR29.is_enabled();
+            ref_out.flags.XBAR29PredivEnable = XBAR29Prediv.is_enabled();
+            ref_out.flags.XBAR29FindivEnable = XBAR29Findiv.is_enabled();
+            ref_out.flags.XBAR29OutputEnable = XBAR29Output.is_enabled();
+            ref_out.flags.XBAR30Enable = XBAR30.is_enabled();
+            ref_out.flags.XBAR30PredivEnable = XBAR30Prediv.is_enabled();
+            ref_out.flags.XBAR30FindivEnable = XBAR30Findiv.is_enabled();
+            ref_out.flags.XBAR30OutputEnable = XBAR30Output.is_enabled();
+            ref_out.flags.XBAR31Enable = XBAR31.is_enabled();
+            ref_out.flags.XBAR31PredivEnable = XBAR31Prediv.is_enabled();
+            ref_out.flags.XBAR31FindivEnable = XBAR31Findiv.is_enabled();
+            ref_out.flags.XBAR31OutputEnable = XBAR31Output.is_enabled();
+            ref_out.flags.XBAR32Enable = XBAR32.is_enabled();
+            ref_out.flags.XBAR32PredivEnable = XBAR32Prediv.is_enabled();
+            ref_out.flags.XBAR32FindivEnable = XBAR32Findiv.is_enabled();
+            ref_out.flags.XBAR32OutputEnable = XBAR32Output.is_enabled();
+            ref_out.flags.XBAR34Enable = XBAR34.is_enabled();
+            ref_out.flags.XBAR34PredivEnable = XBAR34Prediv.is_enabled();
+            ref_out.flags.XBAR34FindivEnable = XBAR34Findiv.is_enabled();
+            ref_out.flags.XBAR34OutputEnable = XBAR34Output.is_enabled();
+            ref_out.flags.XBAR35Enable = XBAR35.is_enabled();
+            ref_out.flags.XBAR35PredivEnable = XBAR35Prediv.is_enabled();
+            ref_out.flags.XBAR35FindivEnable = XBAR35Findiv.is_enabled();
+            ref_out.flags.XBAR35OutputEnable = XBAR35Output.is_enabled();
+            ref_out.flags.XBAR36Enable = XBAR36.is_enabled();
+            ref_out.flags.XBAR36PredivEnable = XBAR36Prediv.is_enabled();
+            ref_out.flags.XBAR36FindivEnable = XBAR36Findiv.is_enabled();
+            ref_out.flags.XBAR36OutputEnable = XBAR36Output.is_enabled();
+            ref_out.flags.XBAR37Enable = XBAR37.is_enabled();
+            ref_out.flags.XBAR37PredivEnable = XBAR37Prediv.is_enabled();
+            ref_out.flags.XBAR37FindivEnable = XBAR37Findiv.is_enabled();
+            ref_out.flags.XBAR37OutputEnable = XBAR37Output.is_enabled();
+            ref_out.flags.XBAR38Enable = XBAR38.is_enabled();
+            ref_out.flags.XBAR38PredivEnable = XBAR38Prediv.is_enabled();
+            ref_out.flags.XBAR38FindivEnable = XBAR38Findiv.is_enabled();
+            ref_out.flags.XBAR38OutputEnable = XBAR38Output.is_enabled();
+            ref_out.flags.XBAR39Enable = XBAR39.is_enabled();
+            ref_out.flags.XBAR39PredivEnable = XBAR39Prediv.is_enabled();
+            ref_out.flags.XBAR39FindivEnable = XBAR39Findiv.is_enabled();
+            ref_out.flags.XBAR39OutputEnable = XBAR39Output.is_enabled();
+            ref_out.flags.XBAR40Enable = XBAR40.is_enabled();
+            ref_out.flags.XBAR40PredivEnable = XBAR40Prediv.is_enabled();
+            ref_out.flags.XBAR40FindivEnable = XBAR40Findiv.is_enabled();
+            ref_out.flags.XBAR40OutputEnable = XBAR40Output.is_enabled();
+            ref_out.flags.XBAR41Enable = XBAR41.is_enabled();
+            ref_out.flags.XBAR41PredivEnable = XBAR41Prediv.is_enabled();
+            ref_out.flags.XBAR41FindivEnable = XBAR41Findiv.is_enabled();
+            ref_out.flags.XBAR41OutputEnable = XBAR41Output.is_enabled();
+            ref_out.flags.XBAR42Enable = XBAR42.is_enabled();
+            ref_out.flags.XBAR42PredivEnable = XBAR42Prediv.is_enabled();
+            ref_out.flags.XBAR42FindivEnable = XBAR42Findiv.is_enabled();
+            ref_out.flags.XBAR42OutputEnable = XBAR42Output.is_enabled();
+            ref_out.flags.XBAR46Enable = XBAR46.is_enabled();
+            ref_out.flags.XBAR46PredivEnable = XBAR46Prediv.is_enabled();
+            ref_out.flags.XBAR46FindivEnable = XBAR46Findiv.is_enabled();
+            ref_out.flags.XBAR46OutputEnable = XBAR46Output.is_enabled();
+            ref_out.flags.XBAR47Enable = XBAR47.is_enabled();
+            ref_out.flags.XBAR47PredivEnable = XBAR47Prediv.is_enabled();
+            ref_out.flags.XBAR47FindivEnable = XBAR47Findiv.is_enabled();
+            ref_out.flags.XBAR47OutputEnable = XBAR47Output.is_enabled();
+            ref_out.flags.XBAR48Enable = XBAR48.is_enabled();
+            ref_out.flags.XBAR48PredivEnable = XBAR48Prediv.is_enabled();
+            ref_out.flags.XBAR48FindivEnable = XBAR48Findiv.is_enabled();
+            ref_out.flags.XBAR48OutputEnable = XBAR48Output.is_enabled();
+            ref_out.flags.XBAR49Enable = XBAR49.is_enabled();
+            ref_out.flags.XBAR49PredivEnable = XBAR49Prediv.is_enabled();
+            ref_out.flags.XBAR49FindivEnable = XBAR49Findiv.is_enabled();
+            ref_out.flags.XBAR49OutputEnable = XBAR49Output.is_enabled();
+            ref_out.flags.XBAR50Enable = XBAR50.is_enabled();
+            ref_out.flags.XBAR50PredivEnable = XBAR50Prediv.is_enabled();
+            ref_out.flags.XBAR50FindivEnable = XBAR50Findiv.is_enabled();
+            ref_out.flags.XBAR50OutputEnable = XBAR50Output.is_enabled();
+            ref_out.flags.XBAR51Enable = XBAR51.is_enabled();
+            ref_out.flags.XBAR51PredivEnable = XBAR51Prediv.is_enabled();
+            ref_out.flags.XBAR51FindivEnable = XBAR51Findiv.is_enabled();
+            ref_out.flags.XBAR51OutputEnable = XBAR51Output.is_enabled();
+            ref_out.flags.XBAR52Enable = XBAR52.is_enabled();
+            ref_out.flags.XBAR52PredivEnable = XBAR52Prediv.is_enabled();
+            ref_out.flags.XBAR52FindivEnable = XBAR52Findiv.is_enabled();
+            ref_out.flags.XBAR52OutputEnable = XBAR52Output.is_enabled();
+            ref_out.flags.XBAR53Enable = XBAR53.is_enabled();
+            ref_out.flags.XBAR53PredivEnable = XBAR53Prediv.is_enabled();
+            ref_out.flags.XBAR53FindivEnable = XBAR53Findiv.is_enabled();
+            ref_out.flags.XBAR53OutputEnable = XBAR53Output.is_enabled();
+            ref_out.flags.XBAR54Enable = XBAR54.is_enabled();
+            ref_out.flags.XBAR54PredivEnable = XBAR54Prediv.is_enabled();
+            ref_out.flags.XBAR54FindivEnable = XBAR54Findiv.is_enabled();
+            ref_out.flags.XBAR54OutputEnable = XBAR54Output.is_enabled();
+            ref_out.flags.XBAR55Enable = XBAR55.is_enabled();
+            ref_out.flags.XBAR55PredivEnable = XBAR55Prediv.is_enabled();
+            ref_out.flags.XBAR55FindivEnable = XBAR55Findiv.is_enabled();
+            ref_out.flags.XBAR55OutputEnable = XBAR55Output.is_enabled();
+            ref_out.flags.XBAR56Enable = XBAR56.is_enabled();
+            ref_out.flags.XBAR56PredivEnable = XBAR56Prediv.is_enabled();
+            ref_out.flags.XBAR56FindivEnable = XBAR56Findiv.is_enabled();
+            ref_out.flags.XBAR56OutputEnable = XBAR56Output.is_enabled();
+            ref_out.flags.XBAR57Enable = XBAR57.is_enabled();
+            ref_out.flags.XBAR57PredivEnable = XBAR57Prediv.is_enabled();
+            ref_out.flags.XBAR57FindivEnable = XBAR57Findiv.is_enabled();
+            ref_out.flags.XBAR57OutputEnable = XBAR57Output.is_enabled();
+            ref_out.flags.XBAR58Enable = XBAR58.is_enabled();
+            ref_out.flags.XBAR58PredivEnable = XBAR58Prediv.is_enabled();
+            ref_out.flags.XBAR58FindivEnable = XBAR58Findiv.is_enabled();
+            ref_out.flags.XBAR58OutputEnable = XBAR58Output.is_enabled();
+            ref_out.flags.XBAR59Enable = XBAR59.is_enabled();
+            ref_out.flags.XBAR59PredivEnable = XBAR59Prediv.is_enabled();
+            ref_out.flags.XBAR59FindivEnable = XBAR59Findiv.is_enabled();
+            ref_out.flags.XBAR59OutputEnable = XBAR59Output.is_enabled();
+            ref_out.flags.XBAR60Enable = XBAR60.is_enabled();
+            ref_out.flags.XBAR60PredivEnable = XBAR60Prediv.is_enabled();
+            ref_out.flags.XBAR60FindivEnable = XBAR60Findiv.is_enabled();
+            ref_out.flags.XBAR60OutputEnable = XBAR60Output.is_enabled();
+            ref_out.flags.XBAR61Enable = XBAR61.is_enabled();
+            ref_out.flags.XBAR61PredivEnable = XBAR61Prediv.is_enabled();
+            ref_out.flags.XBAR61FindivEnable = XBAR61Findiv.is_enabled();
+            ref_out.flags.XBAR61OutputEnable = XBAR61Output.is_enabled();
+            ref_out.flags.XBAR62Enable = XBAR62.is_enabled();
+            ref_out.flags.XBAR62PredivEnable = XBAR62Prediv.is_enabled();
+            ref_out.flags.XBAR62FindivEnable = XBAR62Findiv.is_enabled();
+            ref_out.flags.XBAR62OutputEnable = XBAR62Output.is_enabled();
+            ref_out.flags.CKINTSEL0Enable = CKINTSEL0.is_enabled();
+            ref_out.flags.CKEXTSEL0Enable = CKEXTSEL0.is_enabled();
+            ref_out.flags.CKINTSEL1Enable = CKINTSEL1.is_enabled();
+            ref_out.flags.CKEXTSEL1Enable = CKEXTSEL1.is_enabled();
+            ref_out.flags.OBS0Enable = OBS0.is_enabled();
+            ref_out.flags.OBS0OutputEnable = OBS0Output.is_enabled();
+            ref_out.flags.OBS1Enable = OBS1.is_enabled();
+            ref_out.flags.OBS1OutputEnable = OBS1Output.is_enabled();
+            ref_out.flags.MCO1MultEnable = MCO1Mult.is_enabled();
+            ref_out.flags.MCO1PinEnable = MCO1Pin.is_enabled();
+            ref_out.flags.MCO2MultEnable = MCO2Mult.is_enabled();
+            ref_out.flags.MCO2PinEnable = MCO2Pin.is_enabled();
+            ref_out.flags.DTSOutputEnable = DTSOutput.is_enabled();
+            ref_out.flags.DSIPHYEnable = DSIPHY.is_enabled();
+            ref_out.flags.DSIPHYOutputEnable = DSIPHYOutput.is_enabled();
+            ref_out.flags.DSIBLANEEnable = DSIBLANE.is_enabled();
+            ref_out.flags.DSIBLANEOutputEnable = DSIBLANEOutput.is_enabled();
+            ref_out.flags.USB2PHY1OutputEnable = USB2PHY1Output.is_enabled();
+            ref_out.flags.USB2PHY2Enable = USB2PHY2.is_enabled();
+            ref_out.flags.USB2PHY2OutputEnable = USB2PHY2Output.is_enabled();
+            ref_out.flags.USB3PCIPHYEnable = USB3PCIPHY.is_enabled();
+            ref_out.flags.USB3PCIPHYOutputEnable = USB3PCIPHYOutput.is_enabled();
+            ref_out.flags.ADC12MultEnable = ADC12Mult.is_enabled();
+            ref_out.flags.ADC12outputEnable = ADC12output.is_enabled();
+            ref_out.flags.ADC3MultEnable = ADC3Mult.is_enabled();
+            ref_out.flags.ADC3outputEnable = ADC3output.is_enabled();
+            ref_out.flags.LVDSMultEnable = LVDSMult.is_enabled();
+            ref_out.flags.LVDSoutputEnable = LVDSoutput.is_enabled();
+            ref_out.flags.PLL2SourceEnable = PLL2Source.is_enabled();
+            ref_out.flags.FREFDIV2Enable = FREFDIV2.is_enabled();
+            ref_out.flags.PLL3SourceEnable = PLL3Source.is_enabled();
+            ref_out.flags.FREFDIV3Enable = FREFDIV3.is_enabled();
+            ref_out.flags.PLL4SourceEnable = PLL4Source.is_enabled();
+            ref_out.flags.FREFDIV4Enable = FREFDIV4.is_enabled();
+            ref_out.flags.FBDIV2Enable = FBDIV2.is_enabled();
+            ref_out.flags.PLL2FRACVEnable = PLL2FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_2Enable = POSTDIV1_2.is_enabled();
+            ref_out.flags.POSTDIV2_2Enable = POSTDIV2_2.is_enabled();
+            ref_out.flags.FOUTPOSTDIV2Enable = FOUTPOSTDIV2.is_enabled();
+            ref_out.flags.FBDIV3Enable = FBDIV3.is_enabled();
+            ref_out.flags.PLL3FRACVEnable = PLL3FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_3Enable = POSTDIV1_3.is_enabled();
+            ref_out.flags.POSTDIV2_3Enable = POSTDIV2_3.is_enabled();
+            ref_out.flags.FOUTPOSTDIV3Enable = FOUTPOSTDIV3.is_enabled();
+            ref_out.flags.FBDIV4Enable = FBDIV4.is_enabled();
+            ref_out.flags.PLL4FRACVEnable = PLL4FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_4Enable = POSTDIV1_4.is_enabled();
+            ref_out.flags.POSTDIV2_4Enable = POSTDIV2_4.is_enabled();
+            ref_out.flags.FOUTPOSTDIV4Enable = FOUTPOSTDIV4.is_enabled();
+            ref_out.flags.PLL5SourceEnable = PLL5Source.is_enabled();
+            ref_out.flags.FREFDIV5Enable = FREFDIV5.is_enabled();
+            ref_out.flags.FBDIV5Enable = FBDIV5.is_enabled();
+            ref_out.flags.PLL5FRACVEnable = PLL5FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_5Enable = POSTDIV1_5.is_enabled();
+            ref_out.flags.POSTDIV2_5Enable = POSTDIV2_5.is_enabled();
+            ref_out.flags.FOUTPOSTDIV5Enable = FOUTPOSTDIV5.is_enabled();
+            ref_out.flags.PLL6SourceEnable = PLL6Source.is_enabled();
+            ref_out.flags.FREFDIV6Enable = FREFDIV6.is_enabled();
+            ref_out.flags.FBDIV6Enable = FBDIV6.is_enabled();
+            ref_out.flags.PLL6FRACVEnable = PLL6FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_6Enable = POSTDIV1_6.is_enabled();
+            ref_out.flags.POSTDIV2_6Enable = POSTDIV2_6.is_enabled();
+            ref_out.flags.FOUTPOSTDIV6Enable = FOUTPOSTDIV6.is_enabled();
+            ref_out.flags.PLL7SourceEnable = PLL7Source.is_enabled();
+            ref_out.flags.FREFDIV7Enable = FREFDIV7.is_enabled();
+            ref_out.flags.FBDIV7Enable = FBDIV7.is_enabled();
+            ref_out.flags.PLL7FRACVEnable = PLL7FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_7Enable = POSTDIV1_7.is_enabled();
+            ref_out.flags.POSTDIV2_7Enable = POSTDIV2_7.is_enabled();
+            ref_out.flags.FOUTPOSTDIV7Enable = FOUTPOSTDIV7.is_enabled();
+            ref_out.flags.PLL8SourceEnable = PLL8Source.is_enabled();
+            ref_out.flags.FREFDIV8Enable = FREFDIV8.is_enabled();
+            ref_out.flags.FBDIV8Enable = FBDIV8.is_enabled();
+            ref_out.flags.PLL8FRACVEnable = PLL8FRACV.is_enabled();
+            ref_out.flags.POSTDIV1_8Enable = POSTDIV1_8.is_enabled();
+            ref_out.flags.POSTDIV2_8Enable = POSTDIV2_8.is_enabled();
+            ref_out.flags.FOUTPOSTDIV8Enable = FOUTPOSTDIV8.is_enabled();
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

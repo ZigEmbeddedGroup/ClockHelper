@@ -618,6 +618,35 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             EnableExtClockForSAIA: bool = false,
             EnableExtClockForSAIB: bool = false,
             EnbaleCSS: bool = false,
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            USBOTGOutputEnable: bool = false, //clock node enable flag
+            I2SSrcEnable: bool = false, //clock node enable flag
+            I2S_CKINEnable: bool = false, //clock node enable flag
+            I2SClocksOutputEnable: bool = false, //clock node enable flag
+            PLLI2SSAIDivEnable: bool = false, //clock node enable flag
+            SAI_AMuxSrcEnable: bool = false, //clock node enable flag
+            SAI_ACLKOutputEnable: bool = false, //clock node enable flag
+            PLLSAILCDDivEnable: bool = false, //clock node enable flag
+            @"LCD-TFTCLKOutputEnable": bool = false, //clock node enable flag
+            PLLSAISAIDivEnable: bool = false, //clock node enable flag
+            SAI_BMuxSrcEnable: bool = false, //clock node enable flag
+            SAI_BCLKOutputEnable: bool = false, //clock node enable flag
+            MCO1MultEnable: bool = false, //clock node enable flag
+            MCO1DivEnable: bool = false, //clock node enable flag
+            MCO1PinEnable: bool = false, //clock node enable flag
+            MCO2MultEnable: bool = false, //clock node enable flag
+            MCO2DivEnable: bool = false, //clock node enable flag
+            MCO2PinEnable: bool = false, //clock node enable flag
+            PLLSAINEnable: bool = false, //clock node enable flag
+            PLLSAIREnable: bool = false, //clock node enable flag
+            PLLSAIQEnable: bool = false, //clock node enable flag
+            PLLQEnable: bool = false, //clock node enable flag
+            PLLI2SNEnable: bool = false, //clock node enable flag
+            PLLI2SREnable: bool = false, //clock node enable flag
+            PLLI2SQEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -673,7 +702,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -3907,6 +3936,35 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.EnableExtClockForSAIA = check_ref(?EnableExtClockForSAIAList, EnableExtClockForSAIAValue, .true, .@"=");
             ref_out.flags.EnableExtClockForSAIB = check_ref(?EnableExtClockForSAIBList, EnableExtClockForSAIBValue, .true, .@"=");
             ref_out.flags.EnbaleCSS = check_ref(?EnbaleCSSList, EnbaleCSSValue, .true, .@"=");
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.USBOTGOutputEnable = USBOTGOutput.is_enabled();
+            ref_out.flags.I2SSrcEnable = I2SSrc.is_enabled();
+            ref_out.flags.I2S_CKINEnable = I2S_CKIN.is_enabled();
+            ref_out.flags.I2SClocksOutputEnable = I2SClocksOutput.is_enabled();
+            ref_out.flags.PLLI2SSAIDivEnable = PLLI2SSAIDiv.is_enabled();
+            ref_out.flags.SAI_AMuxSrcEnable = SAI_AMuxSrc.is_enabled();
+            ref_out.flags.SAI_ACLKOutputEnable = SAI_ACLKOutput.is_enabled();
+            ref_out.flags.PLLSAILCDDivEnable = PLLSAILCDDiv.is_enabled();
+            ref_out.flags.@"LCD-TFTCLKOutputEnable" = @"LCD-TFTCLKOutput".is_enabled();
+            ref_out.flags.PLLSAISAIDivEnable = PLLSAISAIDiv.is_enabled();
+            ref_out.flags.SAI_BMuxSrcEnable = SAI_BMuxSrc.is_enabled();
+            ref_out.flags.SAI_BCLKOutputEnable = SAI_BCLKOutput.is_enabled();
+            ref_out.flags.MCO1MultEnable = MCO1Mult.is_enabled();
+            ref_out.flags.MCO1DivEnable = MCO1Div.is_enabled();
+            ref_out.flags.MCO1PinEnable = MCO1Pin.is_enabled();
+            ref_out.flags.MCO2MultEnable = MCO2Mult.is_enabled();
+            ref_out.flags.MCO2DivEnable = MCO2Div.is_enabled();
+            ref_out.flags.MCO2PinEnable = MCO2Pin.is_enabled();
+            ref_out.flags.PLLSAINEnable = PLLSAIN.is_enabled();
+            ref_out.flags.PLLSAIREnable = PLLSAIR.is_enabled();
+            ref_out.flags.PLLSAIQEnable = PLLSAIQ.is_enabled();
+            ref_out.flags.PLLQEnable = PLLQ.is_enabled();
+            ref_out.flags.PLLI2SNEnable = PLLI2SN.is_enabled();
+            ref_out.flags.PLLI2SREnable = PLLI2SR.is_enabled();
+            ref_out.flags.PLLI2SQEnable = PLLI2SQ.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

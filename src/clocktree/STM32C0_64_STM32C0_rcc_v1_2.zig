@@ -399,6 +399,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             IWDG_Used: bool = false,
             USART1_Used: bool = false,
             I2S1_Used: bool = false,
+            USB_Used: bool = false,
         };
         //optional extra configurations
         pub const ExtraConfig = struct {
@@ -504,6 +505,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             IWDG_Used: bool = false,
             USART1_Used: bool = false,
             I2S1_Used: bool = false,
+            USB_Used: bool = false,
             INSTRUCTION_CACHE_ENABLE: bool = false,
             PREFETCH_ENABLE: bool = false,
             DATA_CACHE_ENABLE: bool = false,
@@ -522,6 +524,30 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             LSEUsed: bool = false,
             EnableCSSLSE: bool = false,
             EnbaleCSS: bool = false,
+            HSI48Used: bool = false,
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
+            USART1MultEnable: bool = false, //clock node enable flag
+            USART1outputEnable: bool = false, //clock node enable flag
+            I2S1MultEnable: bool = false, //clock node enable flag
+            I2S1outputEnable: bool = false, //clock node enable flag
+            ADCMultEnable: bool = false, //clock node enable flag
+            ADCoutputEnable: bool = false, //clock node enable flag
+            I2C1MultEnable: bool = false, //clock node enable flag
+            I2C1outputEnable: bool = false, //clock node enable flag
+            FDCAN1MultEnable: bool = false, //clock node enable flag
+            FDCAN1outputEnable: bool = false, //clock node enable flag
+            I2S_CKINEnable: bool = false, //clock node enable flag
+            MCOMultEnable: bool = false, //clock node enable flag
+            MCODivEnable: bool = false, //clock node enable flag
+            MCOPinEnable: bool = false, //clock node enable flag
+            MCO2MultEnable: bool = false, //clock node enable flag
+            MCO2DivEnable: bool = false, //clock node enable flag
+            MCO2PinEnable: bool = false, //clock node enable flag
+            LSCOMultEnable: bool = false, //clock node enable flag
+            LSCOOutputEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -565,7 +591,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -1549,6 +1575,12 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 }
                 break :blk item;
             };
+            const HSI48UsedValue: ?f32 = blk: {
+                if ((check_MCU("USBSourceHSI") and config.flags.USB_Used) or (check_MCU("SysSourceHSI48"))) {
+                    break :blk 1;
+                }
+                break :blk 0;
+            };
 
             const HSIRC_clk_value = HSI_VALUEValue orelse return comptime_fail_or_error(error.InvalidClockValue,
                 \\Error on Clock {s} | expr: {s} diagnostic: {s}
@@ -2380,6 +2412,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.IWDG_Used = config.flags.IWDG_Used;
             ref_out.flags.USART1_Used = config.flags.USART1_Used;
             ref_out.flags.I2S1_Used = config.flags.I2S1_Used;
+            ref_out.flags.USB_Used = config.flags.USB_Used;
             ref_out.flags.INSTRUCTION_CACHE_ENABLE = check_ref(?INSTRUCTION_CACHE_ENABLEList, INSTRUCTION_CACHE_ENABLEValue, .@"1", .@"=");
             ref_out.flags.PREFETCH_ENABLE = check_ref(?PREFETCH_ENABLEList, PREFETCH_ENABLEValue, .@"1", .@"=");
             ref_out.flags.DATA_CACHE_ENABLE = check_ref(?DATA_CACHE_ENABLEList, DATA_CACHE_ENABLEValue, .@"1", .@"=");
@@ -2398,6 +2431,30 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LSEUsed = check_ref(?f32, LSEUsedValue, 1, .@"=");
             ref_out.flags.EnableCSSLSE = check_ref(?EnableCSSLSEList, EnableCSSLSEValue, .true, .@"=");
             ref_out.flags.EnbaleCSS = check_ref(?EnbaleCSSList, EnbaleCSSValue, .true, .@"=");
+            ref_out.flags.HSI48Used = check_ref(?f32, HSI48UsedValue, 1, .@"=");
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
+            ref_out.flags.USART1MultEnable = USART1Mult.is_enabled();
+            ref_out.flags.USART1outputEnable = USART1output.is_enabled();
+            ref_out.flags.I2S1MultEnable = I2S1Mult.is_enabled();
+            ref_out.flags.I2S1outputEnable = I2S1output.is_enabled();
+            ref_out.flags.ADCMultEnable = ADCMult.is_enabled();
+            ref_out.flags.ADCoutputEnable = ADCoutput.is_enabled();
+            ref_out.flags.I2C1MultEnable = I2C1Mult.is_enabled();
+            ref_out.flags.I2C1outputEnable = I2C1output.is_enabled();
+            ref_out.flags.FDCAN1MultEnable = FDCAN1Mult.is_enabled();
+            ref_out.flags.FDCAN1outputEnable = FDCAN1output.is_enabled();
+            ref_out.flags.I2S_CKINEnable = I2S_CKIN.is_enabled();
+            ref_out.flags.MCOMultEnable = MCOMult.is_enabled();
+            ref_out.flags.MCODivEnable = MCODiv.is_enabled();
+            ref_out.flags.MCOPinEnable = MCOPin.is_enabled();
+            ref_out.flags.MCO2MultEnable = MCO2Mult.is_enabled();
+            ref_out.flags.MCO2DivEnable = MCO2Div.is_enabled();
+            ref_out.flags.MCO2PinEnable = MCO2Pin.is_enabled();
+            ref_out.flags.LSCOMultEnable = LSCOMult.is_enabled();
+            ref_out.flags.LSCOOutputEnable = LSCOOutput.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

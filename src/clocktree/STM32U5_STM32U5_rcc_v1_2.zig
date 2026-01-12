@@ -1594,8 +1594,137 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             LSEUsed: bool = false,
             EnableCSSLSE: bool = false,
             EnbaleCSS: bool = false,
+            HSI48Used: bool = false,
             PLL1RUsed: bool = false,
             MSIUsed: bool = false,
+            HSIRCEnable: bool = false, //clock node enable flag
+            CRSCLKoutputEnable: bool = false, //clock node enable flag
+            HSI48RCEnable: bool = false, //clock node enable flag
+            SHSIRCEnable: bool = false, //clock node enable flag
+            SHSIDivEnable: bool = false, //clock node enable flag
+            SAESMultEnable: bool = false, //clock node enable flag
+            SAESoutputEnable: bool = false, //clock node enable flag
+            HSEOSCEnable: bool = false, //clock node enable flag
+            LSIRCEnable: bool = false, //clock node enable flag
+            LSEOSCEnable: bool = false, //clock node enable flag
+            MSIRCEnable: bool = false, //clock node enable flag
+            SAI1_EXTEnable: bool = false, //clock node enable flag
+            RCC_Stop_WakeUpClockEnable: bool = false, //clock node enable flag
+            WakeUpClockOutputEnable: bool = false, //clock node enable flag
+            SysClkSourceEnable: bool = false, //clock node enable flag
+            SysCLKOutputEnable: bool = false, //clock node enable flag
+            PLLSourceEnable: bool = false, //clock node enable flag
+            PLL2SourceEnable: bool = false, //clock node enable flag
+            PLL3SourceEnable: bool = false, //clock node enable flag
+            PLLMEnable: bool = false, //clock node enable flag
+            PLL2MEnable: bool = false, //clock node enable flag
+            PLL3MEnable: bool = false, //clock node enable flag
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
+            USART1MultEnable: bool = false, //clock node enable flag
+            USART1outputEnable: bool = false, //clock node enable flag
+            USART2MultEnable: bool = false, //clock node enable flag
+            USART2outputEnable: bool = false, //clock node enable flag
+            USART3MultEnable: bool = false, //clock node enable flag
+            USART3outputEnable: bool = false, //clock node enable flag
+            UART4MultEnable: bool = false, //clock node enable flag
+            UART4outputEnable: bool = false, //clock node enable flag
+            UART5MultEnable: bool = false, //clock node enable flag
+            UART5outputEnable: bool = false, //clock node enable flag
+            LPUART1MultEnable: bool = false, //clock node enable flag
+            LPUART1outputEnable: bool = false, //clock node enable flag
+            LPTIM1MultEnable: bool = false, //clock node enable flag
+            LPTIM1outputEnable: bool = false, //clock node enable flag
+            LPTIM2MultEnable: bool = false, //clock node enable flag
+            LPTIM2outputEnable: bool = false, //clock node enable flag
+            DACMultEnable: bool = false, //clock node enable flag
+            DACoutputEnable: bool = false, //clock node enable flag
+            ADCMultEnable: bool = false, //clock node enable flag
+            ADCoutputEnable: bool = false, //clock node enable flag
+            CK48MultEnable: bool = false, //clock node enable flag
+            CK48outputEnable: bool = false, //clock node enable flag
+            USBoutputEnable: bool = false, //clock node enable flag
+            SDMMC1MultEnable: bool = false, //clock node enable flag
+            SDMMCC1OutputEnable: bool = false, //clock node enable flag
+            FDCANMultEnable: bool = false, //clock node enable flag
+            FDCANOutputEnable: bool = false, //clock node enable flag
+            I2C1MultEnable: bool = false, //clock node enable flag
+            I2C1outputEnable: bool = false, //clock node enable flag
+            I2C2MultEnable: bool = false, //clock node enable flag
+            I2C2outputEnable: bool = false, //clock node enable flag
+            I2C3MultEnable: bool = false, //clock node enable flag
+            I2C3outputEnable: bool = false, //clock node enable flag
+            SAI1MultEnable: bool = false, //clock node enable flag
+            SAI1outputEnable: bool = false, //clock node enable flag
+            SAI2MultEnable: bool = false, //clock node enable flag
+            SAI2outputEnable: bool = false, //clock node enable flag
+            I2C4MultEnable: bool = false, //clock node enable flag
+            I2C4outputEnable: bool = false, //clock node enable flag
+            MDF1MultEnable: bool = false, //clock node enable flag
+            MDF1outputEnable: bool = false, //clock node enable flag
+            ADF1MultEnable: bool = false, //clock node enable flag
+            ADF1outputEnable: bool = false, //clock node enable flag
+            OCTOSPIMMultEnable: bool = false, //clock node enable flag
+            OCTOSPIMoutputEnable: bool = false, //clock node enable flag
+            LPTIM3MultEnable: bool = false, //clock node enable flag
+            LPTIM3outputEnable: bool = false, //clock node enable flag
+            HSI48DivToRNGEnable: bool = false, //clock node enable flag
+            RNGMultEnable: bool = false, //clock node enable flag
+            RNGoutputEnable: bool = false, //clock node enable flag
+            MCOMultEnable: bool = false, //clock node enable flag
+            MCODivEnable: bool = false, //clock node enable flag
+            MCOPinEnable: bool = false, //clock node enable flag
+            LSCOMultEnable: bool = false, //clock node enable flag
+            LSCOOutputEnable: bool = false, //clock node enable flag
+            AHBPrescalerEnable: bool = false, //clock node enable flag
+            AHBOutputEnable: bool = false, //clock node enable flag
+            HCLKOutputEnable: bool = false, //clock node enable flag
+            CortexPrescalerEnable: bool = false, //clock node enable flag
+            CortexCLockSelectionEnable: bool = false, //clock node enable flag
+            CortexSysOutputEnable: bool = false, //clock node enable flag
+            FCLKCortexOutputEnable: bool = false, //clock node enable flag
+            APB1PrescalerEnable: bool = false, //clock node enable flag
+            APB1OutputEnable: bool = false, //clock node enable flag
+            TimPrescalerAPB1Enable: bool = false, //clock node enable flag
+            TimPrescOut1Enable: bool = false, //clock node enable flag
+            APB2PrescalerEnable: bool = false, //clock node enable flag
+            APB2OutputEnable: bool = false, //clock node enable flag
+            APB3PrescalerEnable: bool = false, //clock node enable flag
+            APB3OutputEnable: bool = false, //clock node enable flag
+            TimPrescalerAPB2Enable: bool = false, //clock node enable flag
+            TimPrescOut2Enable: bool = false, //clock node enable flag
+            UCPD1OutputEnable: bool = false, //clock node enable flag
+            SPI1MultEnable: bool = false, //clock node enable flag
+            SPI1outputEnable: bool = false, //clock node enable flag
+            SPI3MultEnable: bool = false, //clock node enable flag
+            SPI3outputEnable: bool = false, //clock node enable flag
+            SPI2MultEnable: bool = false, //clock node enable flag
+            SPI2outputEnable: bool = false, //clock node enable flag
+            PLLNEnable: bool = false, //clock node enable flag
+            PLLFRACNEnable: bool = false, //clock node enable flag
+            PLL1PEnable: bool = false, //clock node enable flag
+            PLLPoutputEnable: bool = false, //clock node enable flag
+            PLL1QEnable: bool = false, //clock node enable flag
+            PLLQoutputEnable: bool = false, //clock node enable flag
+            PLL1REnable: bool = false, //clock node enable flag
+            PLL2NEnable: bool = false, //clock node enable flag
+            PLL2FRACNEnable: bool = false, //clock node enable flag
+            PLL2PEnable: bool = false, //clock node enable flag
+            PLL2PoutputEnable: bool = false, //clock node enable flag
+            PLL2QEnable: bool = false, //clock node enable flag
+            PLL2QoutputEnable: bool = false, //clock node enable flag
+            PLL2REnable: bool = false, //clock node enable flag
+            PLL2RoutputEnable: bool = false, //clock node enable flag
+            PLL3NEnable: bool = false, //clock node enable flag
+            PLL3FRACNEnable: bool = false, //clock node enable flag
+            PLL3PEnable: bool = false, //clock node enable flag
+            PLL3PoutputEnable: bool = false, //clock node enable flag
+            PLL3QEnable: bool = false, //clock node enable flag
+            PLL3QoutputEnable: bool = false, //clock node enable flag
+            PLL3REnable: bool = false, //clock node enable flag
+            PLL3RoutputEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -1710,7 +1839,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -6179,6 +6308,12 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     }
                 }
                 break :blk item;
+            };
+            const HSI48UsedValue: ?f32 = blk: {
+                if (((RNGCLKSOURCE_HSI48 or RNGCLKSOURCE_HSI48DIV2) and config.flags.RNGUsed_ForRCC) or (CK48SourceHSI48 and SDMMC1SourceIsClock48 and (config.flags.SDMMC1Used_ForRCC or config.flags.SDMMC2Used_ForRCC)) or config.flags.CRSActivatedSourceGPIO or config.flags.CRSActivatedSourceLSE or config.flags.CRSActivatedSourceUSB or (CK48SourceHSI48 and (config.flags.USB_OTG_FSUsed_ForRCC or config.flags.USB_DRD_FS_Used)) or ((check_ref(@TypeOf(RCC_MCO1SourceValue), RCC_MCO1SourceValue, .RCC_MCO1SOURCE_HSI48, .@"=")) and ((((check_MCU("Semaphore_input_Channel1TIM16") and check_MCU("TIM16") and check_MCU("SEM2RCC_MCO_REQUIRED_TIM16")) or config.flags.MCOConfig))))) {
+                    break :blk 1;
+                }
+                break :blk 0;
             };
             if (!check_MCU("S_LPBAM_CONF")) {
                 const HSIRC_clk_value = HSI_VALUEValue orelse return comptime_fail_or_error(error.InvalidClockValue,
@@ -11185,8 +11320,137 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LSEUsed = check_ref(?f32, LSEUsedValue, 1, .@"=");
             ref_out.flags.EnableCSSLSE = check_ref(?EnableCSSLSEList, EnableCSSLSEValue, .true, .@"=");
             ref_out.flags.EnbaleCSS = check_ref(?EnbaleCSSList, EnbaleCSSValue, .true, .@"=");
+            ref_out.flags.HSI48Used = check_ref(?f32, HSI48UsedValue, 1, .@"=");
             ref_out.flags.PLL1RUsed = check_ref(?f32, PLL1RUsedValue, 1, .@"=");
             ref_out.flags.MSIUsed = check_ref(?f32, MSIUsedValue, 1, .@"=");
+            ref_out.flags.HSIRCEnable = HSIRC.is_enabled();
+            ref_out.flags.CRSCLKoutputEnable = CRSCLKoutput.is_enabled();
+            ref_out.flags.HSI48RCEnable = HSI48RC.is_enabled();
+            ref_out.flags.SHSIRCEnable = SHSIRC.is_enabled();
+            ref_out.flags.SHSIDivEnable = SHSIDiv.is_enabled();
+            ref_out.flags.SAESMultEnable = SAESMult.is_enabled();
+            ref_out.flags.SAESoutputEnable = SAESoutput.is_enabled();
+            ref_out.flags.HSEOSCEnable = HSEOSC.is_enabled();
+            ref_out.flags.LSIRCEnable = LSIRC.is_enabled();
+            ref_out.flags.LSEOSCEnable = LSEOSC.is_enabled();
+            ref_out.flags.MSIRCEnable = MSIRC.is_enabled();
+            ref_out.flags.SAI1_EXTEnable = SAI1_EXT.is_enabled();
+            ref_out.flags.RCC_Stop_WakeUpClockEnable = RCC_Stop_WakeUpClock.is_enabled();
+            ref_out.flags.WakeUpClockOutputEnable = WakeUpClockOutput.is_enabled();
+            ref_out.flags.SysClkSourceEnable = SysClkSource.is_enabled();
+            ref_out.flags.SysCLKOutputEnable = SysCLKOutput.is_enabled();
+            ref_out.flags.PLLSourceEnable = PLLSource.is_enabled();
+            ref_out.flags.PLL2SourceEnable = PLL2Source.is_enabled();
+            ref_out.flags.PLL3SourceEnable = PLL3Source.is_enabled();
+            ref_out.flags.PLLMEnable = PLLM.is_enabled();
+            ref_out.flags.PLL2MEnable = PLL2M.is_enabled();
+            ref_out.flags.PLL3MEnable = PLL3M.is_enabled();
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
+            ref_out.flags.USART1MultEnable = USART1Mult.is_enabled();
+            ref_out.flags.USART1outputEnable = USART1output.is_enabled();
+            ref_out.flags.USART2MultEnable = USART2Mult.is_enabled();
+            ref_out.flags.USART2outputEnable = USART2output.is_enabled();
+            ref_out.flags.USART3MultEnable = USART3Mult.is_enabled();
+            ref_out.flags.USART3outputEnable = USART3output.is_enabled();
+            ref_out.flags.UART4MultEnable = UART4Mult.is_enabled();
+            ref_out.flags.UART4outputEnable = UART4output.is_enabled();
+            ref_out.flags.UART5MultEnable = UART5Mult.is_enabled();
+            ref_out.flags.UART5outputEnable = UART5output.is_enabled();
+            ref_out.flags.LPUART1MultEnable = LPUART1Mult.is_enabled();
+            ref_out.flags.LPUART1outputEnable = LPUART1output.is_enabled();
+            ref_out.flags.LPTIM1MultEnable = LPTIM1Mult.is_enabled();
+            ref_out.flags.LPTIM1outputEnable = LPTIM1output.is_enabled();
+            ref_out.flags.LPTIM2MultEnable = LPTIM2Mult.is_enabled();
+            ref_out.flags.LPTIM2outputEnable = LPTIM2output.is_enabled();
+            ref_out.flags.DACMultEnable = DACMult.is_enabled();
+            ref_out.flags.DACoutputEnable = DACoutput.is_enabled();
+            ref_out.flags.ADCMultEnable = ADCMult.is_enabled();
+            ref_out.flags.ADCoutputEnable = ADCoutput.is_enabled();
+            ref_out.flags.CK48MultEnable = CK48Mult.is_enabled();
+            ref_out.flags.CK48outputEnable = CK48output.is_enabled();
+            ref_out.flags.USBoutputEnable = USBoutput.is_enabled();
+            ref_out.flags.SDMMC1MultEnable = SDMMC1Mult.is_enabled();
+            ref_out.flags.SDMMCC1OutputEnable = SDMMCC1Output.is_enabled();
+            ref_out.flags.FDCANMultEnable = FDCANMult.is_enabled();
+            ref_out.flags.FDCANOutputEnable = FDCANOutput.is_enabled();
+            ref_out.flags.I2C1MultEnable = I2C1Mult.is_enabled();
+            ref_out.flags.I2C1outputEnable = I2C1output.is_enabled();
+            ref_out.flags.I2C2MultEnable = I2C2Mult.is_enabled();
+            ref_out.flags.I2C2outputEnable = I2C2output.is_enabled();
+            ref_out.flags.I2C3MultEnable = I2C3Mult.is_enabled();
+            ref_out.flags.I2C3outputEnable = I2C3output.is_enabled();
+            ref_out.flags.SAI1MultEnable = SAI1Mult.is_enabled();
+            ref_out.flags.SAI1outputEnable = SAI1output.is_enabled();
+            ref_out.flags.SAI2MultEnable = SAI2Mult.is_enabled();
+            ref_out.flags.SAI2outputEnable = SAI2output.is_enabled();
+            ref_out.flags.I2C4MultEnable = I2C4Mult.is_enabled();
+            ref_out.flags.I2C4outputEnable = I2C4output.is_enabled();
+            ref_out.flags.MDF1MultEnable = MDF1Mult.is_enabled();
+            ref_out.flags.MDF1outputEnable = MDF1output.is_enabled();
+            ref_out.flags.ADF1MultEnable = ADF1Mult.is_enabled();
+            ref_out.flags.ADF1outputEnable = ADF1output.is_enabled();
+            ref_out.flags.OCTOSPIMMultEnable = OCTOSPIMMult.is_enabled();
+            ref_out.flags.OCTOSPIMoutputEnable = OCTOSPIMoutput.is_enabled();
+            ref_out.flags.LPTIM3MultEnable = LPTIM3Mult.is_enabled();
+            ref_out.flags.LPTIM3outputEnable = LPTIM3output.is_enabled();
+            ref_out.flags.HSI48DivToRNGEnable = HSI48DivToRNG.is_enabled();
+            ref_out.flags.RNGMultEnable = RNGMult.is_enabled();
+            ref_out.flags.RNGoutputEnable = RNGoutput.is_enabled();
+            ref_out.flags.MCOMultEnable = MCOMult.is_enabled();
+            ref_out.flags.MCODivEnable = MCODiv.is_enabled();
+            ref_out.flags.MCOPinEnable = MCOPin.is_enabled();
+            ref_out.flags.LSCOMultEnable = LSCOMult.is_enabled();
+            ref_out.flags.LSCOOutputEnable = LSCOOutput.is_enabled();
+            ref_out.flags.AHBPrescalerEnable = AHBPrescaler.is_enabled();
+            ref_out.flags.AHBOutputEnable = AHBOutput.is_enabled();
+            ref_out.flags.HCLKOutputEnable = HCLKOutput.is_enabled();
+            ref_out.flags.CortexPrescalerEnable = CortexPrescaler.is_enabled();
+            ref_out.flags.CortexCLockSelectionEnable = CortexCLockSelection.is_enabled();
+            ref_out.flags.CortexSysOutputEnable = CortexSysOutput.is_enabled();
+            ref_out.flags.FCLKCortexOutputEnable = FCLKCortexOutput.is_enabled();
+            ref_out.flags.APB1PrescalerEnable = APB1Prescaler.is_enabled();
+            ref_out.flags.APB1OutputEnable = APB1Output.is_enabled();
+            ref_out.flags.TimPrescalerAPB1Enable = TimPrescalerAPB1.is_enabled();
+            ref_out.flags.TimPrescOut1Enable = TimPrescOut1.is_enabled();
+            ref_out.flags.APB2PrescalerEnable = APB2Prescaler.is_enabled();
+            ref_out.flags.APB2OutputEnable = APB2Output.is_enabled();
+            ref_out.flags.APB3PrescalerEnable = APB3Prescaler.is_enabled();
+            ref_out.flags.APB3OutputEnable = APB3Output.is_enabled();
+            ref_out.flags.TimPrescalerAPB2Enable = TimPrescalerAPB2.is_enabled();
+            ref_out.flags.TimPrescOut2Enable = TimPrescOut2.is_enabled();
+            ref_out.flags.UCPD1OutputEnable = UCPD1Output.is_enabled();
+            ref_out.flags.SPI1MultEnable = SPI1Mult.is_enabled();
+            ref_out.flags.SPI1outputEnable = SPI1output.is_enabled();
+            ref_out.flags.SPI3MultEnable = SPI3Mult.is_enabled();
+            ref_out.flags.SPI3outputEnable = SPI3output.is_enabled();
+            ref_out.flags.SPI2MultEnable = SPI2Mult.is_enabled();
+            ref_out.flags.SPI2outputEnable = SPI2output.is_enabled();
+            ref_out.flags.PLLNEnable = PLLN.is_enabled();
+            ref_out.flags.PLLFRACNEnable = PLLFRACN.is_enabled();
+            ref_out.flags.PLL1PEnable = PLL1P.is_enabled();
+            ref_out.flags.PLLPoutputEnable = PLLPoutput.is_enabled();
+            ref_out.flags.PLL1QEnable = PLL1Q.is_enabled();
+            ref_out.flags.PLLQoutputEnable = PLLQoutput.is_enabled();
+            ref_out.flags.PLL1REnable = PLL1R.is_enabled();
+            ref_out.flags.PLL2NEnable = PLL2N.is_enabled();
+            ref_out.flags.PLL2FRACNEnable = PLL2FRACN.is_enabled();
+            ref_out.flags.PLL2PEnable = PLL2P.is_enabled();
+            ref_out.flags.PLL2PoutputEnable = PLL2Poutput.is_enabled();
+            ref_out.flags.PLL2QEnable = PLL2Q.is_enabled();
+            ref_out.flags.PLL2QoutputEnable = PLL2Qoutput.is_enabled();
+            ref_out.flags.PLL2REnable = PLL2R.is_enabled();
+            ref_out.flags.PLL2RoutputEnable = PLL2Routput.is_enabled();
+            ref_out.flags.PLL3NEnable = PLL3N.is_enabled();
+            ref_out.flags.PLL3FRACNEnable = PLL3FRACN.is_enabled();
+            ref_out.flags.PLL3PEnable = PLL3P.is_enabled();
+            ref_out.flags.PLL3PoutputEnable = PLL3Poutput.is_enabled();
+            ref_out.flags.PLL3QEnable = PLL3Q.is_enabled();
+            ref_out.flags.PLL3QoutputEnable = PLL3Qoutput.is_enabled();
+            ref_out.flags.PLL3REnable = PLL3R.is_enabled();
+            ref_out.flags.PLL3RoutputEnable = PLL3Routput.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

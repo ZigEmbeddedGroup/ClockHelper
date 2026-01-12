@@ -501,6 +501,23 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             EnableLSE: bool = false,
             EnableExtClockForI2S: bool = false,
             EnbaleCSS: bool = false,
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            USBOTGOutputEnable: bool = false, //clock node enable flag
+            I2SSrcEnable: bool = false, //clock node enable flag
+            I2S_CKINEnable: bool = false, //clock node enable flag
+            I2SClocksOutputEnable: bool = false, //clock node enable flag
+            MCO1MultEnable: bool = false, //clock node enable flag
+            MCO1DivEnable: bool = false, //clock node enable flag
+            MCO1PinEnable: bool = false, //clock node enable flag
+            MCO2MultEnable: bool = false, //clock node enable flag
+            MCO2DivEnable: bool = false, //clock node enable flag
+            MCO2PinEnable: bool = false, //clock node enable flag
+            PLLQEnable: bool = false, //clock node enable flag
+            PLLI2SNEnable: bool = false, //clock node enable flag
+            PLLI2SREnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -544,7 +561,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -2815,6 +2832,23 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.EnableLSE = check_ref(?EnableLSEList, EnableLSEValue, .true, .@"=");
             ref_out.flags.EnableExtClockForI2S = check_ref(?EnableExtClockForI2SList, EnableExtClockForI2SValue, .true, .@"=");
             ref_out.flags.EnbaleCSS = check_ref(?EnbaleCSSList, EnbaleCSSValue, .true, .@"=");
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.USBOTGOutputEnable = USBOTGOutput.is_enabled();
+            ref_out.flags.I2SSrcEnable = I2SSrc.is_enabled();
+            ref_out.flags.I2S_CKINEnable = I2S_CKIN.is_enabled();
+            ref_out.flags.I2SClocksOutputEnable = I2SClocksOutput.is_enabled();
+            ref_out.flags.MCO1MultEnable = MCO1Mult.is_enabled();
+            ref_out.flags.MCO1DivEnable = MCO1Div.is_enabled();
+            ref_out.flags.MCO1PinEnable = MCO1Pin.is_enabled();
+            ref_out.flags.MCO2MultEnable = MCO2Mult.is_enabled();
+            ref_out.flags.MCO2DivEnable = MCO2Div.is_enabled();
+            ref_out.flags.MCO2PinEnable = MCO2Pin.is_enabled();
+            ref_out.flags.PLLQEnable = PLLQ.is_enabled();
+            ref_out.flags.PLLI2SNEnable = PLLI2SN.is_enabled();
+            ref_out.flags.PLLI2SREnable = PLLI2SR.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

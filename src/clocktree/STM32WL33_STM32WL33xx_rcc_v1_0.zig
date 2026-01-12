@@ -432,6 +432,19 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             LCSCEnable: bool = false,
             MCOEnable: bool = false,
             HSIUsed: bool = false,
+            PLL64RCEnable: bool = false, //clock node enable flag
+            LPUARTMultEnable: bool = false, //clock node enable flag
+            ClkLPUARTOutputEnable: bool = false, //clock node enable flag
+            LSCOMultEnable: bool = false, //clock node enable flag
+            LSCOOutputEnable: bool = false, //clock node enable flag
+            ROOTCLK48PrescalerEnable: bool = false, //clock node enable flag
+            ROOTCLK64PrescalerEnable: bool = false, //clock node enable flag
+            CLKSPI3I2SMultEnable: bool = false, //clock node enable flag
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            MCOMultEnable: bool = false, //clock node enable flag
+            MCODivEnable: bool = false, //clock node enable flag
+            MCOPinEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -478,7 +491,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -2262,6 +2275,19 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LCSCEnable = check_ref(?LCSCEnableList, LCSCEnableValue, .true, .@"=");
             ref_out.flags.MCOEnable = check_ref(?MCOEnableList, MCOEnableValue, .true, .@"=");
             ref_out.flags.HSIUsed = check_ref(?f32, HSIUsedValue, 1, .@"=");
+            ref_out.flags.PLL64RCEnable = PLL64RC.is_enabled();
+            ref_out.flags.LPUARTMultEnable = LPUARTMult.is_enabled();
+            ref_out.flags.ClkLPUARTOutputEnable = ClkLPUARTOutput.is_enabled();
+            ref_out.flags.LSCOMultEnable = LSCOMult.is_enabled();
+            ref_out.flags.LSCOOutputEnable = LSCOOutput.is_enabled();
+            ref_out.flags.ROOTCLK48PrescalerEnable = ROOTCLK48Prescaler.is_enabled();
+            ref_out.flags.ROOTCLK64PrescalerEnable = ROOTCLK64Prescaler.is_enabled();
+            ref_out.flags.CLKSPI3I2SMultEnable = CLKSPI3I2SMult.is_enabled();
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.MCOMultEnable = MCOMult.is_enabled();
+            ref_out.flags.MCODivEnable = MCODiv.is_enabled();
+            ref_out.flags.MCOPinEnable = MCOPin.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

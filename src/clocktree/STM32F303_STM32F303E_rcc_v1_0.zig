@@ -882,6 +882,57 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             LSIUsed: bool = false,
             HSIUsed: bool = false,
             EnbaleCSS: bool = false,
+            LSEOSCEnable: bool = false, //clock node enable flag
+            HSEOSCEnable: bool = false, //clock node enable flag
+            PRESCALERUSBEnable: bool = false, //clock node enable flag
+            USBoutputEnable: bool = false, //clock node enable flag
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
+            MCOMultDivisorEnable: bool = false, //clock node enable flag
+            MCOMultEnable: bool = false, //clock node enable flag
+            MCODivisorEnable: bool = false, //clock node enable flag
+            MCOoutputEnable: bool = false, //clock node enable flag
+            ADC12PRESEnable: bool = false, //clock node enable flag
+            ADC12outputEnable: bool = false, //clock node enable flag
+            ADC34PRESEnable: bool = false, //clock node enable flag
+            ADC34outputEnable: bool = false, //clock node enable flag
+            TIMMUX2Enable: bool = false, //clock node enable flag
+            TIM2outEnable: bool = false, //clock node enable flag
+            TIMMUX3Enable: bool = false, //clock node enable flag
+            TIM3outEnable: bool = false, //clock node enable flag
+            TIMMUX1Enable: bool = false, //clock node enable flag
+            TIM1outEnable: bool = false, //clock node enable flag
+            TIMMUX8Enable: bool = false, //clock node enable flag
+            TIM8outEnable: bool = false, //clock node enable flag
+            TIMMUX15Enable: bool = false, //clock node enable flag
+            TIM15outEnable: bool = false, //clock node enable flag
+            TIMMUX16Enable: bool = false, //clock node enable flag
+            TIM16outEnable: bool = false, //clock node enable flag
+            TIMMUX17Enable: bool = false, //clock node enable flag
+            TIM17outEnable: bool = false, //clock node enable flag
+            TIMMUX20Enable: bool = false, //clock node enable flag
+            TIM20outEnable: bool = false, //clock node enable flag
+            I2C1MultEnable: bool = false, //clock node enable flag
+            I2C1OutputEnable: bool = false, //clock node enable flag
+            I2C2MultEnable: bool = false, //clock node enable flag
+            I2C2OutputEnable: bool = false, //clock node enable flag
+            I2C3MultEnable: bool = false, //clock node enable flag
+            I2C3OutputEnable: bool = false, //clock node enable flag
+            I2S_CKINEnable: bool = false, //clock node enable flag
+            I2SSrcEnable: bool = false, //clock node enable flag
+            I2SClocksOutputEnable: bool = false, //clock node enable flag
+            USART1MultEnable: bool = false, //clock node enable flag
+            USART1OutputEnable: bool = false, //clock node enable flag
+            USART2MultEnable: bool = false, //clock node enable flag
+            USART2OutputEnable: bool = false, //clock node enable flag
+            USART3MultEnable: bool = false, //clock node enable flag
+            USART3OutputEnable: bool = false, //clock node enable flag
+            UART4MultEnable: bool = false, //clock node enable flag
+            UART4OutputEnable: bool = false, //clock node enable flag
+            UART5MultEnable: bool = false, //clock node enable flag
+            UART5OutputEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -942,7 +993,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -4100,6 +4151,57 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LSIUsed = check_ref(?f32, LSIUsedValue, 1, .@"=");
             ref_out.flags.HSIUsed = check_ref(?f32, HSIUsedValue, 1, .@"=");
             ref_out.flags.EnbaleCSS = check_ref(?EnbaleCSSList, EnbaleCSSValue, .true, .@"=");
+            ref_out.flags.LSEOSCEnable = LSEOSC.is_enabled();
+            ref_out.flags.HSEOSCEnable = HSEOSC.is_enabled();
+            ref_out.flags.PRESCALERUSBEnable = PRESCALERUSB.is_enabled();
+            ref_out.flags.USBoutputEnable = USBoutput.is_enabled();
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
+            ref_out.flags.MCOMultDivisorEnable = MCOMultDivisor.is_enabled();
+            ref_out.flags.MCOMultEnable = MCOMult.is_enabled();
+            ref_out.flags.MCODivisorEnable = MCODivisor.is_enabled();
+            ref_out.flags.MCOoutputEnable = MCOoutput.is_enabled();
+            ref_out.flags.ADC12PRESEnable = ADC12PRES.is_enabled();
+            ref_out.flags.ADC12outputEnable = ADC12output.is_enabled();
+            ref_out.flags.ADC34PRESEnable = ADC34PRES.is_enabled();
+            ref_out.flags.ADC34outputEnable = ADC34output.is_enabled();
+            ref_out.flags.TIMMUX2Enable = TIMMUX2.is_enabled();
+            ref_out.flags.TIM2outEnable = TIM2out.is_enabled();
+            ref_out.flags.TIMMUX3Enable = TIMMUX3.is_enabled();
+            ref_out.flags.TIM3outEnable = TIM3out.is_enabled();
+            ref_out.flags.TIMMUX1Enable = TIMMUX1.is_enabled();
+            ref_out.flags.TIM1outEnable = TIM1out.is_enabled();
+            ref_out.flags.TIMMUX8Enable = TIMMUX8.is_enabled();
+            ref_out.flags.TIM8outEnable = TIM8out.is_enabled();
+            ref_out.flags.TIMMUX15Enable = TIMMUX15.is_enabled();
+            ref_out.flags.TIM15outEnable = TIM15out.is_enabled();
+            ref_out.flags.TIMMUX16Enable = TIMMUX16.is_enabled();
+            ref_out.flags.TIM16outEnable = TIM16out.is_enabled();
+            ref_out.flags.TIMMUX17Enable = TIMMUX17.is_enabled();
+            ref_out.flags.TIM17outEnable = TIM17out.is_enabled();
+            ref_out.flags.TIMMUX20Enable = TIMMUX20.is_enabled();
+            ref_out.flags.TIM20outEnable = TIM20out.is_enabled();
+            ref_out.flags.I2C1MultEnable = I2C1Mult.is_enabled();
+            ref_out.flags.I2C1OutputEnable = I2C1Output.is_enabled();
+            ref_out.flags.I2C2MultEnable = I2C2Mult.is_enabled();
+            ref_out.flags.I2C2OutputEnable = I2C2Output.is_enabled();
+            ref_out.flags.I2C3MultEnable = I2C3Mult.is_enabled();
+            ref_out.flags.I2C3OutputEnable = I2C3Output.is_enabled();
+            ref_out.flags.I2S_CKINEnable = I2S_CKIN.is_enabled();
+            ref_out.flags.I2SSrcEnable = I2SSrc.is_enabled();
+            ref_out.flags.I2SClocksOutputEnable = I2SClocksOutput.is_enabled();
+            ref_out.flags.USART1MultEnable = USART1Mult.is_enabled();
+            ref_out.flags.USART1OutputEnable = USART1Output.is_enabled();
+            ref_out.flags.USART2MultEnable = USART2Mult.is_enabled();
+            ref_out.flags.USART2OutputEnable = USART2Output.is_enabled();
+            ref_out.flags.USART3MultEnable = USART3Mult.is_enabled();
+            ref_out.flags.USART3OutputEnable = USART3Output.is_enabled();
+            ref_out.flags.UART4MultEnable = UART4Mult.is_enabled();
+            ref_out.flags.UART4OutputEnable = UART4Output.is_enabled();
+            ref_out.flags.UART5MultEnable = UART5Mult.is_enabled();
+            ref_out.flags.UART5OutputEnable = UART5Output.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,

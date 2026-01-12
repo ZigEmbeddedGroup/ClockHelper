@@ -13,7 +13,7 @@ pub fn build(b: *std.Build) void {
     const clocktree_test = b.addTest(.{
         .name = "ClockTree_Test",
         .root_module = b.createModule(.{
-            .root_source_file = b.path("stm32-clocks/lib.zig"),
+            .root_source_file = b.path("src/lib.zig"),
             .target = b.graph.host,
             .optimize = .ReleaseSafe,
         }),

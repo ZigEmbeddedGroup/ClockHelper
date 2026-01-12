@@ -401,6 +401,29 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             LSIUsed: bool = false,
             HSIUsed: bool = false,
             EnbaleCSS: bool = false,
+            LSIRCEnable: bool = false, //clock node enable flag
+            LSEOSCEnable: bool = false, //clock node enable flag
+            HSEOSCEnable: bool = false, //clock node enable flag
+            HSEDivPLLEnable: bool = false, //clock node enable flag
+            I2S2ClkOutputEnable: bool = false, //clock node enable flag
+            I2S3ClkOutputEnable: bool = false, //clock node enable flag
+            HSERTCDevisorEnable: bool = false, //clock node enable flag
+            RTCClkSourceEnable: bool = false, //clock node enable flag
+            RTCOutputEnable: bool = false, //clock node enable flag
+            IWDGOutputEnable: bool = false, //clock node enable flag
+            MCOMultDivisorEnable: bool = false, //clock node enable flag
+            MCOMultEnable: bool = false, //clock node enable flag
+            MCOoutputEnable: bool = false, //clock node enable flag
+            HCLKDiv2Enable: bool = false, //clock node enable flag
+            SDIOHCLKDiv2Enable: bool = false, //clock node enable flag
+            FSMClkOutputEnable: bool = false, //clock node enable flag
+            SDIOClkOutputEnable: bool = false, //clock node enable flag
+            TimPrescalerAPB2Enable: bool = false, //clock node enable flag
+            TimPrescOut2Enable: bool = false, //clock node enable flag
+            ADCprescalerEnable: bool = false, //clock node enable flag
+            ADCoutputEnable: bool = false, //clock node enable flag
+            USBPrescalerEnable: bool = false, //clock node enable flag
+            USBoutputEnable: bool = false, //clock node enable flag
         };
         /// Configuration output after processing the clock tree.
         /// Values marked as null indicate that the RCC configuration should remain at its reset value.
@@ -440,7 +463,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             config: Config_Output,
         };
 
-        fn check_MCU(comptime to_check: []const u8) bool {
+        pub fn check_MCU(comptime to_check: []const u8) bool {
             return mcu_data.get(to_check) != null;
         }
         pub fn get_clocks(config: Config) anyerror!Tree_Output {
@@ -2202,6 +2225,29 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LSIUsed = check_ref(?f32, LSIUsedValue, 1, .@"=");
             ref_out.flags.HSIUsed = check_ref(?f32, HSIUsedValue, 1, .@"=");
             ref_out.flags.EnbaleCSS = check_ref(?EnbaleCSSList, EnbaleCSSValue, .true, .@"=");
+            ref_out.flags.LSIRCEnable = LSIRC.is_enabled();
+            ref_out.flags.LSEOSCEnable = LSEOSC.is_enabled();
+            ref_out.flags.HSEOSCEnable = HSEOSC.is_enabled();
+            ref_out.flags.HSEDivPLLEnable = HSEDivPLL.is_enabled();
+            ref_out.flags.I2S2ClkOutputEnable = I2S2ClkOutput.is_enabled();
+            ref_out.flags.I2S3ClkOutputEnable = I2S3ClkOutput.is_enabled();
+            ref_out.flags.HSERTCDevisorEnable = HSERTCDevisor.is_enabled();
+            ref_out.flags.RTCClkSourceEnable = RTCClkSource.is_enabled();
+            ref_out.flags.RTCOutputEnable = RTCOutput.is_enabled();
+            ref_out.flags.IWDGOutputEnable = IWDGOutput.is_enabled();
+            ref_out.flags.MCOMultDivisorEnable = MCOMultDivisor.is_enabled();
+            ref_out.flags.MCOMultEnable = MCOMult.is_enabled();
+            ref_out.flags.MCOoutputEnable = MCOoutput.is_enabled();
+            ref_out.flags.HCLKDiv2Enable = HCLKDiv2.is_enabled();
+            ref_out.flags.SDIOHCLKDiv2Enable = SDIOHCLKDiv2.is_enabled();
+            ref_out.flags.FSMClkOutputEnable = FSMClkOutput.is_enabled();
+            ref_out.flags.SDIOClkOutputEnable = SDIOClkOutput.is_enabled();
+            ref_out.flags.TimPrescalerAPB2Enable = TimPrescalerAPB2.is_enabled();
+            ref_out.flags.TimPrescOut2Enable = TimPrescOut2.is_enabled();
+            ref_out.flags.ADCprescalerEnable = ADCprescaler.is_enabled();
+            ref_out.flags.ADCoutputEnable = ADCoutput.is_enabled();
+            ref_out.flags.USBPrescalerEnable = USBPrescaler.is_enabled();
+            ref_out.flags.USBoutputEnable = USBoutput.is_enabled();
             return Tree_Output{
                 .clock = out,
                 .config = ref_out,
