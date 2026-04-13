@@ -7,13 +7,13 @@ pub fn build(b: *std.Build) void {
     _ = b.addModule("clockhelper", .{
         .target = target,
         .optimize = optimize,
-        .root_source_file = b.path("src/lib.zig"),
+        .root_source_file = b.path("src/clocktree.zig"),
     });
 
     const clocktree_test = b.addTest(.{
         .name = "ClockTree_Test",
         .root_module = b.createModule(.{
-            .root_source_file = b.path("src/lib.zig"),
+            .root_source_file = b.path("src/clocktree.zig"),
             .target = b.graph.host,
             .optimize = .ReleaseSafe,
         }),
