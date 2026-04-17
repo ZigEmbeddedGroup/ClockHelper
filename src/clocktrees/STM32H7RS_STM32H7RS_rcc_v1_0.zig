@@ -2977,6 +2977,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDiv: HSIDivList,
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: SYSCLKSourceList,
             RCC_MCO1Source: RCC_MCO1SourceList,
             RCC_MCODiv1: RCC_MCODiv1List,
@@ -2998,18 +3001,21 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             DIVM2: u32,
             DIVM3: u32,
             DIVN1: u32,
+            PLLFRACN: u32,
             DIVP1: DIVP1List,
             DIVQ1: u32,
             DIVR1: u32,
             DIVS1: u32,
             DIVT1: u32,
             DIVN2: u32,
+            PLL2FRACN: u32,
             DIVP2: u32,
             DIVQ2: u32,
             DIVR2: u32,
             DIVS2: u32,
             DIVT2: u32,
             DIVN3: u32,
+            PLL3FRACN: u32,
             DIVP3: u32,
             DIVQ3: u32,
             DIVR3: u32,
@@ -3276,6 +3282,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDiv: RCC_HSIDIV,
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: RCC_SW,
             RCC_MCO1Source: RCC_MCO1SEL,
             RCC_MCODiv1: RCC_MCOPRE,
@@ -3297,18 +3306,21 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             DIVM2: u32,
             DIVM3: u32,
             DIVN1: u32,
+            PLLFRACN: u32,
             DIVP1: RCC_PLLDIV,
             DIVQ1: u32,
             DIVR1: u32,
             DIVS1: u32,
             DIVT1: u32,
             DIVN2: u32,
+            PLL2FRACN: u32,
             DIVP2: u32,
             DIVQ2: u32,
             DIVR2: u32,
             DIVS2: u32,
             DIVT2: u32,
             DIVN3: u32,
+            PLL3FRACN: u32,
             DIVP3: u32,
             DIVQ3: u32,
             DIVR3: u32,
@@ -3374,6 +3386,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .HSIDiv = try cubemx_config.HSIDiv.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSI_VALUE = cubemx_config.LSI_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .RCC_MCO1Source = try cubemx_config.RCC_MCO1Source.to_enum(),
                     .RCC_MCODiv1 = try cubemx_config.RCC_MCODiv1.to_enum(),
@@ -3395,18 +3410,21 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     .DIVM2 = cubemx_config.DIVM2,
                     .DIVM3 = cubemx_config.DIVM3,
                     .DIVN1 = cubemx_config.DIVN1,
+                    .PLLFRACN = cubemx_config.PLLFRACN,
                     .DIVP1 = try cubemx_config.DIVP1.to_enum(),
                     .DIVQ1 = cubemx_config.DIVQ1,
                     .DIVR1 = cubemx_config.DIVR1,
                     .DIVS1 = cubemx_config.DIVS1,
                     .DIVT1 = cubemx_config.DIVT1,
                     .DIVN2 = cubemx_config.DIVN2,
+                    .PLL2FRACN = cubemx_config.PLL2FRACN,
                     .DIVP2 = cubemx_config.DIVP2,
                     .DIVQ2 = cubemx_config.DIVQ2,
                     .DIVR2 = cubemx_config.DIVR2,
                     .DIVS2 = cubemx_config.DIVS2,
                     .DIVT2 = cubemx_config.DIVT2,
                     .DIVN3 = cubemx_config.DIVN3,
+                    .PLL3FRACN = cubemx_config.PLL3FRACN,
                     .DIVP3 = cubemx_config.DIVP3,
                     .DIVQ3 = cubemx_config.DIVQ3,
                     .DIVR3 = cubemx_config.DIVR3,
@@ -10426,9 +10444,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             out.VCO3Output = try VCO3Output.get_extra_output();
             ignore_value(HSI_VALUEValue);
             ref_out.HSIDiv = HSIDivValue;
-            ignore_value(HSE_VALUEValue);
-            ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
+            ref_out.LSI_VALUE = LSI_VALUEValue;
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ignore_value(CSI_VALUEValue);
             ignore_value(HSI48_VALUEValue);
             ignore_value(EXTERNAL_CLOCK_VALUEValue);
@@ -10472,7 +10490,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.DIVM2 = DIVM2Value;
             ref_out.DIVM3 = DIVM3Value;
             ref_out.DIVN1 = DIVN1Value;
-            ignore_value(PLLFRACNValue);
+            ref_out.PLLFRACN = PLLFRACNValue;
             ref_out.DIVP1 = DIVP1Value;
             ref_out.DIVQ1 = DIVQ1Value;
             ignore_value(DIVQ1Freq_ValueValue);
@@ -10483,7 +10501,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.DIVT1 = DIVT1Value;
             ignore_value(DIVT1Freq_ValueValue);
             ref_out.DIVN2 = DIVN2Value;
-            ignore_value(PLL2FRACNValue);
+            ref_out.PLL2FRACN = PLL2FRACNValue;
             ref_out.DIVP2 = DIVP2Value;
             ignore_value(DIVP2Freq_ValueValue);
             ref_out.DIVQ2 = DIVQ2Value;
@@ -10495,7 +10513,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.DIVT2 = DIVT2Value;
             ignore_value(DIVT2Freq_ValueValue);
             ref_out.DIVN3 = DIVN3Value;
-            ignore_value(PLL3FRACNValue);
+            ref_out.PLL3FRACN = PLL3FRACNValue;
             ref_out.DIVP3 = DIVP3Value;
             ignore_value(DIVP3Freq_ValueValue);
             ref_out.DIVQ3 = DIVQ3Value;

@@ -794,6 +794,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             MSIClockRange: MSIClockRangeList,
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             RCC_RTC_Clock_Source_FROM_HSE: RCC_RTC_Clock_Source_FROM_HSEList,
             RTCClockSelectionVirtual: RTCClockSelectionVirtualList,
             SYSCLKSource: SYSCLKSourceList,
@@ -898,6 +900,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             MSIClockRange: RCC_MSIRANGE,
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             RCC_RTC_Clock_Source_FROM_HSE: RCC_RTC_Clock_Source_FROM_HSEList,
             RTCClockSelectionVirtual: RCC_RTCSEL,
             SYSCLKSource: RCC_SW,
@@ -925,6 +929,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .MSIClockRange = try cubemx_config.MSIClockRange.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
                     .RTCClockSelectionVirtual = try cubemx_config.RTCClockSelectionVirtual.to_enum(),
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
@@ -2906,9 +2912,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(HSI_VALUEValue);
             ignore_value(ADCFreq_ValueValue);
             ref_out.MSIClockRange = MSIClockRangeValue;
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.RCC_RTC_Clock_Source_FROM_HSE = RCC_RTC_Clock_Source_FROM_HSEValue;
             ref_out.RTCClockSelectionVirtual = RTCClockSelectionVirtualValue;
             ignore_value(RTCFreq_ValueValue);

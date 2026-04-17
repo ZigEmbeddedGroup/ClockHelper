@@ -1579,7 +1579,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const CubeMXOutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
             LSISource1: LSISource1List,
+            LSE_VALUE: f32,
             MSIClockRange: MSIClockRangeList,
             HCLKRFDiv: u32,
             HCLKRFclockSelectionVirtual: HCLKRFclockSelectionVirtualList,
@@ -1756,7 +1758,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const OutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
             LSISource1: LSISource1List,
+            LSE_VALUE: f32,
             MSIClockRange: RCC_MSIRANGE,
             HCLKRFDiv: u32,
             HCLKRFclockSelectionVirtual: HCLKRFclockSelectionVirtualList,
@@ -1810,7 +1814,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn from_cubemx_output_config(cubemx_config: CubeMXOutputConfig) !OutputConfig {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
                     .LSISource1 = cubemx_config.LSISource1,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .MSIClockRange = try cubemx_config.MSIClockRange.to_enum(),
                     .HCLKRFDiv = cubemx_config.HCLKRFDiv,
                     .HCLKRFclockSelectionVirtual = cubemx_config.HCLKRFclockSelectionVirtual,
@@ -5148,11 +5154,11 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             out.VCOOutput = try VCOOutput.get_extra_output();
             out.PLLCLK = try PLLCLK.get_extra_output();
             ignore_value(HSI_VALUEValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ignore_value(LSI1_VALUEValue);
             ignore_value(LSI2_VALUEValue);
             ref_out.LSISource1 = LSISource1Value;
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.MSIClockRange = MSIClockRangeValue;
             ref_out.HCLKRFDiv = HCLKRFDivValue;
             ref_out.HCLKRFclockSelectionVirtual = HCLKRFclockSelectionVirtualValue;

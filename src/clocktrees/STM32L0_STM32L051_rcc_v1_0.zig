@@ -1165,6 +1165,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             MSIClockRange: MSIClockRangeList,
             HSIRCDiv: HSIRCDivList,
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             RTCClockSelectionVirtual: RTCClockSelectionVirtualList,
             RCC_RTC_Clock_Source_FROM_HSE: RCC_RTC_Clock_Source_FROM_HSEList,
             SYSCLKSource: SYSCLKSourceList,
@@ -1318,6 +1320,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             MSIClockRange: RCC_MSIRANGE,
             HSIRCDiv: RCC_HPRE,
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             RTCClockSelectionVirtual: RCC_RTCSEL,
             RCC_RTC_Clock_Source_FROM_HSE: RCC_RTC_Clock_Source_FROM_HSEList,
             SYSCLKSource: RCC_SW,
@@ -1362,6 +1366,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     .flags = cubemx_config.flags,
                     .MSIClockRange = try cubemx_config.MSIClockRange.to_enum(),
                     .HSIRCDiv = try cubemx_config.HSIRCDiv.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .RTCClockSelectionVirtual = try cubemx_config.RTCClockSelectionVirtual.to_enum(),
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
@@ -4651,9 +4657,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.MSIClockRange = MSIClockRangeValue;
             ignore_value(HSI48_VALUEValue);
             ref_out.HSIRCDiv = HSIRCDivValue;
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.RTCClockSelectionVirtual = RTCClockSelectionVirtualValue;
             ignore_value(RTCFreq_ValueValue);
             ignore_value(LCDFreq_ValueValue);

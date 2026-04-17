@@ -1577,7 +1577,10 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const CubeMXOutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
             LSIDIV: LSIDIVList,
+            LSE_VALUE: f32,
             MSIClockRange: MSIClockRangeList,
             LPTIM1CLockSelection: LPTIM1CLockSelectionList,
             USART2CLockSelection: USART2CLockSelectionList,
@@ -1768,7 +1771,10 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const OutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
             LSIDIV: RCC_HPRE,
+            LSE_VALUE: f32,
             MSIClockRange: RCC_MSIRANGE,
             LPTIM1CLockSelection: RCC_LPTIMSEL,
             USART2CLockSelection: USART2CLockSelectionList,
@@ -1824,7 +1830,10 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn from_cubemx_output_config(cubemx_config: CubeMXOutputConfig) !OutputConfig {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSI_VALUE = cubemx_config.LSI_VALUE,
                     .LSIDIV = try cubemx_config.LSIDIV.to_enum(),
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .MSIClockRange = try cubemx_config.MSIClockRange.to_enum(),
                     .LPTIM1CLockSelection = try cubemx_config.LPTIM1CLockSelection.to_enum(),
                     .USART2CLockSelection = cubemx_config.USART2CLockSelection,
@@ -5688,10 +5697,10 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             out.VCOOutput = try VCOOutput.get_extra_output();
             out.PLLCLK = try PLLCLK.get_extra_output();
             ignore_value(HSI_VALUEValue);
-            ignore_value(HSE_VALUEValue);
-            ignore_value(LSI_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
+            ref_out.LSI_VALUE = LSI_VALUEValue;
             ref_out.LSIDIV = LSIDIVValue;
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.MSIClockRange = MSIClockRangeValue;
             ref_out.LPTIM1CLockSelection = LPTIM1CLockSelectionValue;
             ignore_value(LPTIM1Freq_ValueValue);

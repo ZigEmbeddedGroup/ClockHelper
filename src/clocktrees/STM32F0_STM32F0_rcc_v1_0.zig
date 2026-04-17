@@ -1045,7 +1045,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             HSIRCDiv: u32,
             HSICECDiv: u32,
+            LSE_VALUE: f32,
             CECClockSelection: CECClockSelectionList,
+            HSE_VALUE: f32,
             PLLDivider: PLLDividerList,
             USBClockSelection: USBClockSelectionList,
             SYSCLKSource: SYSCLKSourceList,
@@ -1175,7 +1177,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             HSIRCDiv: u32,
             HSICECDiv: u32,
+            LSE_VALUE: f32,
             CECClockSelection: RCC_CECSW,
+            HSE_VALUE: f32,
             PLLDivider: RCC_PREDIV,
             USBClockSelection: RCC_USBSW,
             SYSCLKSource: RCC_SW,
@@ -1216,7 +1220,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     .flags = cubemx_config.flags,
                     .HSIRCDiv = cubemx_config.HSIRCDiv,
                     .HSICECDiv = cubemx_config.HSICECDiv,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .CECClockSelection = try cubemx_config.CECClockSelection.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
                     .PLLDivider = try cubemx_config.PLLDivider.to_enum(),
                     .USBClockSelection = try cubemx_config.USBClockSelection.to_enum(),
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
@@ -4418,10 +4424,10 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(HSI14_VALUEValue);
             ignore_value(ADCoutputFreq_ValueValue);
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.CECClockSelection = CECClockSelectionValue;
             ignore_value(CECFreq_ValueValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ref_out.PLLDivider = PLLDividerValue;
             ref_out.USBClockSelection = USBClockSelectionValue;
             ignore_value(USBFreq_ValueValue);

@@ -908,6 +908,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             HSISYSCLKDivider: HSISYSCLKDividerList,
             HSIKERCLKDivider: HSIKERCLKDividerList,
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: SYSCLKSourceList,
             SYSDIV: SYSDIVList,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
@@ -1020,6 +1023,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             HSISYSCLKDivider: RCC_HSIDIV,
             HSIKERCLKDivider: RCC_HSIKERDIV,
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: RCC_SW,
             SYSDIV: RCC_HPRE,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
@@ -1049,6 +1055,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     .flags = cubemx_config.flags,
                     .HSISYSCLKDivider = try cubemx_config.HSISYSCLKDivider.to_enum(),
                     .HSIKERCLKDivider = try cubemx_config.HSIKERCLKDivider.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSI_VALUE = cubemx_config.LSI_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .SYSDIV = try cubemx_config.SYSDIV.to_enum(),
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
@@ -2700,9 +2709,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(HSI_VALUEValue);
             ref_out.HSISYSCLKDivider = HSISYSCLKDividerValue;
             ref_out.HSIKERCLKDivider = HSIKERCLKDividerValue;
-            ignore_value(HSE_VALUEValue);
-            ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
+            ref_out.LSI_VALUE = LSI_VALUEValue;
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.SYSCLKSource = SYSCLKSourceValue;
             ref_out.SYSDIV = SYSDIVValue;
             ignore_value(SYSCLKFreq_VALUEValue);

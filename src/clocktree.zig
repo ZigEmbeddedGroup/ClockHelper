@@ -2,115 +2,115 @@
 
 const std = @import("std");
 
-const STM32L43_STM32L43_rcc_v1_0 = @import("clocktrees/STM32L43_STM32L43_rcc_v1_0.zig");
+pub const STM32L43_STM32L43_rcc_v1_0 = @import("clocktrees/STM32L43_STM32L43_rcc_v1_0.zig");
 
-const STM32F0_STM32F0_rcc_v1_0 = @import("clocktrees/STM32F0_STM32F0_rcc_v1_0.zig");
+pub const STM32F0_STM32F0_rcc_v1_0 = @import("clocktrees/STM32F0_STM32F0_rcc_v1_0.zig");
 
-const STM32U0_256_STM32U0_256_rcc_v1_2 = @import("clocktrees/STM32U0_256_STM32U0_256_rcc_v1_2.zig");
+pub const STM32U0_256_STM32U0_256_rcc_v1_2 = @import("clocktrees/STM32U0_256_STM32U0_256_rcc_v1_2.zig");
 
-const STM32L4RS_STM32L4RS_rcc_v1_0 = @import("clocktrees/STM32L4RS_STM32L4RS_rcc_v1_0.zig");
+pub const STM32L4RS_STM32L4RS_rcc_v1_0 = @import("clocktrees/STM32L4RS_STM32L4RS_rcc_v1_0.zig");
 
-const @"STM32F412_STM32F412-rcc_v1_0" = @import("clocktrees/STM32F412_STM32F412-rcc_v1_0.zig");
+pub const @"STM32F412_STM32F412-rcc_v1_0" = @import("clocktrees/STM32F412_STM32F412-rcc_v1_0.zig");
 
-const STM32G0_STM32G05_rcc_v1_0 = @import("clocktrees/STM32G0_STM32G05_rcc_v1_0.zig");
+pub const STM32G0_STM32G05_rcc_v1_0 = @import("clocktrees/STM32G0_STM32G05_rcc_v1_0.zig");
 
-const STM32WL_STM32WLxx_rcc_v1_0 = @import("clocktrees/STM32WL_STM32WLxx_rcc_v1_0.zig");
+pub const STM32WL_STM32WLxx_rcc_v1_0 = @import("clocktrees/STM32WL_STM32WLxx_rcc_v1_0.zig");
 
-const STM32F3_STM32F303_rcc_v1_0 = @import("clocktrees/STM32F3_STM32F303_rcc_v1_0.zig");
+pub const STM32F3_STM32F303_rcc_v1_0 = @import("clocktrees/STM32F3_STM32F303_rcc_v1_0.zig");
 
-const STM32F100_STM32F100_rcc_v1_0 = @import("clocktrees/STM32F100_STM32F100_rcc_v1_0.zig");
+pub const STM32F100_STM32F100_rcc_v1_0 = @import("clocktrees/STM32F100_STM32F100_rcc_v1_0.zig");
 
-const STM32L5_STM32L5_rcc_v1_0 = @import("clocktrees/STM32L5_STM32L5_rcc_v1_0.zig");
+pub const STM32L5_STM32L5_rcc_v1_0 = @import("clocktrees/STM32L5_STM32L5_rcc_v1_0.zig");
 
-const STM32U5_STM32U5_rcc_v1_2 = @import("clocktrees/STM32U5_STM32U5_rcc_v1_2.zig");
+pub const STM32U5_STM32U5_rcc_v1_2 = @import("clocktrees/STM32U5_STM32U5_rcc_v1_2.zig");
 
-const @"STM32F4_F401_STM32F417-rcc_v1_0" = @import("clocktrees/STM32F4_F401_STM32F417-rcc_v1_0.zig");
+pub const @"STM32F4_F401_STM32F417-rcc_v1_0" = @import("clocktrees/STM32F4_F401_STM32F417-rcc_v1_0.zig");
 
-const STM32G0_64_STM32G0_64_rcc_v1_0 = @import("clocktrees/STM32G0_64_STM32G0_64_rcc_v1_0.zig");
+pub const STM32G0_64_STM32G0_64_rcc_v1_0 = @import("clocktrees/STM32G0_64_STM32G0_64_rcc_v1_0.zig");
 
-const @"STM32F446_STM32F446-rcc_v1_0" = @import("clocktrees/STM32F446_STM32F446-rcc_v1_0.zig");
+pub const @"STM32F446_STM32F446-rcc_v1_0" = @import("clocktrees/STM32F446_STM32F446-rcc_v1_0.zig");
 
-const @"STM32F4_F427-F437_STM32F427-rcc_v1_0" = @import("clocktrees/STM32F4_F427-F437_STM32F427-rcc_v1_0.zig");
+pub const @"STM32F4_F427-F437_STM32F427-rcc_v1_0" = @import("clocktrees/STM32F4_F427-F437_STM32F427-rcc_v1_0.zig");
 
-const @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0" = @import("clocktrees/STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0.zig");
+pub const @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0" = @import("clocktrees/STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0.zig");
 
-const STM32F105_STM32F105_rcc_v1_0 = @import("clocktrees/STM32F105_STM32F105_rcc_v1_0.zig");
+pub const STM32F105_STM32F105_rcc_v1_0 = @import("clocktrees/STM32F105_STM32F105_rcc_v1_0.zig");
 
-const STM32U5_9_A_STM32U5_rcc_v1_1 = @import("clocktrees/STM32U5_9_A_STM32U5_rcc_v1_1.zig");
+pub const STM32U5_9_A_STM32U5_rcc_v1_1 = @import("clocktrees/STM32U5_9_A_STM32U5_rcc_v1_1.zig");
 
-const STM32WBA_STM32WBA_rcc_v1_0 = @import("clocktrees/STM32WBA_STM32WBA_rcc_v1_0.zig");
+pub const STM32WBA_STM32WBA_rcc_v1_0 = @import("clocktrees/STM32WBA_STM32WBA_rcc_v1_0.zig");
 
-const @"STM32F4_F469-F479_STM32F469-rcc_v1_0" = @import("clocktrees/STM32F4_F469-F479_STM32F469-rcc_v1_0.zig");
+pub const @"STM32F4_F469-F479_STM32F469-rcc_v1_0" = @import("clocktrees/STM32F4_F469-F479_STM32F469-rcc_v1_0.zig");
 
-const @"STM32G4-479_STM32G4-479_rcc_v1_0" = @import("clocktrees/STM32G4-479_STM32G4-479_rcc_v1_0.zig");
+pub const @"STM32G4-479_STM32G4-479_rcc_v1_0" = @import("clocktrees/STM32G4-479_STM32G4-479_rcc_v1_0.zig");
 
-const STM32H723_STM32H723_rcc_v1_0 = @import("clocktrees/STM32H723_STM32H723_rcc_v1_0.zig");
+pub const STM32H723_STM32H723_rcc_v1_0 = @import("clocktrees/STM32H723_STM32H723_rcc_v1_0.zig");
 
-const @"STM32G0-512_STM32G0-512_rcc_v1_0" = @import("clocktrees/STM32G0-512_STM32G0-512_rcc_v1_0.zig");
+pub const @"STM32G0-512_STM32G0-512_rcc_v1_0" = @import("clocktrees/STM32G0-512_STM32G0-512_rcc_v1_0.zig");
 
-const @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0" = @import("clocktrees/STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0.zig");
+pub const @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0" = @import("clocktrees/STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0.zig");
 
-const STM32G454_STM32G454_rcc_v1_0 = @import("clocktrees/STM32G454_STM32G454_rcc_v1_0.zig");
+pub const STM32G454_STM32G454_rcc_v1_0 = @import("clocktrees/STM32G454_STM32G454_rcc_v1_0.zig");
 
-const STM32H7_STM32H7_rcc_v1_0 = @import("clocktrees/STM32H7_STM32H7_rcc_v1_0.zig");
+pub const STM32H7_STM32H7_rcc_v1_0 = @import("clocktrees/STM32H7_STM32H7_rcc_v1_0.zig");
 
-const @"STM32F410_STM32F410-rcc_v1_0" = @import("clocktrees/STM32F410_STM32F410-rcc_v1_0.zig");
+pub const @"STM32F410_STM32F410-rcc_v1_0" = @import("clocktrees/STM32F410_STM32F410-rcc_v1_0.zig");
 
-const STM32WB1_STM32WB1_rcc_v1_0 = @import("clocktrees/STM32WB1_STM32WB1_rcc_v1_0.zig");
+pub const STM32WB1_STM32WB1_rcc_v1_0 = @import("clocktrees/STM32WB1_STM32WB1_rcc_v1_0.zig");
 
-const STM32L1_STM32L1_rcc_v1_0 = @import("clocktrees/STM32L1_STM32L1_rcc_v1_0.zig");
+pub const STM32L1_STM32L1_rcc_v1_0 = @import("clocktrees/STM32L1_STM32L1_rcc_v1_0.zig");
 
-const STM32F777_STM32F777_rcc_v1_0 = @import("clocktrees/STM32F777_STM32F777_rcc_v1_0.zig");
+pub const STM32F777_STM32F777_rcc_v1_0 = @import("clocktrees/STM32F777_STM32F777_rcc_v1_0.zig");
 
-const STM32H5_STM32H5_rcc_v1_0 = @import("clocktrees/STM32H5_STM32H5_rcc_v1_0.zig");
+pub const STM32H5_STM32H5_rcc_v1_0 = @import("clocktrees/STM32H5_STM32H5_rcc_v1_0.zig");
 
-const STM32G0_STM32G06_rcc_v1_0 = @import("clocktrees/STM32G0_STM32G06_rcc_v1_0.zig");
+pub const STM32G0_STM32G06_rcc_v1_0 = @import("clocktrees/STM32G0_STM32G06_rcc_v1_0.zig");
 
-const STM32L4_STM32L4_rcc_v1_0 = @import("clocktrees/STM32L4_STM32L4_rcc_v1_0.zig");
+pub const STM32L4_STM32L4_rcc_v1_0 = @import("clocktrees/STM32L4_STM32L4_rcc_v1_0.zig");
 
-const STM32H7AB_STM32H7AB_rcc_v1_0 = @import("clocktrees/STM32H7AB_STM32H7AB_rcc_v1_0.zig");
+pub const STM32H7AB_STM32H7AB_rcc_v1_0 = @import("clocktrees/STM32H7AB_STM32H7AB_rcc_v1_0.zig");
 
-const STM32U5_STM32U5_rcc_v1_0 = @import("clocktrees/STM32U5_STM32U5_rcc_v1_0.zig");
+pub const STM32U5_STM32U5_rcc_v1_0 = @import("clocktrees/STM32U5_STM32U5_rcc_v1_0.zig");
 
-const STM32L0_STM32L051_rcc_v1_0 = @import("clocktrees/STM32L0_STM32L051_rcc_v1_0.zig");
+pub const STM32L0_STM32L051_rcc_v1_0 = @import("clocktrees/STM32L0_STM32L051_rcc_v1_0.zig");
 
-const STM32F7_STM32F7_rcc_v1_0 = @import("clocktrees/STM32F7_STM32F7_rcc_v1_0.zig");
+pub const STM32F7_STM32F7_rcc_v1_0 = @import("clocktrees/STM32F7_STM32F7_rcc_v1_0.zig");
 
-const STM32C0_STM32C0_rcc_v1_0 = @import("clocktrees/STM32C0_STM32C0_rcc_v1_0.zig");
+pub const STM32C0_STM32C0_rcc_v1_0 = @import("clocktrees/STM32C0_STM32C0_rcc_v1_0.zig");
 
-const STM32G4_STM32G4_rcc_v1_0 = @import("clocktrees/STM32G4_STM32G4_rcc_v1_0.zig");
+pub const STM32G4_STM32G4_rcc_v1_0 = @import("clocktrees/STM32G4_STM32G4_rcc_v1_0.zig");
 
-const STM32W_STM32W_rcc_v1_0 = @import("clocktrees/STM32W_STM32W_rcc_v1_0.zig");
+pub const STM32W_STM32W_rcc_v1_0 = @import("clocktrees/STM32W_STM32W_rcc_v1_0.zig");
 
-const STM32F091_STM32F091_rcc_v1_0 = @import("clocktrees/STM32F091_STM32F091_rcc_v1_0.zig");
+pub const STM32F091_STM32F091_rcc_v1_0 = @import("clocktrees/STM32F091_STM32F091_rcc_v1_0.zig");
 
-const STM32F722_STM32F722_rcc_v1_0 = @import("clocktrees/STM32F722_STM32F722_rcc_v1_0.zig");
+pub const STM32F722_STM32F722_rcc_v1_0 = @import("clocktrees/STM32F722_STM32F722_rcc_v1_0.zig");
 
-const STM32U0_64_STM32U0_64_rcc_v1_0 = @import("clocktrees/STM32U0_64_STM32U0_64_rcc_v1_0.zig");
+pub const STM32U0_64_STM32U0_64_rcc_v1_0 = @import("clocktrees/STM32U0_64_STM32U0_64_rcc_v1_0.zig");
 
-const STM32L4x6_STM32L4x6_rcc_v1_0 = @import("clocktrees/STM32L4x6_STM32L4x6_rcc_v1_0.zig");
+pub const STM32L4x6_STM32L4x6_rcc_v1_0 = @import("clocktrees/STM32L4x6_STM32L4x6_rcc_v1_0.zig");
 
-const STM32L46_STM32L46_rcc_v1_0 = @import("clocktrees/STM32L46_STM32L46_rcc_v1_0.zig");
+pub const STM32L46_STM32L46_rcc_v1_0 = @import("clocktrees/STM32L46_STM32L46_rcc_v1_0.zig");
 
-const STM32H5_512_STM32H5_rcc_v1_512_0 = @import("clocktrees/STM32H5_512_STM32H5_rcc_v1_512_0.zig");
+pub const STM32H5_512_STM32H5_rcc_v1_512_0 = @import("clocktrees/STM32H5_512_STM32H5_rcc_v1_512_0.zig");
 
-const STM32H7RS_STM32H7RS_rcc_v1_0 = @import("clocktrees/STM32H7RS_STM32H7RS_rcc_v1_0.zig");
+pub const STM32H7RS_STM32H7RS_rcc_v1_0 = @import("clocktrees/STM32H7RS_STM32H7RS_rcc_v1_0.zig");
 
-const STM32F373_STM32F3_rcc_v1_0 = @import("clocktrees/STM32F373_STM32F3_rcc_v1_0.zig");
+pub const STM32F373_STM32F3_rcc_v1_0 = @import("clocktrees/STM32F373_STM32F3_rcc_v1_0.zig");
 
-const @"STM32F411_STM32F411-rcc_v1_0" = @import("clocktrees/STM32F411_STM32F411-rcc_v1_0.zig");
+pub const @"STM32F411_STM32F411-rcc_v1_0" = @import("clocktrees/STM32F411_STM32F411-rcc_v1_0.zig");
 
-const STM32L4x2_STM32L4x2_rcc_v1_0 = @import("clocktrees/STM32L4x2_STM32L4x2_rcc_v1_0.zig");
+pub const STM32L4x2_STM32L4x2_rcc_v1_0 = @import("clocktrees/STM32L4x2_STM32L4x2_rcc_v1_0.zig");
 
-const STM32H5_128_STM32H5_rcc_v1_128_0 = @import("clocktrees/STM32H5_128_STM32H5_rcc_v1_128_0.zig");
+pub const STM32H5_128_STM32H5_rcc_v1_128_0 = @import("clocktrees/STM32H5_128_STM32H5_rcc_v1_128_0.zig");
 
-const STM32F102_STM32F102_rcc_v1_0 = @import("clocktrees/STM32F102_STM32F102_rcc_v1_0.zig");
+pub const STM32F102_STM32F102_rcc_v1_0 = @import("clocktrees/STM32F102_STM32F102_rcc_v1_0.zig");
 
-const @"STM32F413_STM32F413-rcc_v1_0" = @import("clocktrees/STM32F413_STM32F413-rcc_v1_0.zig");
+pub const @"STM32F413_STM32F413-rcc_v1_0" = @import("clocktrees/STM32F413_STM32F413-rcc_v1_0.zig");
 
-const STM32F303_STM32F303E_rcc_v1_0 = @import("clocktrees/STM32F303_STM32F303E_rcc_v1_0.zig");
+pub const STM32F303_STM32F303E_rcc_v1_0 = @import("clocktrees/STM32F303_STM32F303E_rcc_v1_0.zig");
 
-const STM32U073RBIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073RBIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -170,7 +170,7 @@ const STM32U073RBIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA64", {} },
     .{ "STM32U073RBIx", {} },
 }));
-const STM32H743VGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743VGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -273,7 +273,7 @@ const STM32H743VGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H743VGTx", {} },
 }));
-const @"STM32H742A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -375,7 +375,7 @@ const @"STM32H742A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA169", {} },
     .{ "STM32H742A(G-I)Ix", {} },
 }));
-const @"STM32L475R(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L475R(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -439,7 +439,7 @@ const @"STM32L475R(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L475R(C-E-G)Tx", {} },
 }));
-const @"STM32F101Z(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101Z(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -475,7 +475,7 @@ const @"STM32F101Z(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP144", {} },
     .{ "STM32F101Z(C-D-E)Tx", {} },
 }));
-const STM32L552CETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552CETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -552,7 +552,7 @@ const STM32L552CETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32L552CETxP", {} },
 }));
-const STM32H743IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -656,7 +656,7 @@ const STM32H743IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176+25", {} },
     .{ "STM32H743IIKx", {} },
 }));
-const STM32U083RCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083RCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -717,7 +717,7 @@ const STM32U083RCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA64", {} },
     .{ "STM32U083RCIx", {} },
 }));
-const STM32H7B3IITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3IITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -827,7 +827,7 @@ const STM32H7B3IITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP176", {} },
     .{ "STM32H7B3IITxQ", {} },
 }));
-const STM32L081KZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L081KZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -862,7 +862,7 @@ const STM32L081KZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32L081KZUx", {} },
 }));
-const @"STM32F479N(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479N(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -938,7 +938,7 @@ const @"STM32F479N(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "TFBGA216", {} },
     .{ "STM32F479N(G-I)Hx", {} },
 }));
-const STM32H563AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1052,7 +1052,7 @@ const STM32H563AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H563AIIx", {} },
 }));
-const STM32L552MEYxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552MEYxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1131,7 +1131,7 @@ const STM32L552MEYxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP81", {} },
     .{ "STM32L552MEYxP", {} },
 }));
-const STM32F423ZHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423ZHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -1206,7 +1206,7 @@ const STM32F423ZHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "LQFP144", {} },
     .{ "STM32F423ZHTx", {} },
 }));
-const STM32U535VCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -1307,7 +1307,7 @@ const STM32U535VCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32U535VCTxQ", {} },
 }));
-const STM32L412CBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412CBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1351,7 +1351,7 @@ const STM32L412CBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32L412CBTx", {} },
 }));
-const @"STM32L452R(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L452R(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -1404,7 +1404,7 @@ const @"STM32L452R(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA64", {} },
     .{ "STM32L452R(C-E)Ix", {} },
 }));
-const @"STM32L471V(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L471V(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1466,7 +1466,7 @@ const @"STM32L471V(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32L471V(E-G)Tx", {} },
 }));
-const STM32WB1MMCHx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB1MMCHx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE494", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -1505,7 +1505,7 @@ const STM32WB1MMCHx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LGA77", {} },
     .{ "STM32WB1MMCHx", {} },
 }));
-const @"STM32F413C(G-H)Ux" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413C(G-H)Ux" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -1573,7 +1573,7 @@ const @"STM32F413C(G-H)Ux" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "UFQFPN48", {} },
     .{ "STM32F413C(G-H)Ux", {} },
 }));
-const STM32WB5MMGHx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB5MMGHx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -1624,7 +1624,7 @@ const STM32WB5MMGHx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "LGA86", {} },
     .{ "STM32WB5MMGHx", {} },
 }));
-const STM32G484MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1709,7 +1709,7 @@ const STM32G484MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP81", {} },
     .{ "STM32G484MEYx", {} },
 }));
-const STM32L4A6QGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6QGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1781,7 +1781,7 @@ const STM32L4A6QGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L4A6QGIxP", {} },
 }));
-const STM32F030R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -1813,7 +1813,7 @@ const STM32F030R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F030R8Tx", {} },
 }));
-const STM32G441KBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441KBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -1876,7 +1876,7 @@ const STM32G441KBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32G441KBUx", {} },
 }));
-const STM32F051R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -1916,7 +1916,7 @@ const STM32F051R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F051R8Tx", {} },
 }));
-const @"STM32F767I(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F767I(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2001,7 +2001,7 @@ const @"STM32F767I(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP176", {} },
     .{ "STM32F767I(G-I)Tx", {} },
 }));
-const @"STM32F417Z(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F417Z(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2067,7 +2067,7 @@ const @"STM32F417Z(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "LQFP144", {} },
     .{ "STM32F417Z(E-G)Tx", {} },
 }));
-const STM32F030K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -2094,7 +2094,7 @@ const STM32F030K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP32", {} },
     .{ "STM32F030K6Tx", {} },
 }));
-const @"STM32F101C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -2122,7 +2122,7 @@ const @"STM32F101C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F101C(8-B)Tx", {} },
 }));
-const STM32U599ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2246,7 +2246,7 @@ const STM32U599ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U599ZJTxQ", {} },
 }));
-const STM32L562MEYxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562MEYxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2328,7 +2328,7 @@ const STM32L562MEYxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP81", {} },
     .{ "STM32L562MEYxP", {} },
 }));
-const @"STM32L433R(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L433R(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -2380,7 +2380,7 @@ const @"STM32L433R(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L433R(B-C)Tx", {} },
 }));
-const STM32L462VEIx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462VEIx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -2434,7 +2434,7 @@ const STM32L462VEIx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L462VEIx", {} },
 }));
-const STM32WL5MOCHx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WL5MOCHx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -2495,7 +2495,7 @@ const STM32WL5MOCHx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LGA92", {} },
     .{ "STM32WL5MOCHx", {} },
 }));
-const @"STM32F103V(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103V(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2528,7 +2528,7 @@ const @"STM32F103V(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F103V(8-B)Tx", {} },
 }));
-const @"STM32G030C(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G030C(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -2559,7 +2559,7 @@ const @"STM32G030C(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP48", {} },
     .{ "STM32G030C(6-8)Tx", {} },
 }));
-const STM32L412TBYx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412TBYx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2600,7 +2600,7 @@ const STM32L412TBYx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP36", {} },
     .{ "STM32L412TBYx", {} },
 }));
-const @"STM32F072V(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F072V(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -2647,7 +2647,7 @@ const @"STM32F072V(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32F072V(8-B)Tx", {} },
 }));
-const STM32U5A5ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2772,7 +2772,7 @@ const STM32U5A5ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP150", {} },
     .{ "STM32U5A5ZJYxQ", {} },
 }));
-const @"STM32F031F(4-6)Px" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F031F(4-6)Px" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -2801,7 +2801,7 @@ const @"STM32F031F(4-6)Px" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "TSSOP20", {} },
     .{ "STM32F031F(4-6)Px", {} },
 }));
-const @"STM32L072K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -2842,7 +2842,7 @@ const @"STM32L072K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L072K(B-Z)Tx", {} },
 }));
-const @"STM32H7A3R(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3R(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -2938,7 +2938,7 @@ const @"STM32H7A3R(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32H7A3R(G-I)Tx", {} },
 }));
-const STM32L063C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L063C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -2979,7 +2979,7 @@ const STM32L063C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L063C8Ux", {} },
 }));
-const STM32F051K6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051K6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -3017,7 +3017,7 @@ const STM32F051K6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN32", {} },
     .{ "STM32F051K6Ux", {} },
 }));
-const @"STM32L082K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L082K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -3059,7 +3059,7 @@ const @"STM32L082K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L082K(B-Z)Tx", {} },
 }));
-const @"STM32L072R(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072R(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -3103,7 +3103,7 @@ const @"STM32L072R(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA64", {} },
     .{ "STM32L072R(B-Z)Ix", {} },
 }));
-const @"STM32L151V(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151V(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -3143,7 +3143,7 @@ const @"STM32L151V(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32L151V(8-B)Tx", {} },
 }));
-const STM32WLE4J8Ix = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE4J8Ix = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -3197,7 +3197,7 @@ const STM32WLE4J8Ix = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WLE4J8Ix", {} },
 }));
-const @"STM32F373R(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F373R(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -3254,7 +3254,7 @@ const @"STM32F373R(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F373R(8-B-C)Tx", {} },
 }));
-const STM32F098VCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098VCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -3303,7 +3303,7 @@ const STM32F098VCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA100", {} },
     .{ "STM32F098VCHx", {} },
 }));
-const STM32L4S5ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S5ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -3372,7 +3372,7 @@ const STM32L4S5ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32L4S5ZITx", {} },
 }));
-const STM32WB55REVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55REVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -3423,7 +3423,7 @@ const STM32WB55REVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "VFQFPN68", {} },
     .{ "STM32WB55REVx", {} },
 }));
-const @"STM32L072V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -3467,7 +3467,7 @@ const @"STM32L072V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA100", {} },
     .{ "STM32L072V(B-Z)Ix", {} },
 }));
-const STM32F769NGHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F769NGHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -3553,7 +3553,7 @@ const STM32F769NGHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA216", {} },
     .{ "STM32F769NGHx", {} },
 }));
-const STM32L063R8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L063R8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -3594,7 +3594,7 @@ const STM32L063R8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32L063R8Tx", {} },
 }));
-const STM32F303VCYx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F303VCYx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -3655,7 +3655,7 @@ const STM32F303VCYx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP100", {} },
     .{ "STM32F303VCYx", {} },
 }));
-const STM32G411MBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411MBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -3714,7 +3714,7 @@ const STM32G411MBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP80", {} },
     .{ "STM32G411MBTx", {} },
 }));
-const @"STM32F091R(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F091R(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -3763,7 +3763,7 @@ const @"STM32F091R(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F091R(B-C)Tx", {} },
 }));
-const @"STM32G0C1K(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1K(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -3826,7 +3826,7 @@ const @"STM32G0C1K(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.
     .{ "LQFP32", {} },
     .{ "STM32G0C1K(C-E)TxN", {} },
 }));
-const STM32G441CBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441CBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -3891,7 +3891,7 @@ const STM32G441CBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32G441CBUx", {} },
 }));
-const STM32F767ZGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F767ZGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -3976,7 +3976,7 @@ const STM32F767ZGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32F767ZGTx", {} },
 }));
-const @"STM32L496A(E-G)Ix" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L496A(E-G)Ix" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4047,7 +4047,7 @@ const @"STM32L496A(E-G)Ix" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA169", {} },
     .{ "STM32L496A(E-G)Ix", {} },
 }));
-const STM32G081RBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081RBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -4098,7 +4098,7 @@ const STM32G081RBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32G081RBTx", {} },
 }));
-const STM32H7R3V8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3V8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4194,7 +4194,7 @@ const STM32H7R3V8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H7R3V8Hx", {} },
 }));
-const @"STM32F101R(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101R(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -4229,7 +4229,7 @@ const @"STM32F101R(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP64", {} },
     .{ "STM32F101R(C-D-E)Tx", {} },
 }));
-const @"STM32F101Z(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101Z(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -4271,7 +4271,7 @@ const @"STM32F101Z(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32F101Z(F-G)Tx", {} },
 }));
-const STM32H533ZEJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533ZEJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4364,7 +4364,7 @@ const STM32H533ZEJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFBGA144", {} },
     .{ "STM32H533ZEJx", {} },
 }));
-const STM32U575VITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575VITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -4480,7 +4480,7 @@ const STM32U575VITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32U575VITx", {} },
 }));
-const STM32G431CBYx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G431CBYx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4543,7 +4543,7 @@ const STM32G431CBYx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP49", {} },
     .{ "STM32G431CBYx", {} },
 }));
-const @"STM32H7A3I(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3I(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4649,7 +4649,7 @@ const @"STM32H7A3I(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP176", {} },
     .{ "STM32H7A3I(G-I)TxQ", {} },
 }));
-const @"STM32G0C1M(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1M(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -4713,7 +4713,7 @@ const @"STM32G0C1M(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "LQFP80", {} },
     .{ "STM32G0C1M(C-E)Tx", {} },
 }));
-const STM32H755IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H755IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4832,7 +4832,7 @@ const STM32H755IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H755IITx", {} },
 }));
-const STM32U073MBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073MBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -4892,7 +4892,7 @@ const STM32U073MBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP80", {} },
     .{ "STM32U073MBTx", {} },
 }));
-const STM32G484QETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484QETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -4978,7 +4978,7 @@ const STM32G484QETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP128", {} },
     .{ "STM32G484QETx", {} },
 }));
-const STM32U535CCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -5075,7 +5075,7 @@ const STM32U535CCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U535CCTxQ", {} },
 }));
-const STM32L151RCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151RCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -5121,7 +5121,7 @@ const STM32L151RCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP64", {} },
     .{ "STM32L151RCYx", {} },
 }));
-const @"STM32G0B1R(B-C-E)IxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1R(B-C-E)IxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -5183,7 +5183,7 @@ const @"STM32G0B1R(B-C-E)IxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(st
     .{ "UFBGA64", {} },
     .{ "STM32G0B1R(B-C-E)IxN", {} },
 }));
-const @"STM32F411C(C-E)Ux" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F411C(C-E)Ux" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE431", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -5232,7 +5232,7 @@ const @"STM32F411C(C-E)Ux" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.Stati
     .{ "UFQFPN48", {} },
     .{ "STM32F411C(C-E)Ux", {} },
 }));
-const STM32F423RHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423RHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -5304,7 +5304,7 @@ const STM32F423RHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "LQFP64", {} },
     .{ "STM32F423RHTx", {} },
 }));
-const STM32F733VEYx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F733VEYx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -5373,7 +5373,7 @@ const STM32F733VEYx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP100", {} },
     .{ "STM32F733VEYx", {} },
 }));
-const @"STM32L031G(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031G(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -5401,7 +5401,7 @@ const @"STM32L031G(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN28", {} },
     .{ "STM32L031G(4-6)Ux", {} },
 }));
-const STM32U535RBIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RBIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -5500,7 +5500,7 @@ const STM32U535RBIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA64", {} },
     .{ "STM32U535RBIxQ", {} },
 }));
-const STM32L476ZGTxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L476ZGTxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -5566,7 +5566,7 @@ const STM32L476ZGTxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32L476ZGTxP", {} },
 }));
-const @"STM32F410T(8-B)Yx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F410T(8-B)Yx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE458", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -5602,7 +5602,7 @@ const @"STM32F410T(8-B)Yx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.Stati
     .{ "WLCSP36", {} },
     .{ "STM32F410T(8-B)Yx", {} },
 }));
-const STM32WBA54CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA54CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -5672,7 +5672,7 @@ const STM32WBA54CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WBA54CEUx", {} },
 }));
-const STM32G411R8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411R8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -5731,7 +5731,7 @@ const STM32G411R8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32G411R8Tx", {} },
 }));
-const STM32H725IEKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725IEKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -5843,7 +5843,7 @@ const STM32H725IEKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H725IEKx", {} },
 }));
-const STM32H723VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -5954,7 +5954,7 @@ const STM32H723VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H723VGTx", {} },
 }));
-const STM32WLE5CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE5CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -6009,7 +6009,7 @@ const STM32WLE5CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WLE5CCUx", {} },
 }));
-const STM32F358CCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F358CCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6066,7 +6066,7 @@ const STM32F358CCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32F358CCTx", {} },
 }));
-const STM32U535CBUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CBUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -6163,7 +6163,7 @@ const STM32U535CBUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U535CBUxQ", {} },
 }));
-const @"STM32F413V(G-H)Hx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413V(G-H)Hx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -6237,7 +6237,7 @@ const @"STM32F413V(G-H)Hx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA100", {} },
     .{ "STM32F413V(G-H)Hx", {} },
 }));
-const STM32G4A1VETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1VETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6308,7 +6308,7 @@ const STM32G4A1VETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32G4A1VETx", {} },
 }));
-const STM32H523VCIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523VCIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6398,7 +6398,7 @@ const STM32H523VCIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFBGA100", {} },
     .{ "STM32H523VCIx", {} },
 }));
-const STM32H7S7L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S7L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6520,7 +6520,7 @@ const STM32H7S7L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "TFBGA225_HEXA_SMPS", {} },
     .{ "STM32H7S7L8HxH", {} },
 }));
-const STM32U575CIUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CIUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -6629,7 +6629,7 @@ const STM32U575CIUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U575CIUx", {} },
 }));
-const STM32U5A9ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A9ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6759,7 +6759,7 @@ const STM32U5A9ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP150", {} },
     .{ "STM32U5A9ZJYxQ", {} },
 }));
-const @"STM32G030K(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G030K(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -6790,7 +6790,7 @@ const @"STM32G030K(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP32", {} },
     .{ "STM32G030K(6-8)Tx", {} },
 }));
-const STM32L4A6RGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6RGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6861,7 +6861,7 @@ const STM32L4A6RGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32L4A6RGTxP", {} },
 }));
-const @"STM32F446Z(C-E)Hx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F446Z(C-E)Hx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE421", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -6930,7 +6930,7 @@ const @"STM32F446Z(C-E)Hx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA144", {} },
     .{ "STM32F446Z(C-E)Hx", {} },
 }));
-const STM32L4P5QGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5QGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7002,7 +7002,7 @@ const STM32L4P5QGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L4P5QGIxP", {} },
 }));
-const STM32F733IEKx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F733IEKx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7074,7 +7074,7 @@ const STM32F733IEKx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32F733IEKx", {} },
 }));
-const STM32H563ZITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563ZITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7187,7 +7187,7 @@ const STM32H563ZITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32H563ZITxQ", {} },
 }));
-const STM32WBA55UEIx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA55UEIx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -7257,7 +7257,7 @@ const STM32WBA55UEIx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFBGA59", {} },
     .{ "STM32WBA55UEIx", {} },
 }));
-const STM32L476JGYxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L476JGYxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7322,7 +7322,7 @@ const STM32L476JGYxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP72", {} },
     .{ "STM32L476JGYxP", {} },
 }));
-const STM32U5G9ZJJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G9ZJJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7455,7 +7455,7 @@ const STM32U5G9ZJJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA144", {} },
     .{ "STM32U5G9ZJJxQ", {} },
 }));
-const @"STM32F105R(8-B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F105R(8-B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE418", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7499,7 +7499,7 @@ const @"STM32F105R(8-B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP64", {} },
     .{ "STM32F105R(8-B-C)Tx", {} },
 }));
-const STM32L412TBYxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412TBYxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7540,7 +7540,7 @@ const STM32L412TBYxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP36", {} },
     .{ "STM32L412TBYxP", {} },
 }));
-const @"STM32F765Z(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765Z(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7623,7 +7623,7 @@ const @"STM32F765Z(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32F765Z(G-I)Tx", {} },
 }));
-const STM32F303C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F303C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7665,7 +7665,7 @@ const STM32F303C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32F303C8Yx", {} },
 }));
-const STM32H562RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7769,7 +7769,7 @@ const STM32H562RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32H562RITx", {} },
 }));
-const @"STM32L051C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -7802,7 +7802,7 @@ const @"STM32L051C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L051C(6-8)Ux", {} },
 }));
-const STM32F756IGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756IGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7884,7 +7884,7 @@ const STM32F756IGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32F756IGTx", {} },
 }));
-const @"STM32G474C(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474C(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -7965,7 +7965,7 @@ const @"STM32G474C(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32G474C(B-C-E)Tx", {} },
 }));
-const STM32F072RBIx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F072RBIx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -8012,7 +8012,7 @@ const STM32F072RBIx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32F072RBIx", {} },
 }));
-const STM32H723ZGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723ZGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -8124,7 +8124,7 @@ const STM32H723ZGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H723ZGIx", {} },
 }));
-const STM32F051C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -8162,7 +8162,7 @@ const STM32F051C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F051C6Tx", {} },
 }));
-const STM32H743ZGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743ZGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -8266,7 +8266,7 @@ const STM32H743ZGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H743ZGTx", {} },
 }));
-const STM32WBA55CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA55CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -8336,7 +8336,7 @@ const STM32WBA55CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WBA55CGUx", {} },
 }));
-const @"STM32L476Z(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L476Z(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -8402,7 +8402,7 @@ const @"STM32L476Z(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP144", {} },
     .{ "STM32L476Z(E-G)Tx", {} },
 }));
-const @"STM32C031F(4-6)Px" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C031F(4-6)Px" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE453", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -8434,7 +8434,7 @@ const @"STM32C031F(4-6)Px" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "TSSOP20", {} },
     .{ "STM32C031F(4-6)Px", {} },
 }));
-const @"STM32L152R(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152R(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -8475,7 +8475,7 @@ const @"STM32L152R(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP64", {} },
     .{ "STM32L152R(6-8-B)TxA", {} },
 }));
-const STM32WL55JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WL55JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -8536,7 +8536,7 @@ const STM32WL55JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WL55JCIx", {} },
 }));
-const STM32U5F9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -8664,7 +8664,7 @@ const STM32U5F9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U5F9ZJTxQ", {} },
 }));
-const STM32L4S9AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S9AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -8736,7 +8736,7 @@ const STM32L4S9AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32L4S9AIIx", {} },
 }));
-const @"STM32F417I(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F417I(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -8802,7 +8802,7 @@ const @"STM32F417I(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "LQFP176", {} },
     .{ "STM32F417I(E-G)Tx", {} },
 }));
-const STM32L151VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -8848,7 +8848,7 @@ const STM32L151VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32L151VCTxA", {} },
 }));
-const STM32WLE4JBIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE4JBIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -8902,7 +8902,7 @@ const STM32WLE4JBIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WLE4JBIx", {} },
 }));
-const STM32L162RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -8950,7 +8950,7 @@ const STM32L162RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L162RCTxA", {} },
 }));
-const STM32U535JEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535JEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -9048,7 +9048,7 @@ const STM32U535JEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP72", {} },
     .{ "STM32U535JEYxQ", {} },
 }));
-const @"STM32H7A3L(G-I)HxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3L(G-I)HxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9154,7 +9154,7 @@ const @"STM32H7A3L(G-I)HxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "TFBGA225", {} },
     .{ "STM32H7A3L(G-I)HxQ", {} },
 }));
-const STM32H725VETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725VETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9263,7 +9263,7 @@ const STM32H725VETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H725VETx", {} },
 }));
-const @"STM32L431C(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431C(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -9311,7 +9311,7 @@ const @"STM32L431C(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L431C(B-C)Tx", {} },
 }));
-const STM32F777NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9398,7 +9398,7 @@ const STM32F777NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA216", {} },
     .{ "STM32F777NIHx", {} },
 }));
-const STM32H523CCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523CCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9483,7 +9483,7 @@ const STM32H523CCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32H523CCTx", {} },
 }));
-const @"STM32F401V(B-C)Hx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401V(B-C)Hx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE423", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -9528,7 +9528,7 @@ const @"STM32F401V(B-C)Hx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "UFBGA100", {} },
     .{ "STM32F401V(B-C)Hx", {} },
 }));
-const STM32L412CBUxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412CBUxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9572,7 +9572,7 @@ const STM32L412CBUxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFQFPN48", {} },
     .{ "STM32L412CBUxP", {} },
 }));
-const @"STM32L052K(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052K(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -9607,7 +9607,7 @@ const @"STM32L052K(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L052K(6-8)Tx", {} },
 }));
-const STM32U575VITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575VITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -9723,7 +9723,7 @@ const STM32U575VITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32U575VITxQ", {} },
 }));
-const @"STM32F745Z(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F745Z(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9802,7 +9802,7 @@ const @"STM32F745Z(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP144", {} },
     .{ "STM32F745Z(E-G)Tx", {} },
 }));
-const STM32L162VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -9850,7 +9850,7 @@ const STM32L162VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L162VCTx", {} },
 }));
-const @"STM32F437I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F437I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9923,7 +9923,7 @@ const @"STM32F437I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "UFBGA176", {} },
     .{ "STM32F437I(G-I)Hx", {} },
 }));
-const @"STM32F407V(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F407V(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -9987,7 +9987,7 @@ const @"STM32F407V(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "LQFP100", {} },
     .{ "STM32F407V(E-G)Tx", {} },
 }));
-const @"STM32L051K(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051K(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -10016,7 +10016,7 @@ const @"STM32L051K(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L051K(6-8)Tx", {} },
 }));
-const STM32L486VGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L486VGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10083,7 +10083,7 @@ const STM32L486VGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L486VGTx", {} },
 }));
-const STM32L152ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -10132,7 +10132,7 @@ const STM32L152ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L152ZETx", {} },
 }));
-const STM32U535REIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535REIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -10231,7 +10231,7 @@ const STM32U535REIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32U535REIx", {} },
 }));
-const @"STM32F100R(4-6)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100R(4-6)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -10263,7 +10263,7 @@ const @"STM32F100R(4-6)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F100R(4-6)Tx", {} },
 }));
-const STM32G414MCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414MCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10332,7 +10332,7 @@ const STM32G414MCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP80", {} },
     .{ "STM32G414MCTx", {} },
 }));
-const @"STM32F103R(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10377,7 +10377,7 @@ const @"STM32F103R(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP64", {} },
     .{ "STM32F103R(C-D-E)Tx", {} },
 }));
-const @"STM32G051G(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G051G(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -10418,7 +10418,7 @@ const @"STM32G051G(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFQFPN28", {} },
     .{ "STM32G051G(6-8)Ux", {} },
 }));
-const STM32U5F7VITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F7VITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10544,7 +10544,7 @@ const STM32U5F7VITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U5F7VITx", {} },
 }));
-const STM32L021F4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L021F4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -10572,7 +10572,7 @@ const STM32L021F4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "TSSOP20", {} },
     .{ "STM32L021F4Px", {} },
 }));
-const STM32L476VGYxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L476VGYxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10637,7 +10637,7 @@ const STM32L476VGYxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP99", {} },
     .{ "STM32L476VGYxP", {} },
 }));
-const @"STM32H7A3V(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3V(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10740,7 +10740,7 @@ const @"STM32H7A3V(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP100", {} },
     .{ "STM32H7A3V(G-I)TxQ", {} },
 }));
-const @"STM32L031K(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031K(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -10768,7 +10768,7 @@ const @"STM32L031K(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L031K(4-6)Ux", {} },
 }));
-const @"STM32F412C(E-G)Ux" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412C(E-G)Ux" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -10829,7 +10829,7 @@ const @"STM32F412C(E-G)Ux" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "UFQFPN48", {} },
     .{ "STM32F412C(E-G)Ux", {} },
 }));
-const STM32F051C8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051C8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -10869,7 +10869,7 @@ const STM32F051C8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F051C8Tx", {} },
 }));
-const STM32G411CBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411CBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -10928,7 +10928,7 @@ const STM32G411CBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32G411CBUx", {} },
 }));
-const @"STM32L052K(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052K(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -10963,7 +10963,7 @@ const @"STM32L052K(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L052K(6-8)Ux", {} },
 }));
-const STM32H7S7I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S7I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11078,7 +11078,7 @@ const STM32H7S7I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H7S7I8Kx", {} },
 }));
-const STM32G070RBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G070RBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -11114,7 +11114,7 @@ const STM32G070RBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32G070RBTx", {} },
 }));
-const STM32U073HCYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073HCYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -11174,7 +11174,7 @@ const STM32U073HCYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "WLCSP42", {} },
     .{ "STM32U073HCYx", {} },
 }));
-const STM32F058C8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F058C8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -11214,7 +11214,7 @@ const STM32F058C8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32F058C8Ux", {} },
 }));
-const STM32H7S3Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11332,7 +11332,7 @@ const STM32H7S3Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H7S3Z8Jx", {} },
 }));
-const STM32L462VETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462VETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -11386,7 +11386,7 @@ const STM32L462VETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L462VETx", {} },
 }));
-const STM32L422RBIx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422RBIx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11431,7 +11431,7 @@ const STM32L422RBIx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA64", {} },
     .{ "STM32L422RBIx", {} },
 }));
-const STM32L412RBIx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412RBIx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11475,7 +11475,7 @@ const STM32L412RBIx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA64", {} },
     .{ "STM32L412RBIx", {} },
 }));
-const @"STM32G471V(C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471V(C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11547,7 +11547,7 @@ const @"STM32G471V(C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "TFBGA100", {} },
     .{ "STM32G471V(C-E)Hx", {} },
 }));
-const @"STM32H742I(G-I)Kx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742I(G-I)Kx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11649,7 +11649,7 @@ const @"STM32H742I(G-I)Kx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA176+25", {} },
     .{ "STM32H742I(G-I)Kx", {} },
 }));
-const @"STM32G474V(B-C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474V(B-C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11734,7 +11734,7 @@ const @"STM32G474V(B-C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA100", {} },
     .{ "STM32G474V(B-C-E)Hx", {} },
 }));
-const @"STM32L073V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L073V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -11779,7 +11779,7 @@ const @"STM32L073V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L073V(B-Z)Tx", {} },
 }));
-const @"STM32F303R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -11821,7 +11821,7 @@ const @"STM32F303R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32F303R(6-8)Tx", {} },
 }));
-const @"STM32L431C(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431C(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -11869,7 +11869,7 @@ const @"STM32L431C(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L431C(B-C)Ux", {} },
 }));
-const @"STM32L151C(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151C(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -11909,7 +11909,7 @@ const @"STM32L151C(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP48", {} },
     .{ "STM32L151C(6-8-B)TxA", {} },
 }));
-const @"STM32F100V(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100V(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE428", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -11953,7 +11953,7 @@ const @"STM32F100V(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP100", {} },
     .{ "STM32F100V(C-D-E)Tx", {} },
 }));
-const STM32H733VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H733VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12068,7 +12068,7 @@ const STM32H733VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H733VGTx", {} },
 }));
-const STM32H743ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12172,7 +12172,7 @@ const STM32H743ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H743ZITx", {} },
 }));
-const @"STM32F100Z(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100Z(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE428", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -12216,7 +12216,7 @@ const @"STM32F100Z(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP144", {} },
     .{ "STM32F100Z(C-D-E)Tx", {} },
 }));
-const STM32G411K6Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411K6Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12275,7 +12275,7 @@ const STM32G411K6Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32G411K6Ux", {} },
 }));
-const STM32L496VGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496VGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12346,7 +12346,7 @@ const STM32L496VGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32L496VGTxP", {} },
 }));
-const STM32L152CCUx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152CCUx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -12393,7 +12393,7 @@ const STM32L152CCUx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32L152CCUx", {} },
 }));
-const @"STM32F765I(G-I)Kx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765I(G-I)Kx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12476,7 +12476,7 @@ const @"STM32F765I(G-I)Kx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA176", {} },
     .{ "STM32F765I(G-I)Kx", {} },
 }));
-const @"STM32G431C(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431C(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12539,7 +12539,7 @@ const @"STM32G431C(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP48", {} },
     .{ "STM32G431C(6-8-B)Tx", {} },
 }));
-const @"STM32H7A3V(G-I)Hx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3V(G-I)Hx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12644,7 +12644,7 @@ const @"STM32H7A3V(G-I)Hx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA100", {} },
     .{ "STM32H7A3V(G-I)Hx", {} },
 }));
-const STM32G484RETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484RETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12728,7 +12728,7 @@ const STM32G484RETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32G484RETx", {} },
 }));
-const @"STM32G071C(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071C(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -12777,7 +12777,7 @@ const @"STM32G071C(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStr
     .{ "UFQFPN48", {} },
     .{ "STM32G071C(6-8-B)Ux", {} },
 }));
-const STM32U535CETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -12874,7 +12874,7 @@ const STM32U535CETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U535CETxQ", {} },
 }));
-const STM32L562ZETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562ZETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -12957,7 +12957,7 @@ const STM32L562ZETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L562ZETx", {} },
 }));
-const STM32G0C1NEYx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G0C1NEYx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -13021,7 +13021,7 @@ const STM32G0C1NEYx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticSt
     .{ "WLCSP52", {} },
     .{ "STM32G0C1NEYx", {} },
 }));
-const STM32U5A5VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -13146,7 +13146,7 @@ const STM32U5A5VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U5A5VJTx", {} },
 }));
-const @"STM32L072K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -13186,7 +13186,7 @@ const @"STM32L072K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L072K(B-Z)Ux", {} },
 }));
-const @"STM32L071K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -13220,7 +13220,7 @@ const @"STM32L071K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L071K(B-Z)Ux", {} },
 }));
-const STM32U599VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -13344,7 +13344,7 @@ const STM32U599VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U599VJTxQ", {} },
 }));
-const @"STM32G0B1C(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1C(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -13406,7 +13406,7 @@ const @"STM32G0B1C(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(st
     .{ "LQFP48", {} },
     .{ "STM32G0B1C(B-C-E)TxN", {} },
 }));
-const @"STM32G0C1R(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1R(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -13470,7 +13470,7 @@ const @"STM32G0C1R(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.
     .{ "LQFP64", {} },
     .{ "STM32G0C1R(C-E)TxN", {} },
 }));
-const STM32U535RCIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RCIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -13569,7 +13569,7 @@ const STM32U535RCIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32U535RCIx", {} },
 }));
-const @"STM32L152R(6-8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152R(6-8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -13610,7 +13610,7 @@ const @"STM32L152R(6-8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "TFBGA64", {} },
     .{ "STM32L152R(6-8-B)HxA", {} },
 }));
-const @"STM32L432K(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L432K(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -13657,7 +13657,7 @@ const @"STM32L432K(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L432K(B-C)Ux", {} },
 }));
-const STM32L443CCUx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443CCUx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -13709,7 +13709,7 @@ const STM32L443CCUx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L443CCUx", {} },
 }));
-const STM32L072CZEx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L072CZEx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -13753,7 +13753,7 @@ const STM32L072CZEx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "EWLCSP49", {} },
     .{ "STM32L072CZEx", {} },
 }));
-const STM32WBA52KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA52KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -13819,7 +13819,7 @@ const STM32WBA52KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN32", {} },
     .{ "STM32WBA52KGUx", {} },
 }));
-const @"STM32L4P5C(G-E)Ux" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5C(G-E)Ux" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -13886,7 +13886,7 @@ const @"STM32L4P5C(G-E)Ux" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFQFPN48", {} },
     .{ "STM32L4P5C(G-E)Ux", {} },
 }));
-const STM32H7B0VBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B0VBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -13994,7 +13994,7 @@ const STM32H7B0VBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H7B0VBTx", {} },
 }));
-const STM32G081KBUxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081KBUxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -14045,7 +14045,7 @@ const STM32G081KBUxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32G081KBUxN", {} },
 }));
-const STM32F415ZGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F415ZGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -14108,7 +14108,7 @@ const STM32F415ZGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "LQFP144", {} },
     .{ "STM32F415ZGTx", {} },
 }));
-const @"STM32F412Z(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412Z(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -14171,7 +14171,7 @@ const @"STM32F412Z(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP144", {} },
     .{ "STM32F412Z(E-G)Tx", {} },
 }));
-const @"STM32F765V(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765V(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -14253,7 +14253,7 @@ const @"STM32F765V(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA100", {} },
     .{ "STM32F765V(G-I)Hx", {} },
 }));
-const STM32G441CBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441CBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -14317,7 +14317,7 @@ const STM32G441CBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32G441CBTx", {} },
 }));
-const @"STM32F412R(E-G)Yx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412R(E-G)Yx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -14380,7 +14380,7 @@ const @"STM32F412R(E-G)Yx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "WLCSP64", {} },
     .{ "STM32F412R(E-G)Yx", {} },
 }));
-const STM32L162ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -14428,7 +14428,7 @@ const STM32L162ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L162ZCTx", {} },
 }));
-const STM32H533HEYx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533HEYx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -14511,7 +14511,7 @@ const STM32H533HEYx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "WLCSP39", {} },
     .{ "STM32H533HEYx", {} },
 }));
-const STM32F058R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F058R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -14551,7 +14551,7 @@ const STM32F058R8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F058R8Tx", {} },
 }));
-const STM32H7S7Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S7Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -14663,7 +14663,7 @@ const STM32H7S7Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H7S7Z8Jx", {} },
 }));
-const @"STM32F746B(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F746B(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -14743,7 +14743,7 @@ const @"STM32F746B(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP208", {} },
     .{ "STM32F746B(E-G)Tx", {} },
 }));
-const STM32G041Y8Yx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G041Y8Yx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -14780,7 +14780,7 @@ const STM32G041Y8Yx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "WLCSP18", {} },
     .{ "STM32G041Y8Yx", {} },
 }));
-const STM32G061F8Yx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G061F8Yx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -14823,7 +14823,7 @@ const STM32G061F8Yx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP20", {} },
     .{ "STM32G061F8Yx", {} },
 }));
-const @"STM32F100R(4-6)Hx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100R(4-6)Hx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -14855,7 +14855,7 @@ const @"STM32F100R(4-6)Hx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA64", {} },
     .{ "STM32F100R(4-6)Hx", {} },
 }));
-const STM32U545VETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545VETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -14960,7 +14960,7 @@ const STM32U545VETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32U545VETxQ", {} },
 }));
-const STM32L552QEIx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552QEIx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15040,7 +15040,7 @@ const STM32L552QEIx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L552QEIx", {} },
 }));
-const STM32L496VGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496VGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15111,7 +15111,7 @@ const STM32L496VGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP100", {} },
     .{ "STM32L496VGYxP", {} },
 }));
-const STM32H523CETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523CETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15196,7 +15196,7 @@ const STM32H523CETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32H523CETx", {} },
 }));
-const STM32F318K8Ux = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F318K8Ux = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -15236,7 +15236,7 @@ const STM32F318K8Ux = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32F318K8Ux", {} },
 }));
-const STM32L412C8Ux = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412C8Ux = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15280,7 +15280,7 @@ const STM32L412C8Ux = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32L412C8Ux", {} },
 }));
-const @"STM32F100R(8-B)Hx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100R(8-B)Hx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -15316,7 +15316,7 @@ const @"STM32F100R(8-B)Hx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA64", {} },
     .{ "STM32F100R(8-B)Hx", {} },
 }));
-const STM32F030CCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030CCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -15353,7 +15353,7 @@ const STM32F030CCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32F030CCTx", {} },
 }));
-const STM32L4P5CGUxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5CGUxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15420,7 +15420,7 @@ const STM32L4P5CGUxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFQFPN48", {} },
     .{ "STM32L4P5CGUxP", {} },
 }));
-const @"STM32F103R(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15471,7 +15471,7 @@ const @"STM32F103R(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F103R(F-G)Tx", {} },
 }));
-const @"STM32F103Z(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103Z(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15517,7 +15517,7 @@ const @"STM32F103Z(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP144", {} },
     .{ "STM32F103Z(C-D-E)Tx", {} },
 }));
-const STM32WLE4CBUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE4CBUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -15571,7 +15571,7 @@ const STM32WLE4CBUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WLE4CBUx", {} },
 }));
-const @"STM32F479V(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479V(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15642,7 +15642,7 @@ const @"STM32F479V(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP100", {} },
     .{ "STM32F479V(G-I)Tx", {} },
 }));
-const STM32F730I8Kx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F730I8Kx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15714,7 +15714,7 @@ const STM32F730I8Kx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32F730I8Kx", {} },
 }));
-const STM32U585CITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585CITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -15828,7 +15828,7 @@ const STM32U585CITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U585CITxQ", {} },
 }));
-const @"STM32H7A3A(G-I)IxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3A(G-I)IxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -15934,7 +15934,7 @@ const @"STM32H7A3A(G-I)IxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "UFBGA169", {} },
     .{ "STM32H7A3A(G-I)IxQ", {} },
 }));
-const STM32U5A5RJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5RJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16055,7 +16055,7 @@ const STM32U5A5RJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32U5A5RJTx", {} },
 }));
-const @"STM32F303V(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303V(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16116,7 +16116,7 @@ const @"STM32F303V(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32F303V(B-C)Tx", {} },
 }));
-const STM32F205RGEx = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F205RGEx = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16176,7 +16176,7 @@ const STM32F205RGEx = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTre
     .{ "EWLCSP66", {} },
     .{ "STM32F205RGEx", {} },
 }));
-const STM32U083KCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083KCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -16237,7 +16237,7 @@ const STM32U083KCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32U083KCUx", {} },
 }));
-const STM32H750IBKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H750IBKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16343,7 +16343,7 @@ const STM32H750IBKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176+25", {} },
     .{ "STM32H750IBKx", {} },
 }));
-const @"STM32F413M(G-H)Yx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413M(G-H)Yx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -16414,7 +16414,7 @@ const @"STM32F413M(G-H)Yx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "WLCSP81", {} },
     .{ "STM32F413M(G-H)Yx", {} },
 }));
-const STM32H733VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H733VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16529,7 +16529,7 @@ const STM32H733VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H733VGHx", {} },
 }));
-const @"STM32L053C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L053C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -16569,7 +16569,7 @@ const @"STM32L053C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L053C(6-8)Tx", {} },
 }));
-const STM32H725VEHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725VEHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16680,7 +16680,7 @@ const STM32H725VEHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H725VEHx", {} },
 }));
-const STM32H7R3Z8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3Z8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16792,7 +16792,7 @@ const STM32H7R3Z8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H7R3Z8Tx", {} },
 }));
-const @"STM32L051T(6-8)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051T(6-8)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -16823,7 +16823,7 @@ const @"STM32L051T(6-8)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP36", {} },
     .{ "STM32L051T(6-8)Yx", {} },
 }));
-const STM32H523VEIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523VEIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -16913,7 +16913,7 @@ const STM32H523VEIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFBGA100", {} },
     .{ "STM32H523VEIx", {} },
 }));
-const STM32U073KBUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073KBUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -16973,7 +16973,7 @@ const STM32U073KBUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32U073KBUx", {} },
 }));
-const STM32H7B3ZITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3ZITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17083,7 +17083,7 @@ const STM32H7B3ZITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H7B3ZITx", {} },
 }));
-const STM32U073HBYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073HBYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -17143,7 +17143,7 @@ const STM32U073HBYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "WLCSP42", {} },
     .{ "STM32U073HBYx", {} },
 }));
-const @"STM32L4R5A(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R5A(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -17210,7 +17210,7 @@ const @"STM32L4R5A(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA169", {} },
     .{ "STM32L4R5A(G-I)Ix", {} },
 }));
-const @"STM32F446Z(C-E)Jx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F446Z(C-E)Jx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE421", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17279,7 +17279,7 @@ const @"STM32F446Z(C-E)Jx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA144", {} },
     .{ "STM32F446Z(C-E)Jx", {} },
 }));
-const STM32U599VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17403,7 +17403,7 @@ const STM32U599VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U599VJTx", {} },
 }));
-const @"STM32F723I(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F723I(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17474,7 +17474,7 @@ const @"STM32F723I(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP176", {} },
     .{ "STM32F723I(C-E)Tx", {} },
 }));
-const STM32L4P5VGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5VGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17546,7 +17546,7 @@ const STM32L4P5VGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32L4P5VGTxP", {} },
 }));
-const STM32H563IIKxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563IIKxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17660,7 +17660,7 @@ const STM32H563IIKxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA176", {} },
     .{ "STM32H563IIKxQ", {} },
 }));
-const @"STM32G0B1V(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1V(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -17722,7 +17722,7 @@ const @"STM32G0B1V(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "LQFP100", {} },
     .{ "STM32G0B1V(B-C-E)Tx", {} },
 }));
-const STM32WL54CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WL54CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -17782,7 +17782,7 @@ const STM32WL54CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WL54CCUx", {} },
 }));
-const STM32L151RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -17828,7 +17828,7 @@ const STM32L151RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L151RCTxA", {} },
 }));
-const STM32U5G7VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G7VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -17959,7 +17959,7 @@ const STM32U5G7VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U5G7VJTx", {} },
 }));
-const STM32H743BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18063,7 +18063,7 @@ const STM32H743BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H743BITx", {} },
 }));
-const STM32G483VEHx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483VEHx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18148,7 +18148,7 @@ const STM32G483VEHx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA100", {} },
     .{ "STM32G483VEHx", {} },
 }));
-const STM32H563ZGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563ZGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18262,7 +18262,7 @@ const STM32H563ZGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H563ZGTx", {} },
 }));
-const STM32L562RETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562RETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18344,7 +18344,7 @@ const STM32L562RETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L562RETx", {} },
 }));
-const STM32U599ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18469,7 +18469,7 @@ const STM32U599ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP150", {} },
     .{ "STM32U599ZJYxQ", {} },
 }));
-const STM32L081KZTx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L081KZTx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -18505,7 +18505,7 @@ const STM32L081KZTx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32L081KZTx", {} },
 }));
-const STM32U535RETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -18604,7 +18604,7 @@ const STM32U535RETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U535RETx", {} },
 }));
-const @"STM32G471M(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471M(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18676,7 +18676,7 @@ const @"STM32G471M(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP80", {} },
     .{ "STM32G471M(C-E)Tx", {} },
 }));
-const STM32G4A1REIx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1REIx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18747,7 +18747,7 @@ const STM32G4A1REIx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "UFBGA64", {} },
     .{ "STM32G4A1REIx", {} },
 }));
-const STM32U575CGUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CGUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -18856,7 +18856,7 @@ const STM32U575CGUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U575CGUxQ", {} },
 }));
-const STM32H7B3VITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3VITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -18962,7 +18962,7 @@ const STM32H7B3VITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32H7B3VITxQ", {} },
 }));
-const @"STM32F334C(4-6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F334C(4-6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19005,7 +19005,7 @@ const @"STM32F334C(4-6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F334C(4-6-8)Tx", {} },
 }));
-const STM32U5F9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19134,7 +19134,7 @@ const STM32U5F9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA216", {} },
     .{ "STM32U5F9NJHxQ", {} },
 }));
-const STM32G081RBIx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081RBIx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -19185,7 +19185,7 @@ const STM32G081RBIx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA64", {} },
     .{ "STM32G081RBIx", {} },
 }));
-const STM32H725IETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725IETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19297,7 +19297,7 @@ const STM32H725IETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H725IETx", {} },
 }));
-const STM32U5G9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19429,7 +19429,7 @@ const STM32U5G9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5G9VJTxQ", {} },
 }));
-const @"STM32H7A3I(G-I)KxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3I(G-I)KxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19535,7 +19535,7 @@ const @"STM32H7A3I(G-I)KxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "UFBGA176", {} },
     .{ "STM32H7A3I(G-I)KxQ", {} },
 }));
-const STM32H753AIIx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753AIIx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19641,7 +19641,7 @@ const STM32H753AIIx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H753AIIx", {} },
 }));
-const STM32L162VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -19691,7 +19691,7 @@ const STM32L162VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP104", {} },
     .{ "STM32L162VEYx", {} },
 }));
-const STM32F469IITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F469IITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19765,7 +19765,7 @@ const STM32F469IITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.Stat
     .{ "LQFP176", {} },
     .{ "STM32F469IITx", {} },
 }));
-const STM32L152RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -19816,7 +19816,7 @@ const STM32L152RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP64", {} },
     .{ "STM32L152RDYx", {} },
 }));
-const STM32F439AIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F439AIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19889,7 +19889,7 @@ const STM32F439AIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "UFBGA169", {} },
     .{ "STM32F439AIHx", {} },
 }));
-const STM32H753IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -19995,7 +19995,7 @@ const STM32H753IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H753IITx", {} },
 }));
-const @"STM32L4R5Z(G-I)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R5Z(G-I)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -20062,7 +20062,7 @@ const @"STM32L4R5Z(G-I)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "WLCSP144", {} },
     .{ "STM32L4R5Z(G-I)Yx", {} },
 }));
-const @"STM32G0B1C(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1C(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -20124,7 +20124,7 @@ const @"STM32G0B1C(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "LQFP48", {} },
     .{ "STM32G0B1C(B-C-E)Tx", {} },
 }));
-const @"STM32L4R9Z(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R9Z(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -20194,7 +20194,7 @@ const @"STM32L4R9Z(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32L4R9Z(G-I)Tx", {} },
 }));
-const @"STM32F302R(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302R(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20246,7 +20246,7 @@ const @"STM32F302R(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32F302R(B-C)Tx", {} },
 }));
-const STM32L562CETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562CETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20326,7 +20326,7 @@ const STM32L562CETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32L562CETxP", {} },
 }));
-const @"STM32F745V(E-G)Hx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F745V(E-G)Hx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20403,7 +20403,7 @@ const @"STM32F745V(E-G)Hx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "TFBGA100", {} },
     .{ "STM32F745V(E-G)Hx", {} },
 }));
-const STM32F103C6Ux = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F103C6Ux = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20432,7 +20432,7 @@ const STM32F103C6Ux = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32F103C6Ux", {} },
 }));
-const STM32F051C4Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051C4Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -20469,7 +20469,7 @@ const STM32F051C4Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32F051C4Ux", {} },
 }));
-const STM32F038C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F038C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -20498,7 +20498,7 @@ const STM32F038C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F038C6Tx", {} },
 }));
-const STM32G081KBTxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081KBTxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -20549,7 +20549,7 @@ const STM32G081KBTxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32G081KBTxN", {} },
 }));
-const STM32L4A6RGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6RGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20620,7 +20620,7 @@ const STM32L4A6RGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32L4A6RGTx", {} },
 }));
-const STM32L152VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -20667,7 +20667,7 @@ const STM32L152VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32L152VCTxA", {} },
 }));
-const STM32L4Q5VGYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5VGYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20741,7 +20741,7 @@ const STM32L4Q5VGYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP100", {} },
     .{ "STM32L4Q5VGYxP", {} },
 }));
-const @"STM32F410C(8-B)Ux" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F410C(8-B)Ux" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE458", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -20782,7 +20782,7 @@ const @"STM32F410C(8-B)Ux" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.Stati
     .{ "UFQFPN48", {} },
     .{ "STM32F410C(8-B)Ux", {} },
 }));
-const @"STM32L083R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L083R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -20828,7 +20828,7 @@ const @"STM32L083R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L083R(B-Z)Tx", {} },
 }));
-const STM32L562VETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562VETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20911,7 +20911,7 @@ const STM32L562VETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32L562VETxQ", {} },
 }));
-const @"STM32G431V(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431V(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -20975,7 +20975,7 @@ const @"STM32G431V(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP100", {} },
     .{ "STM32G431V(6-8-B)Tx", {} },
 }));
-const @"STM32F303V(D-E)Hx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303V(D-E)Hx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21040,7 +21040,7 @@ const @"STM32F303V(D-E)Hx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "UFBGA100", {} },
     .{ "STM32F303V(D-E)Hx", {} },
 }));
-const @"STM32L476R(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L476R(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21105,7 +21105,7 @@ const @"STM32L476R(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L476R(C-E-G)Tx", {} },
 }));
-const STM32U585RITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585RITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -21224,7 +21224,7 @@ const STM32U585RITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U585RITx", {} },
 }));
-const STM32G081EBYx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081EBYx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -21272,7 +21272,7 @@ const STM32G081EBYx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP25", {} },
     .{ "STM32G081EBYx", {} },
 }));
-const STM32G484CETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484CETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21354,7 +21354,7 @@ const STM32G484CETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32G484CETx", {} },
 }));
-const @"STM32F107V(B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F107V(B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE418", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21399,7 +21399,7 @@ const @"STM32F107V(B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F107V(B-C)Tx", {} },
 }));
-const STM32F730Z8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F730Z8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21470,7 +21470,7 @@ const STM32F730Z8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32F730Z8Tx", {} },
 }));
-const @"STM32F427Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F427Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21541,7 +21541,7 @@ const @"STM32F427Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP144", {} },
     .{ "STM32F427Z(G-I)Tx", {} },
 }));
-const STM32H7B3NIHx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3NIHx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21651,7 +21651,7 @@ const STM32H7B3NIHx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA216", {} },
     .{ "STM32H7B3NIHx", {} },
 }));
-const @"STM32L4R5Z(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R5Z(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -21718,7 +21718,7 @@ const @"STM32L4R5Z(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32L4R5Z(G-I)Tx", {} },
 }));
-const @"STM32F217V(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F217V(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21784,7 +21784,7 @@ const @"STM32F217V(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "LQFP100", {} },
     .{ "STM32F217V(E-G)Tx", {} },
 }));
-const STM32U083CCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083CCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -21845,7 +21845,7 @@ const STM32U083CCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32U083CCTx", {} },
 }));
-const @"STM32F479I(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479I(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -21921,7 +21921,7 @@ const @"STM32F479I(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "UFBGA176", {} },
     .{ "STM32F479I(G-I)Hx", {} },
 }));
-const STM32L162VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -21971,7 +21971,7 @@ const STM32L162VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L162VETx", {} },
 }));
-const @"STM32F103R(C-D-E)Yx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(C-D-E)Yx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22016,7 +22016,7 @@ const @"STM32F103R(C-D-E)Yx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "WLCSP64", {} },
     .{ "STM32F103R(C-D-E)Yx", {} },
 }));
-const STM32L562CEUx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562CEUx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22096,7 +22096,7 @@ const STM32L562CEUx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32L562CEUx", {} },
 }));
-const @"STM32F302R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -22141,7 +22141,7 @@ const @"STM32F302R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32F302R(6-8)Tx", {} },
 }));
-const STM32L562QEIxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562QEIxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22224,7 +22224,7 @@ const STM32L562QEIxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32L562QEIxQ", {} },
 }));
-const @"STM32L552Z(C-E)TxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L552Z(C-E)TxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22304,7 +22304,7 @@ const @"STM32L552Z(C-E)TxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP144", {} },
     .{ "STM32L552Z(C-E)TxQ", {} },
 }));
-const STM32U585AIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585AIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -22425,7 +22425,7 @@ const STM32U585AIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32U585AIIx", {} },
 }));
-const @"STM32F100R(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100R(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE428", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -22468,7 +22468,7 @@ const @"STM32F100R(C-D-E)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP64", {} },
     .{ "STM32F100R(C-D-E)Tx", {} },
 }));
-const STM32H523VCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523VCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22558,7 +22558,7 @@ const STM32H523VCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP100", {} },
     .{ "STM32H523VCTx", {} },
 }));
-const @"STM32F103C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22591,7 +22591,7 @@ const @"STM32F103C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F103C(8-B)Tx", {} },
 }));
-const @"STM32G031J(4-6)Mx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031J(4-6)Mx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -22626,7 +22626,7 @@ const @"STM32G031J(4-6)Mx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "SO8N", {} },
     .{ "STM32G031J(4-6)Mx", {} },
 }));
-const @"STM32F207Z(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F207Z(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22690,7 +22690,7 @@ const @"STM32F207Z(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_
     .{ "LQFP144", {} },
     .{ "STM32F207Z(C-E-F-G)Tx", {} },
 }));
-const STM32F318C8Tx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F318C8Tx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -22732,7 +22732,7 @@ const STM32F318C8Tx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32F318C8Tx", {} },
 }));
-const STM32WB55CGUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55CGUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -22780,7 +22780,7 @@ const STM32WB55CGUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFQFPN48", {} },
     .{ "STM32WB55CGUx", {} },
 }));
-const STM32F746IETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746IETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22860,7 +22860,7 @@ const STM32F746IETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32F746IETx", {} },
 }));
-const @"STM32L052R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -22899,7 +22899,7 @@ const @"STM32L052R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L052R(6-8)Tx", {} },
 }));
-const STM32G411K8Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411K8Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -22958,7 +22958,7 @@ const STM32G411K8Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32G411K8Ux", {} },
 }));
-const STM32L162RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -23010,7 +23010,7 @@ const STM32L162RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP64", {} },
     .{ "STM32L162RDYx", {} },
 }));
-const @"STM32F439I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23084,7 +23084,7 @@ const @"STM32F439I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "UFBGA176", {} },
     .{ "STM32F439I(G-I)Hx", {} },
 }));
-const @"STM32F103V(8-B)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103V(8-B)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23117,7 +23117,7 @@ const @"STM32F103V(8-B)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LFBGA100", {} },
     .{ "STM32F103V(8-B)Hx", {} },
 }));
-const @"STM32F439B(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439B(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23191,7 +23191,7 @@ const @"STM32F439B(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP208", {} },
     .{ "STM32F439B(G-I)Tx", {} },
 }));
-const STM32L4P5QGIxS = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5QGIxS = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23263,7 +23263,7 @@ const STM32L4P5QGIxS = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L4P5QGIxS", {} },
 }));
-const STM32H523HEYx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523HEYx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23343,7 +23343,7 @@ const STM32H523HEYx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "WLCSP39", {} },
     .{ "STM32H523HEYx", {} },
 }));
-const STM32G483METx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483METx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23427,7 +23427,7 @@ const STM32G483METx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP80", {} },
     .{ "STM32G483METx", {} },
 }));
-const @"STM32F429Z(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429Z(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23499,7 +23499,7 @@ const @"STM32F429Z(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP144", {} },
     .{ "STM32F429Z(E-G)Tx", {} },
 }));
-const STM32H7R7I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R7I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23608,7 +23608,7 @@ const STM32H7R7I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H7R7I8Kx", {} },
 }));
-const STM32H533ZETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533ZETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23701,7 +23701,7 @@ const STM32H533ZETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP144", {} },
     .{ "STM32H533ZETx", {} },
 }));
-const STM32G4A1METx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1METx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23772,7 +23772,7 @@ const STM32G4A1METx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP80", {} },
     .{ "STM32G4A1METx", {} },
 }));
-const STM32G473MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G473MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23855,7 +23855,7 @@ const STM32G473MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP81", {} },
     .{ "STM32G473MEYx", {} },
 }));
-const STM32H7R7L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R7L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -23971,7 +23971,7 @@ const STM32H7R7L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "TFBGA225_HEXA_SMPS", {} },
     .{ "STM32H7R7L8HxH", {} },
 }));
-const STM32H7S3R8Vx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3R8Vx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24065,7 +24065,7 @@ const STM32H7S3R8Vx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "VFQFPN68", {} },
     .{ "STM32H7S3R8Vx", {} },
 }));
-const @"STM32F417I(E-G)Hx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F417I(E-G)Hx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24131,7 +24131,7 @@ const @"STM32F417I(E-G)Hx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "UFBGA176", {} },
     .{ "STM32F417I(E-G)Hx", {} },
 }));
-const STM32U595QJIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595QJIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24251,7 +24251,7 @@ const STM32U595QJIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32U595QJIxQ", {} },
 }));
-const STM32F732IETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F732IETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24323,7 +24323,7 @@ const STM32F732IETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32F732IETx", {} },
 }));
-const STM32H723VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24434,7 +24434,7 @@ const STM32H723VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H723VGHx", {} },
 }));
-const STM32G411M6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411M6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24493,7 +24493,7 @@ const STM32G411M6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP80", {} },
     .{ "STM32G411M6Tx", {} },
 }));
-const @"STM32F401C(B-C)Ux" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401C(B-C)Ux" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE423", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -24536,7 +24536,7 @@ const @"STM32F401C(B-C)Ux" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "UFQFPN48", {} },
     .{ "STM32F401C(B-C)Ux", {} },
 }));
-const STM32H7R3R8Vx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3R8Vx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24624,7 +24624,7 @@ const STM32H7R3R8Vx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "VFQFPN68", {} },
     .{ "STM32H7R3R8Vx", {} },
 }));
-const @"STM32L071C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -24662,7 +24662,7 @@ const @"STM32L071C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L071C(B-Z)Tx", {} },
 }));
-const @"STM32F427A(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F427A(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24732,7 +24732,7 @@ const @"STM32F427A(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "UFBGA169", {} },
     .{ "STM32F427A(G-I)Hx", {} },
 }));
-const STM32L451CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L451CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -24782,7 +24782,7 @@ const STM32L451CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L451CETx", {} },
 }));
-const STM32L073CZYx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L073CZYx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -24827,7 +24827,7 @@ const STM32L073CZYx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32L073CZYx", {} },
 }));
-const STM32U5F7VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F7VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -24953,7 +24953,7 @@ const STM32U5F7VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U5F7VJTx", {} },
 }));
-const @"STM32H742V(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742V(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -25054,7 +25054,7 @@ const @"STM32H742V(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "TFBGA100", {} },
     .{ "STM32H742V(G-I)Hx", {} },
 }));
-const STM32F030F4Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030F4Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -25081,7 +25081,7 @@ const STM32F030F4Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TSSOP20", {} },
     .{ "STM32F030F4Px", {} },
 }));
-const STM32F051K4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051K4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -25118,7 +25118,7 @@ const STM32F051K4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP32", {} },
     .{ "STM32F051K4Tx", {} },
 }));
-const @"STM32L151V(8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151V(8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -25158,7 +25158,7 @@ const @"STM32L151V(8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA100", {} },
     .{ "STM32L151V(8-B)Hx", {} },
 }));
-const @"STM32L052C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -25197,7 +25197,7 @@ const @"STM32L052C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L052C(6-8)Ux", {} },
 }));
-const @"STM32F101C(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101C(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -25225,7 +25225,7 @@ const @"STM32F101C(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFQFPN48", {} },
     .{ "STM32F101C(8-B)Ux", {} },
 }));
-const STM32H747XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -25343,7 +25343,7 @@ const STM32H747XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H747XGHx", {} },
 }));
-const @"STM32F091C(B-C)Ux" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F091C(B-C)Ux" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -25390,7 +25390,7 @@ const @"STM32F091C(B-C)Ux" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFQFPN48", {} },
     .{ "STM32F091C(B-C)Ux", {} },
 }));
-const STM32F070RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F070RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -25427,7 +25427,7 @@ const STM32F070RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F070RBTx", {} },
 }));
-const STM32F318C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F318C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -25469,7 +25469,7 @@ const STM32F318C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32F318C8Yx", {} },
 }));
-const STM32U575QGIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575QGIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -25585,7 +25585,7 @@ const STM32U575QGIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32U575QGIx", {} },
 }));
-const STM32L152QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -25637,7 +25637,7 @@ const STM32L152QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L152QDHx", {} },
 }));
-const @"STM32G471C(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471C(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -25706,7 +25706,7 @@ const @"STM32G471C(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32G471C(C-E)Tx", {} },
 }));
-const @"STM32F469B(E-G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469B(E-G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -25780,7 +25780,7 @@ const @"STM32F469B(E-G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree
     .{ "LQFP208", {} },
     .{ "STM32F469B(E-G-I)Tx", {} },
 }));
-const STM32H755IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H755IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -25899,7 +25899,7 @@ const STM32H755IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H755IIKx", {} },
 }));
-const STM32U073CBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073CBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -25959,7 +25959,7 @@ const STM32U073CBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32U073CBTx", {} },
 }));
-const STM32L152RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -26010,7 +26010,7 @@ const STM32L152RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L152RDTx", {} },
 }));
-const STM32WBA5MMGHx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA5MMGHx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -26080,7 +26080,7 @@ const STM32WBA5MMGHx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "LGA76", {} },
     .{ "STM32WBA5MMGHx", {} },
 }));
-const @"STM32L071R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -26118,7 +26118,7 @@ const @"STM32L071R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L071R(B-Z)Hx", {} },
 }));
-const STM32U575VGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575VGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -26234,7 +26234,7 @@ const STM32U575VGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32U575VGTx", {} },
 }));
-const STM32U031F6Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031F6Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -26285,7 +26285,7 @@ const STM32U031F6Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "TSSOP20", {} },
     .{ "STM32U031F6Px", {} },
 }));
-const @"STM32L053R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L053R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -26325,7 +26325,7 @@ const @"STM32L053R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L053R(6-8)Hx", {} },
 }));
-const STM32G050F6Px = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G050F6Px = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -26359,7 +26359,7 @@ const STM32G050F6Px = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "TSSOP20", {} },
     .{ "STM32G050F6Px", {} },
 }));
-const STM32F038F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F038F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -26388,7 +26388,7 @@ const STM32F038F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TSSOP20", {} },
     .{ "STM32F038F6Px", {} },
 }));
-const STM32U5A5QJIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5QJIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -26513,7 +26513,7 @@ const STM32U5A5QJIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32U5A5QJIxQ", {} },
 }));
-const @"STM32F479B(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479B(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -26589,7 +26589,7 @@ const @"STM32F479B(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP208", {} },
     .{ "STM32F479B(G-I)Tx", {} },
 }));
-const @"STM32F401C(D-E)Yx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401C(D-E)Yx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE433", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -26632,7 +26632,7 @@ const @"STM32F401C(D-E)Yx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "WLCSP49", {} },
     .{ "STM32F401C(D-E)Yx", {} },
 }));
-const @"STM32F413Z(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413Z(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -26706,7 +26706,7 @@ const @"STM32F413Z(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP144", {} },
     .{ "STM32F413Z(G-H)Tx", {} },
 }));
-const STM32L041E6Yx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041E6Yx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -26735,7 +26735,7 @@ const STM32L041E6Yx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP25", {} },
     .{ "STM32L041E6Yx", {} },
 }));
-const STM32U031R6Ix = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031R6Ix = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -26786,7 +26786,7 @@ const STM32U031R6Ix = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFBGA64", {} },
     .{ "STM32U031R6Ix", {} },
 }));
-const STM32L496AGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496AGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -26857,7 +26857,7 @@ const STM32L496AGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32L496AGIxP", {} },
 }));
-const STM32U5A9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -26988,7 +26988,7 @@ const STM32U5A9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA216", {} },
     .{ "STM32U5A9NJHxQ", {} },
 }));
-const @"STM32F411V(C-E)Tx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F411V(C-E)Tx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE431", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -27037,7 +27037,7 @@ const @"STM32F411V(C-E)Tx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP100", {} },
     .{ "STM32F411V(C-E)Tx", {} },
 }));
-const @"STM32G051C(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G051C(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27078,7 +27078,7 @@ const @"STM32G051C(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32G051C(6-8)Tx", {} },
 }));
-const STM32F769IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F769IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -27164,7 +27164,7 @@ const STM32F769IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32F769IITx", {} },
 }));
-const @"STM32L073C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L073C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27209,7 +27209,7 @@ const @"STM32L073C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L073C(B-Z)Tx", {} },
 }));
-const STM32F071RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F071RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27253,7 +27253,7 @@ const STM32F071RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F071RBTx", {} },
 }));
-const STM32L151VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27299,7 +27299,7 @@ const STM32L151VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L151VCTx", {} },
 }));
-const @"STM32G0B1K(B-C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1K(B-C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27360,7 +27360,7 @@ const @"STM32G0B1K(B-C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(st
     .{ "UFQFPN32", {} },
     .{ "STM32G0B1K(B-C-E)UxN", {} },
 }));
-const @"STM32G491M(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491M(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -27430,7 +27430,7 @@ const @"STM32G491M(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "LQFP80", {} },
     .{ "STM32G491M(C-E)Tx", {} },
 }));
-const @"STM32H7A3V(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3V(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -27535,7 +27535,7 @@ const @"STM32H7A3V(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32H7A3V(G-I)Tx", {} },
 }));
-const STM32U585VITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585VITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -27656,7 +27656,7 @@ const STM32U585VITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32U585VITxQ", {} },
 }));
-const @"STM32L452V(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L452V(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -27709,7 +27709,7 @@ const @"STM32L452V(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA100", {} },
     .{ "STM32L452V(C-E)Ix", {} },
 }));
-const STM32L151VDTxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VDTxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27757,7 +27757,7 @@ const STM32L151VDTxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32L151VDTxX", {} },
 }));
-const STM32F429NIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F429NIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -27829,7 +27829,7 @@ const STM32F429NIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "TFBGA216", {} },
     .{ "STM32F429NIHx", {} },
 }));
-const @"STM32G471R(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471R(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -27900,7 +27900,7 @@ const @"STM32G471R(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP64", {} },
     .{ "STM32G471R(C-E)Tx", {} },
 }));
-const @"STM32G071C(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071C(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -27949,7 +27949,7 @@ const @"STM32G071C(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP48", {} },
     .{ "STM32G071C(6-8-B)Tx", {} },
 }));
-const @"STM32L4P5R(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5R(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28019,7 +28019,7 @@ const @"STM32L4P5R(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32L4P5R(G-E)Tx", {} },
 }));
-const @"STM32F303R(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303R(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28081,7 +28081,7 @@ const @"STM32F303R(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP64", {} },
     .{ "STM32F303R(D-E)Tx", {} },
 }));
-const STM32G030F6Px = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G030F6Px = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -28112,7 +28112,7 @@ const STM32G030F6Px = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "TSSOP20", {} },
     .{ "STM32G030F6Px", {} },
 }));
-const STM32H563MIYxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563MIYxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28221,7 +28221,7 @@ const STM32H563MIYxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP80", {} },
     .{ "STM32H563MIYxQ", {} },
 }));
-const @"STM32G041G(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G041G(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -28258,7 +28258,7 @@ const @"STM32G041G(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "UFQFPN28", {} },
     .{ "STM32G041G(6-8)Ux", {} },
 }));
-const @"STM32L051C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -28291,7 +28291,7 @@ const @"STM32L051C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L051C(6-8)Tx", {} },
 }));
-const STM32U5A5ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28416,7 +28416,7 @@ const STM32U5A5ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U5A5ZJTxQ", {} },
 }));
-const STM32L063C8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L063C8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -28457,7 +28457,7 @@ const STM32L063C8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L063C8Tx", {} },
 }));
-const @"STM32F411R(C-E)Tx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F411R(C-E)Tx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE431", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -28506,7 +28506,7 @@ const @"STM32F411R(C-E)Tx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP64", {} },
     .{ "STM32F411R(C-E)Tx", {} },
 }));
-const STM32G411RCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411RCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28566,7 +28566,7 @@ const STM32G411RCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32G411RCTx", {} },
 }));
-const @"STM32G491M(C-E)Sx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491M(C-E)Sx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28636,7 +28636,7 @@ const @"STM32G491M(C-E)Sx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "LQFP80", {} },
     .{ "STM32G491M(C-E)Sx", {} },
 }));
-const @"STM32G041F(6-8)Px" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G041F(6-8)Px" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -28673,7 +28673,7 @@ const @"STM32G041F(6-8)Px" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "TSSOP20", {} },
     .{ "STM32G041F(6-8)Px", {} },
 }));
-const STM32U595VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -28793,7 +28793,7 @@ const STM32U595VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U595VJTxQ", {} },
 }));
-const @"STM32G0C1V(C-E)Ix" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1V(C-E)Ix" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -28857,7 +28857,7 @@ const @"STM32G0C1V(C-E)Ix" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "UFBGA100", {} },
     .{ "STM32G0C1V(C-E)Ix", {} },
 }));
-const STM32L4S5ZIYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S5ZIYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -28926,7 +28926,7 @@ const STM32L4S5ZIYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP144", {} },
     .{ "STM32L4S5ZIYx", {} },
 }));
-const STM32U073R8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073R8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -28986,7 +28986,7 @@ const STM32U073R8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32U073R8Tx", {} },
 }));
-const STM32H7B3VITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3VITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29094,7 +29094,7 @@ const STM32H7B3VITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H7B3VITx", {} },
 }));
-const @"STM32F302V(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302V(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29149,7 +29149,7 @@ const @"STM32F302V(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP100", {} },
     .{ "STM32F302V(D-E)Tx", {} },
 }));
-const @"STM32L071C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -29187,7 +29187,7 @@ const @"STM32L071C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L071C(B-Z)Ux", {} },
 }));
-const STM32H7R3V8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3V8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29285,7 +29285,7 @@ const STM32H7R3V8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H7R3V8Tx", {} },
 }));
-const STM32U575OIYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575OIYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -29400,7 +29400,7 @@ const STM32U575OIYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP90", {} },
     .{ "STM32U575OIYxQ", {} },
 }));
-const STM32L4S9ZIYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S9ZIYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -29472,7 +29472,7 @@ const STM32L4S9ZIYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP144", {} },
     .{ "STM32L4S9ZIYx", {} },
 }));
-const @"STM32L071K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -29507,7 +29507,7 @@ const @"STM32L071K(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L071K(B-Z)Tx", {} },
 }));
-const STM32H563IGKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563IGKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29621,7 +29621,7 @@ const STM32H563IGKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H563IGKx", {} },
 }));
-const @"STM32F303K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29661,7 +29661,7 @@ const @"STM32F303K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32F303K(6-8)Ux", {} },
 }));
-const STM32H745BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29778,7 +29778,7 @@ const STM32H745BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H745BITx", {} },
 }));
-const STM32U073CBUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073CBUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -29838,7 +29838,7 @@ const STM32U073CBUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32U073CBUx", {} },
 }));
-const @"STM32L072C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -29882,7 +29882,7 @@ const @"STM32L072C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L072C(B-Z)Ux", {} },
 }));
-const STM32H733ZGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H733ZGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -29998,7 +29998,7 @@ const STM32H733ZGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H733ZGIx", {} },
 }));
-const @"STM32G061K(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G061K(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -30041,7 +30041,7 @@ const @"STM32G061K(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP32", {} },
     .{ "STM32G061K(6-8)Tx", {} },
 }));
-const @"STM32F302Z(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302Z(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30096,7 +30096,7 @@ const @"STM32F302Z(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP144", {} },
     .{ "STM32F302Z(D-E)Tx", {} },
 }));
-const @"STM32L4P5A(G-E)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5A(G-E)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30168,7 +30168,7 @@ const @"STM32L4P5A(G-E)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA169", {} },
     .{ "STM32L4P5A(G-E)Ix", {} },
 }));
-const @"STM32G473V(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473V(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30252,7 +30252,7 @@ const @"STM32G473V(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32G473V(B-C-E)Tx", {} },
 }));
-const STM32H7B3RITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3RITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30351,7 +30351,7 @@ const STM32H7B3RITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32H7B3RITx", {} },
 }));
-const @"STM32G061K(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G061K(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -30394,7 +30394,7 @@ const @"STM32G061K(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32G061K(6-8)Ux", {} },
 }));
-const @"STM32G471C(C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471C(C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30464,7 +30464,7 @@ const @"STM32G471C(C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32G471C(C-E)Ux", {} },
 }));
-const @"STM32WB35C(C-E)UxA" = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32WB35C(C-E)UxA" = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -30511,7 +30511,7 @@ const @"STM32WB35C(C-E)UxA" = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFQFPN48", {} },
     .{ "STM32WB35C(C-E)UxA", {} },
 }));
-const STM32L442KCUx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L442KCUx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -30559,7 +30559,7 @@ const STM32L442KCUx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32L442KCUx", {} },
 }));
-const @"STM32L431C(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431C(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -30607,7 +30607,7 @@ const @"STM32L431C(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP49", {} },
     .{ "STM32L431C(B-C)Yx", {} },
 }));
-const @"STM32L082K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L082K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -30648,7 +30648,7 @@ const @"STM32L082K(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L082K(B-Z)Ux", {} },
 }));
-const STM32G484VEHx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484VEHx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30734,7 +30734,7 @@ const STM32G484VEHx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA100", {} },
     .{ "STM32G484VEHx", {} },
 }));
-const @"STM32C011F(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C011F(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE443", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -30766,7 +30766,7 @@ const @"STM32C011F(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN20", {} },
     .{ "STM32C011F(4-6)Ux", {} },
 }));
-const STM32U545RETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545RETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -30869,7 +30869,7 @@ const STM32U545RETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U545RETxQ", {} },
 }));
-const STM32G411KBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411KBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -30928,7 +30928,7 @@ const STM32G411KBUx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32G411KBUx", {} },
 }));
-const STM32U595AIHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595AIHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -31048,7 +31048,7 @@ const STM32U595AIHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "TFBGA169", {} },
     .{ "STM32U595AIHx", {} },
 }));
-const STM32U073RCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073RCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -31108,7 +31108,7 @@ const STM32U073RCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA64", {} },
     .{ "STM32U073RCIx", {} },
 }));
-const @"STM32L451R(C-E)Yx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L451R(C-E)Yx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -31159,7 +31159,7 @@ const @"STM32L451R(C-E)Yx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP64", {} },
     .{ "STM32L451R(C-E)Yx", {} },
 }));
-const @"STM32G031C(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031C(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -31194,7 +31194,7 @@ const @"STM32G031C(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Stat
     .{ "UFQFPN48", {} },
     .{ "STM32G031C(4-6-8)Ux", {} },
 }));
-const @"STM32G0C1K(C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1K(C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -31257,7 +31257,7 @@ const @"STM32G0C1K(C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "UFQFPN32", {} },
     .{ "STM32G0C1K(C-E)Ux", {} },
 }));
-const @"STM32L053R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L053R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -31297,7 +31297,7 @@ const @"STM32L053R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L053R(6-8)Tx", {} },
 }));
-const STM32G050K8Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G050K8Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -31331,7 +31331,7 @@ const STM32G050K8Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP32", {} },
     .{ "STM32G050K8Tx", {} },
 }));
-const @"STM32F412V(E-G)Hx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412V(E-G)Hx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -31394,7 +31394,7 @@ const @"STM32F412V(E-G)Hx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA100", {} },
     .{ "STM32F412V(E-G)Hx", {} },
 }));
-const @"STM32L151C(6-8-B)UxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151C(6-8-B)UxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -31434,7 +31434,7 @@ const @"STM32L151C(6-8-B)UxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "UFQFPN48", {} },
     .{ "STM32L151C(6-8-B)UxA", {} },
 }));
-const STM32L152ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -31481,7 +31481,7 @@ const STM32L152ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L152ZCTx", {} },
 }));
-const @"STM32L151R(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151R(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -31521,7 +31521,7 @@ const @"STM32L151R(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP64", {} },
     .{ "STM32L151R(6-8-B)TxA", {} },
 }));
-const @"STM32F745I(E-G)Kx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F745I(E-G)Kx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -31600,7 +31600,7 @@ const @"STM32F745I(E-G)Kx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA176", {} },
     .{ "STM32F745I(E-G)Kx", {} },
 }));
-const STM32L062C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L062C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -31640,7 +31640,7 @@ const STM32L062C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L062C8Ux", {} },
 }));
-const STM32H573AIIxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573AIIxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -31757,7 +31757,7 @@ const STM32H573AIIxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA169", {} },
     .{ "STM32H573AIIxQ", {} },
 }));
-const STM32F030C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -31784,7 +31784,7 @@ const STM32F030C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F030C6Tx", {} },
 }));
-const STM32F051R6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051R6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -31823,7 +31823,7 @@ const STM32F051R6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F051R6Tx", {} },
 }));
-const STM32WL54JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WL54JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -31883,7 +31883,7 @@ const STM32WL54JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WL54JCIx", {} },
 }));
-const STM32U083HCYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083HCYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -31944,7 +31944,7 @@ const STM32U083HCYx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "WLCSP42", {} },
     .{ "STM32U083HCYx", {} },
 }));
-const @"STM32F303R(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303R(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32005,7 +32005,7 @@ const @"STM32F303R(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32F303R(B-C)Tx", {} },
 }));
-const @"STM32H742V(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742V(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32106,7 +32106,7 @@ const @"STM32H742V(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32H742V(G-I)Tx", {} },
 }));
-const STM32F429VITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F429VITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32176,7 +32176,7 @@ const STM32F429VITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "LQFP100", {} },
     .{ "STM32F429VITx", {} },
 }));
-const @"STM32F334R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F334R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32219,7 +32219,7 @@ const @"STM32F334R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32F334R(6-8)Tx", {} },
 }));
-const STM32U535RBTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RBTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -32318,7 +32318,7 @@ const STM32U535RBTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U535RBTxQ", {} },
 }));
-const STM32L4Q5RGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5RGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32390,7 +32390,7 @@ const STM32L4Q5RGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32L4Q5RGTx", {} },
 }));
-const STM32L152VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -32439,7 +32439,7 @@ const STM32L152VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP104", {} },
     .{ "STM32L152VEYx", {} },
 }));
-const STM32L021K4Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L021K4Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -32467,7 +32467,7 @@ const STM32L021K4Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32L021K4Tx", {} },
 }));
-const STM32WLE5JBIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE5JBIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -32522,7 +32522,7 @@ const STM32WLE5JBIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WLE5JBIx", {} },
 }));
-const STM32L062K8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L062K8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -32558,7 +32558,7 @@ const STM32L062K8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32L062K8Ux", {} },
 }));
-const @"STM32F427I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F427I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32629,7 +32629,7 @@ const @"STM32F427I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP176", {} },
     .{ "STM32F427I(G-I)Tx", {} },
 }));
-const STM32G491REYx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G491REYx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32699,7 +32699,7 @@ const STM32G491REYx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "WLCSP64", {} },
     .{ "STM32G491REYx", {} },
 }));
-const @"STM32F429A(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429A(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32770,7 +32770,7 @@ const @"STM32F429A(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "UFBGA169", {} },
     .{ "STM32F429A(G-I)Hx", {} },
 }));
-const STM32G414CCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414CCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -32839,7 +32839,7 @@ const STM32G414CCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32G414CCTx", {} },
 }));
-const STM32H503EBYx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H503EBYx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE474", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -32903,7 +32903,7 @@ const STM32H503EBYx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStrin
     .{ "WLCSP25", {} },
     .{ "STM32H503EBYx", {} },
 }));
-const STM32L4R5AIIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R5AIIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -32970,7 +32970,7 @@ const STM32L4R5AIIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32L4R5AIIxP", {} },
 }));
-const STM32H753IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33076,7 +33076,7 @@ const STM32H753IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176+25", {} },
     .{ "STM32H753IIKx", {} },
 }));
-const STM32H730VBHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730VBHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33191,7 +33191,7 @@ const STM32H730VBHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H730VBHx", {} },
 }));
-const @"STM32F746Z(E-G)Yx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F746Z(E-G)Yx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33271,7 +33271,7 @@ const @"STM32F746Z(E-G)Yx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "WLCSP143", {} },
     .{ "STM32F746Z(E-G)Yx", {} },
 }));
-const STM32H7R3A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33383,7 +33383,7 @@ const STM32H7R3A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H7R3A8Ix", {} },
 }));
-const STM32F429IITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F429IITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33455,7 +33455,7 @@ const STM32F429IITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "LQFP176", {} },
     .{ "STM32F429IITx", {} },
 }));
-const STM32U073K8Ux = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073K8Ux = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -33515,7 +33515,7 @@ const STM32U073K8Ux = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32U073K8Ux", {} },
 }));
-const STM32H745IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33632,7 +33632,7 @@ const STM32H745IIKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H745IIKx", {} },
 }));
-const @"STM32L052T(6-8)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052T(6-8)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -33669,7 +33669,7 @@ const @"STM32L052T(6-8)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP36", {} },
     .{ "STM32L052T(6-8)Yx", {} },
 }));
-const STM32U595QIIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595QIIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33789,7 +33789,7 @@ const STM32U595QIIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "UFBGA132", {} },
     .{ "STM32U595QIIx", {} },
 }));
-const STM32WB55VCYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VCYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -33840,7 +33840,7 @@ const STM32WB55VCYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "WLCSP100", {} },
     .{ "STM32WB55VCYx", {} },
 }));
-const STM32H7S7L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S7L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -33962,7 +33962,7 @@ const STM32H7S7L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA225_OCTO_SMPS", {} },
     .{ "STM32H7S7L8Hx", {} },
 }));
-const STM32L562VETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562VETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34045,7 +34045,7 @@ const STM32L562VETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L562VETx", {} },
 }));
-const STM32L031G6UxS = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L031G6UxS = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -34073,7 +34073,7 @@ const STM32L031G6UxS = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN28", {} },
     .{ "STM32L031G6UxS", {} },
 }));
-const STM32WBA55HEFx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA55HEFx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -34143,7 +34143,7 @@ const STM32WBA55HEFx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "WLCSP41", {} },
     .{ "STM32WBA55HEFx", {} },
 }));
-const STM32H7R3I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34255,7 +34255,7 @@ const STM32H7R3I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H7R3I8Kx", {} },
 }));
-const STM32H563IITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563IITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34369,7 +34369,7 @@ const STM32H563IITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP176", {} },
     .{ "STM32H563IITxQ", {} },
 }));
-const STM32L4R7AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R7AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -34438,7 +34438,7 @@ const STM32L4R7AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32L4R7AIIx", {} },
 }));
-const STM32U5F7VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F7VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34564,7 +34564,7 @@ const STM32U5F7VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5F7VITxQ", {} },
 }));
-const STM32U575CGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -34673,7 +34673,7 @@ const STM32U575CGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U575CGTxQ", {} },
 }));
-const STM32G414VBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414VBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34742,7 +34742,7 @@ const STM32G414VBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32G414VBTx", {} },
 }));
-const STM32F415OGYx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F415OGYx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34805,7 +34805,7 @@ const STM32F415OGYx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "WLCSP90", {} },
     .{ "STM32F415OGYx", {} },
 }));
-const STM32H562RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -34909,7 +34909,7 @@ const STM32H562RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "VFQFPN68", {} },
     .{ "STM32H562RIVx", {} },
 }));
-const STM32F378VCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F378VCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -34964,7 +34964,7 @@ const STM32F378VCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32F378VCTx", {} },
 }));
-const @"STM32G041C(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G041C(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -35001,7 +35001,7 @@ const @"STM32G041C(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP48", {} },
     .{ "STM32G041C(6-8)Tx", {} },
 }));
-const @"STM32L031C(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031C(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -35029,7 +35029,7 @@ const @"STM32L031C(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L031C(4-6)Tx", {} },
 }));
-const STM32WLE5J8Ix = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE5J8Ix = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -35084,7 +35084,7 @@ const STM32WLE5J8Ix = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WLE5J8Ix", {} },
 }));
-const STM32L4A6AGIx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6AGIx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -35156,7 +35156,7 @@ const STM32L4A6AGIx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32L4A6AGIx", {} },
 }));
-const @"STM32G0C1V(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1V(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -35220,7 +35220,7 @@ const @"STM32G0C1V(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "LQFP100", {} },
     .{ "STM32G0C1V(C-E)Tx", {} },
 }));
-const STM32U575ZITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575ZITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -35336,7 +35336,7 @@ const STM32U575ZITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32U575ZITxQ", {} },
 }));
-const @"STM32F401V(B-C)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401V(B-C)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE423", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -35381,7 +35381,7 @@ const @"STM32F401V(B-C)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "LQFP100", {} },
     .{ "STM32F401V(B-C)Tx", {} },
 }));
-const STM32H725VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -35492,7 +35492,7 @@ const STM32H725VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H725VGHx", {} },
 }));
-const STM32G483QETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483QETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -35577,7 +35577,7 @@ const STM32G483QETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP128", {} },
     .{ "STM32G483QETx", {} },
 }));
-const @"STM32L051R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -35610,7 +35610,7 @@ const @"STM32L051R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L051R(6-8)Hx", {} },
 }));
-const STM32G081KBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081KBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -35660,7 +35660,7 @@ const STM32G081KBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP32", {} },
     .{ "STM32G081KBTx", {} },
 }));
-const STM32H573RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -35769,7 +35769,7 @@ const STM32H573RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32H573RITx", {} },
 }));
-const STM32L443VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -35822,7 +35822,7 @@ const STM32L443VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L443VCIx", {} },
 }));
-const STM32U031R8Ix = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031R8Ix = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -35873,7 +35873,7 @@ const STM32U031R8Ix = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFBGA64", {} },
     .{ "STM32U031R8Ix", {} },
 }));
-const STM32G441VBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441VBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -35938,7 +35938,7 @@ const STM32G441VBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32G441VBTx", {} },
 }));
-const @"STM32L011K(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011K(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -35965,7 +35965,7 @@ const @"STM32L011K(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L011K(3-4)Ux", {} },
 }));
-const @"STM32L4P5Z(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5Z(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -36037,7 +36037,7 @@ const @"STM32L4P5Z(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32L4P5Z(G-E)Tx", {} },
 }));
-const STM32H723ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -36149,7 +36149,7 @@ const STM32H723ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H723ZGTx", {} },
 }));
-const STM32U535RBTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RBTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -36248,7 +36248,7 @@ const STM32U535RBTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U535RBTx", {} },
 }));
-const STM32L4R5QGIxS = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R5QGIxS = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -36315,7 +36315,7 @@ const STM32L4R5QGIxS = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L4R5QGIxS", {} },
 }));
-const STM32U545CETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545CETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -36416,7 +36416,7 @@ const STM32U545CETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U545CETxQ", {} },
 }));
-const STM32F768AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F768AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -36499,7 +36499,7 @@ const STM32F768AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP180", {} },
     .{ "STM32F768AIYx", {} },
 }));
-const @"STM32L433C(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L433C(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -36550,7 +36550,7 @@ const @"STM32L433C(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP49", {} },
     .{ "STM32L433C(B-C)Yx", {} },
 }));
-const @"STM32F100V(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100V(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -36586,7 +36586,7 @@ const @"STM32F100V(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F100V(8-B)Tx", {} },
 }));
-const @"STM32G071K(8-B)UxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071K(8-B)UxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -36635,7 +36635,7 @@ const @"STM32G071K(8-B)UxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32G071K(8-B)UxN", {} },
 }));
-const STM32U031C6Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031C6Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -36686,7 +36686,7 @@ const STM32U031C6Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "LQFP48", {} },
     .{ "STM32U031C6Tx", {} },
 }));
-const STM32L496QGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496QGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -36757,7 +36757,7 @@ const STM32L496QGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L496QGIxP", {} },
 }));
-const @"STM32F302K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -36800,7 +36800,7 @@ const @"STM32F302K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32F302K(6-8)Ux", {} },
 }));
-const STM32U073KCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073KCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -36860,7 +36860,7 @@ const STM32U073KCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32U073KCUx", {} },
 }));
-const STM32L041F6Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041F6Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -36889,7 +36889,7 @@ const STM32L041F6Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "TSSOP20", {} },
     .{ "STM32L041F6Px", {} },
 }));
-const STM32H750IBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H750IBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -36995,7 +36995,7 @@ const STM32H750IBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H750IBTx", {} },
 }));
-const STM32L4Q5VGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5VGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37069,7 +37069,7 @@ const STM32L4Q5VGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32L4Q5VGTxP", {} },
 }));
-const @"STM32L031C(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031C(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -37097,7 +37097,7 @@ const @"STM32L031C(4-6)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L031C(4-6)Ux", {} },
 }));
-const @"STM32L4R9A(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R9A(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -37167,7 +37167,7 @@ const @"STM32L4R9A(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA169", {} },
     .{ "STM32L4R9A(G-I)Ix", {} },
 }));
-const STM32L4P5VGYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5VGYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37239,7 +37239,7 @@ const STM32L4P5VGYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP100", {} },
     .{ "STM32L4P5VGYxP", {} },
 }));
-const STM32G473RETxZ = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G473RETxZ = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37327,7 +37327,7 @@ const STM32G473RETxZ = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32G473RETxZ", {} },
 }));
-const STM32G441KBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441KBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37390,7 +37390,7 @@ const STM32G441KBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32G441KBTx", {} },
 }));
-const @"STM32G041K(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G041K(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -37427,7 +37427,7 @@ const @"STM32G041K(6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP32", {} },
     .{ "STM32G041K(6-8)Tx", {} },
 }));
-const STM32H733ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H733ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37543,7 +37543,7 @@ const STM32H733ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H733ZGTx", {} },
 }));
-const STM32H563VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37655,7 +37655,7 @@ const STM32H563VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H563VITx", {} },
 }));
-const @"STM32F373V(8-B-C)Hx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F373V(8-B-C)Hx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -37712,7 +37712,7 @@ const @"STM32F373V(8-B-C)Hx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA100", {} },
     .{ "STM32F373V(8-B-C)Hx", {} },
 }));
-const STM32H747BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37830,7 +37830,7 @@ const STM32H747BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H747BGTx", {} },
 }));
-const STM32L4P5RGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5RGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -37900,7 +37900,7 @@ const STM32L4P5RGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32L4P5RGTxP", {} },
 }));
-const STM32H7B0ABIxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B0ABIxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -38010,7 +38010,7 @@ const STM32H7B0ABIxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32H7B0ABIxQ", {} },
 }));
-const STM32G411CCUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411CCUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -38070,7 +38070,7 @@ const STM32G411CCUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "UFQFPN48", {} },
     .{ "STM32G411CCUx", {} },
 }));
-const @"STM32F373C(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F373C(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -38127,7 +38127,7 @@ const @"STM32F373C(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F373C(8-B-C)Tx", {} },
 }));
-const STM32H7R3I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -38239,7 +38239,7 @@ const STM32H7R3I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H7R3I8Tx", {} },
 }));
-const STM32L151ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -38285,7 +38285,7 @@ const STM32L151ZCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L151ZCTx", {} },
 }));
-const STM32H747ZIYx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747ZIYx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -38402,7 +38402,7 @@ const STM32H747ZIYx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP156", {} },
     .{ "STM32H747ZIYx", {} },
 }));
-const STM32U535VCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -38503,7 +38503,7 @@ const STM32U535VCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32U535VCTx", {} },
 }));
-const STM32L041K6Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041K6Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -38532,7 +38532,7 @@ const STM32L041K6Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32L041K6Tx", {} },
 }));
-const @"STM32F413V(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413V(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -38606,7 +38606,7 @@ const @"STM32F413V(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP100", {} },
     .{ "STM32F413V(G-H)Tx", {} },
 }));
-const @"STM32F469I(E-G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469I(E-G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -38680,7 +38680,7 @@ const @"STM32F469I(E-G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree
     .{ "UFBGA176", {} },
     .{ "STM32F469I(E-G-I)Hx", {} },
 }));
-const STM32U575VGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575VGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -38796,7 +38796,7 @@ const STM32U575VGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32U575VGTxQ", {} },
 }));
-const STM32L443CCFx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443CCFx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -38848,7 +38848,7 @@ const STM32L443CCFx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32L443CCFx", {} },
 }));
-const STM32U535VEIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VEIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -38949,7 +38949,7 @@ const STM32U535VEIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA100", {} },
     .{ "STM32U535VEIxQ", {} },
 }));
-const STM32H730ABIxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730ABIxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39065,7 +39065,7 @@ const STM32H730ABIxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32H730ABIxQ", {} },
 }));
-const @"STM32C031K(4-6)Tx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C031K(4-6)Tx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE453", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -39097,7 +39097,7 @@ const @"STM32C031K(4-6)Tx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP32", {} },
     .{ "STM32C031K(4-6)Tx", {} },
 }));
-const @"STM32H743V(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H743V(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39200,7 +39200,7 @@ const @"STM32H743V(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "TFBGA100", {} },
     .{ "STM32H743V(G-I)Hx", {} },
 }));
-const @"STM32H743A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H743A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39304,7 +39304,7 @@ const @"STM32H743A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA169", {} },
     .{ "STM32H743A(G-I)Ix", {} },
 }));
-const STM32U073C8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073C8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -39364,7 +39364,7 @@ const STM32U073C8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32U073C8Tx", {} },
 }));
-const STM32H735ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39480,7 +39480,7 @@ const STM32H735ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H735ZGTx", {} },
 }));
-const STM32G411CBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411CBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39539,7 +39539,7 @@ const STM32G411CBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32G411CBTx", {} },
 }));
-const STM32U545NEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545NEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -39641,7 +39641,7 @@ const STM32U545NEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP56", {} },
     .{ "STM32U545NEYxQ", {} },
 }));
-const @"STM32L433C(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L433C(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -39692,7 +39692,7 @@ const @"STM32L433C(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L433C(B-C)Ux", {} },
 }));
-const @"STM32L151V(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151V(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -39732,7 +39732,7 @@ const @"STM32L151V(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP100", {} },
     .{ "STM32L151V(8-B)TxA", {} },
 }));
-const STM32L4A6VGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6VGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39804,7 +39804,7 @@ const STM32L4A6VGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32L4A6VGTx", {} },
 }));
-const @"STM32F407I(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F407I(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -39868,7 +39868,7 @@ const @"STM32F407I(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "LQFP176", {} },
     .{ "STM32F407I(E-G)Tx", {} },
 }));
-const STM32F072CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F072CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -39915,7 +39915,7 @@ const STM32F072CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP49", {} },
     .{ "STM32F072CBYx", {} },
 }));
-const STM32F777VIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777VIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40001,7 +40001,7 @@ const STM32F777VIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32F777VIHx", {} },
 }));
-const STM32H730VBTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730VBTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40116,7 +40116,7 @@ const STM32H730VBTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H730VBTx", {} },
 }));
-const STM32L162QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -40164,7 +40164,7 @@ const STM32L162QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L162QCHx", {} },
 }));
-const @"STM32G0B1K(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1K(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -40225,7 +40225,7 @@ const @"STM32G0B1K(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "LQFP32", {} },
     .{ "STM32G0B1K(B-C-E)Tx", {} },
 }));
-const STM32G471MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G471MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40297,7 +40297,7 @@ const STM32G471MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP81", {} },
     .{ "STM32G471MEYx", {} },
 }));
-const STM32U031R8Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031R8Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -40348,7 +40348,7 @@ const STM32U031R8Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "LQFP64", {} },
     .{ "STM32U031R8Tx", {} },
 }));
-const STM32WBA55HGFx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA55HGFx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -40418,7 +40418,7 @@ const STM32WBA55HGFx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "WLCSP41", {} },
     .{ "STM32WBA55HGFx", {} },
 }));
-const @"STM32L452C(C-E)Ux" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L452C(C-E)Ux" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -40470,7 +40470,7 @@ const @"STM32L452C(C-E)Ux" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L452C(C-E)Ux", {} },
 }));
-const STM32G483CEUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483CEUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40552,7 +40552,7 @@ const STM32G483CEUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32G483CEUx", {} },
 }));
-const STM32F401CCFx = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F401CCFx = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE423", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -40595,7 +40595,7 @@ const STM32F401CCFx = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStr
     .{ "WLCSP49", {} },
     .{ "STM32F401CCFx", {} },
 }));
-const @"STM32F071C(8-B)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F071C(8-B)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -40639,7 +40639,7 @@ const @"STM32F071C(8-B)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32F071C(8-B)Ux", {} },
 }));
-const STM32H7B0IBKxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B0IBKxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40749,7 +40749,7 @@ const STM32H7B0IBKxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA176", {} },
     .{ "STM32H7B0IBKxQ", {} },
 }));
-const @"STM32G031F(4-6-8)Px" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031F(4-6-8)Px" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -40784,7 +40784,7 @@ const @"STM32G031F(4-6-8)Px" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Stat
     .{ "TSSOP20", {} },
     .{ "STM32G031F(4-6-8)Px", {} },
 }));
-const STM32F750Z8Tx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F750Z8Tx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40866,7 +40866,7 @@ const STM32F750Z8Tx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32F750Z8Tx", {} },
 }));
-const STM32F756ZGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756ZGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -40948,7 +40948,7 @@ const STM32F756ZGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32F756ZGTx", {} },
 }));
-const STM32L552QEIxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552QEIxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41028,7 +41028,7 @@ const STM32L552QEIxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32L552QEIxP", {} },
 }));
-const STM32F730R8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F730R8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41093,7 +41093,7 @@ const STM32F730R8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32F730R8Tx", {} },
 }));
-const STM32F107VCHx = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F107VCHx = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE418", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41138,7 +41138,7 @@ const STM32F107VCHx = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LFBGA100", {} },
     .{ "STM32F107VCHx", {} },
 }));
-const @"STM32F103R(8-B)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(8-B)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41171,7 +41171,7 @@ const @"STM32F103R(8-B)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA64", {} },
     .{ "STM32F103R(8-B)Hx", {} },
 }));
-const @"STM32F769A(G-I)Yx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F769A(G-I)Yx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41254,7 +41254,7 @@ const @"STM32F769A(G-I)Yx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "WLCSP180", {} },
     .{ "STM32F769A(G-I)Yx", {} },
 }));
-const STM32L151CCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151CCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -41300,7 +41300,7 @@ const STM32L151CCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32L151CCTx", {} },
 }));
-const @"STM32F412R(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412R(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -41363,7 +41363,7 @@ const @"STM32F412R(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP64", {} },
     .{ "STM32F412R(E-G)Tx", {} },
 }));
-const STM32H747IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41481,7 +41481,7 @@ const STM32H747IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H747IGTx", {} },
 }));
-const @"STM32F042K(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F042K(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -41517,7 +41517,7 @@ const @"STM32F042K(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP32", {} },
     .{ "STM32F042K(4-6)Tx", {} },
 }));
-const @"STM32G431K(6-8-B)Ux" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431K(6-8-B)Ux" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41579,7 +41579,7 @@ const @"STM32G431K(6-8-B)Ux" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "UFQFPN32", {} },
     .{ "STM32G431K(6-8-B)Ux", {} },
 }));
-const STM32U5F7VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F7VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41705,7 +41705,7 @@ const STM32U5F7VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5F7VJTxQ", {} },
 }));
-const STM32F051R4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051R4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -41743,7 +41743,7 @@ const STM32F051R4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F051R4Tx", {} },
 }));
-const STM32L4A6ZGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6ZGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41815,7 +41815,7 @@ const STM32L4A6ZGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32L4A6ZGTxP", {} },
 }));
-const STM32L071K8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L071K8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -41849,7 +41849,7 @@ const STM32L071K8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32L071K8Ux", {} },
 }));
-const STM32U595ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -41969,7 +41969,7 @@ const STM32U595ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U595ZITxQ", {} },
 }));
-const @"STM32G061C(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G061C(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -42012,7 +42012,7 @@ const @"STM32G061C(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32G061C(6-8)Ux", {} },
 }));
-const STM32WB55CEUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55CEUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -42060,7 +42060,7 @@ const STM32WB55CEUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFQFPN48", {} },
     .{ "STM32WB55CEUx", {} },
 }));
-const @"STM32F410C(8-B)Tx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F410C(8-B)Tx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE458", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -42101,7 +42101,7 @@ const @"STM32F410C(8-B)Tx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP48", {} },
     .{ "STM32F410C(8-B)Tx", {} },
 }));
-const STM32U585CIUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585CIUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -42215,7 +42215,7 @@ const STM32U585CIUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U585CIUxQ", {} },
 }));
-const STM32H7B3IIKxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3IIKxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -42325,7 +42325,7 @@ const STM32H7B3IIKxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA176", {} },
     .{ "STM32H7B3IIKxQ", {} },
 }));
-const @"STM32F439I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -42399,7 +42399,7 @@ const @"STM32F439I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP176", {} },
     .{ "STM32F439I(G-I)Tx", {} },
 }));
-const STM32L151RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -42445,7 +42445,7 @@ const STM32L151RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L151RCTx", {} },
 }));
-const STM32U5F9ZJJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9ZJJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -42573,7 +42573,7 @@ const STM32U5F9ZJJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA144", {} },
     .{ "STM32U5F9ZJJxQ", {} },
 }));
-const @"STM32F071V(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F071V(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -42617,7 +42617,7 @@ const @"STM32F071V(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32F071V(8-B)Tx", {} },
 }));
-const STM32WLE4CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE4CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -42671,7 +42671,7 @@ const STM32WLE4CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WLE4CCUx", {} },
 }));
-const STM32H7B3ZITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3ZITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -42780,7 +42780,7 @@ const STM32H7B3ZITxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32H7B3ZITxQ", {} },
 }));
-const STM32U575CIUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CIUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -42889,7 +42889,7 @@ const STM32U575CIUxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U575CIUxQ", {} },
 }));
-const STM32U5F9ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43017,7 +43017,7 @@ const STM32U5F9ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U5F9ZITxQ", {} },
 }));
-const @"STM32G031K(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031K(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -43052,7 +43052,7 @@ const @"STM32G031K(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Stat
     .{ "UFQFPN32", {} },
     .{ "STM32G031K(4-6-8)Ux", {} },
 }));
-const @"STM32F469N(E-G)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469N(E-G)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43126,7 +43126,7 @@ const @"STM32F469N(E-G)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "TFBGA216", {} },
     .{ "STM32F469N(E-G)Hx", {} },
 }));
-const @"STM32F765I(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765I(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43209,7 +43209,7 @@ const @"STM32F765I(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP176", {} },
     .{ "STM32F765I(G-I)Tx", {} },
 }));
-const STM32U599NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43335,7 +43335,7 @@ const STM32U599NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA216", {} },
     .{ "STM32U599NJHxQ", {} },
 }));
-const @"STM32F103Z(C-D-E)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103Z(C-D-E)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43381,7 +43381,7 @@ const @"STM32F103Z(C-D-E)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LFBGA144", {} },
     .{ "STM32F103Z(C-D-E)Hx", {} },
 }));
-const @"STM32G473M(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473M(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43464,7 +43464,7 @@ const @"STM32G473M(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP80", {} },
     .{ "STM32G473M(B-C-E)Tx", {} },
 }));
-const STM32L100C6Ux = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L100C6Ux = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -43503,7 +43503,7 @@ const STM32L100C6Ux = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32L100C6Ux", {} },
 }));
-const @"STM32F723Z(C-E)Ix" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F723Z(C-E)Ix" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43573,7 +43573,7 @@ const @"STM32F723Z(C-E)Ix" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA144", {} },
     .{ "STM32F723Z(C-E)Ix", {} },
 }));
-const @"STM32L552R(C-E)Tx" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L552R(C-E)Tx" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43652,7 +43652,7 @@ const @"STM32L552R(C-E)Tx" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP64", {} },
     .{ "STM32L552R(C-E)Tx", {} },
 }));
-const STM32F746VGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746VGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -43730,7 +43730,7 @@ const STM32F746VGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32F746VGTx", {} },
 }));
-const STM32L151CCUx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151CCUx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -43776,7 +43776,7 @@ const STM32L151CCUx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32L151CCUx", {} },
 }));
-const STM32H503CBUx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H503CBUx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE474", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -43840,7 +43840,7 @@ const STM32H503CBUx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32H503CBUx", {} },
 }));
-const @"STM32C031C(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C031C(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE453", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -43872,7 +43872,7 @@ const @"STM32C031C(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32C031C(4-6)Ux", {} },
 }));
-const @"STM32G0C1R(C-E)IxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1R(C-E)IxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -43936,7 +43936,7 @@ const @"STM32G0C1R(C-E)IxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.
     .{ "UFBGA64", {} },
     .{ "STM32G0C1R(C-E)IxN", {} },
 }));
-const STM32L162ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -43989,7 +43989,7 @@ const STM32L162ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L162ZDTx", {} },
 }));
-const STM32U535CCUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CCUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -44086,7 +44086,7 @@ const STM32U535CCUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U535CCUx", {} },
 }));
-const @"STM32F413R(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413R(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -44157,7 +44157,7 @@ const @"STM32F413R(G-H)Tx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP64", {} },
     .{ "STM32F413R(G-H)Tx", {} },
 }));
-const @"STM32L071C(B-Z)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071C(B-Z)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -44195,7 +44195,7 @@ const @"STM32L071C(B-Z)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP49", {} },
     .{ "STM32L071C(B-Z)Yx", {} },
 }));
-const STM32G431RBTxZ = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G431RBTxZ = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -44264,7 +44264,7 @@ const STM32G431RBTxZ = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32G431RBTxZ", {} },
 }));
-const STM32F779AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F779AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -44349,7 +44349,7 @@ const STM32F779AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP180", {} },
     .{ "STM32F779AIYx", {} },
 }));
-const STM32G411C8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411C8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -44408,7 +44408,7 @@ const STM32G411C8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32G411C8Tx", {} },
 }));
-const STM32U031R6Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031R6Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -44459,7 +44459,7 @@ const STM32U031R6Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "LQFP64", {} },
     .{ "STM32U031R6Tx", {} },
 }));
-const STM32F091RCYx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F091RCYx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -44508,7 +44508,7 @@ const STM32F091RCYx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP64", {} },
     .{ "STM32F091RCYx", {} },
 }));
-const STM32L552VETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552VETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -44588,7 +44588,7 @@ const STM32L552VETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L552VETx", {} },
 }));
-const STM32H735RGVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735RGVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -44691,7 +44691,7 @@ const STM32H735RGVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "VFQFPN68", {} },
     .{ "STM32H735RGVx", {} },
 }));
-const @"STM32C031G(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C031G(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE453", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -44723,7 +44723,7 @@ const @"STM32C031G(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN28", {} },
     .{ "STM32C031G(4-6)Ux", {} },
 }));
-const STM32H757ZIYx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H757ZIYx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -44842,7 +44842,7 @@ const STM32H757ZIYx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP156", {} },
     .{ "STM32H757ZIYx", {} },
 }));
-const STM32F072RBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F072RBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -44889,7 +44889,7 @@ const STM32F072RBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32F072RBHx", {} },
 }));
-const STM32U073MBIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073MBIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -44949,7 +44949,7 @@ const STM32U073MBIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA81", {} },
     .{ "STM32U073MBIx", {} },
 }));
-const @"STM32L073R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L073R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -44994,7 +44994,7 @@ const @"STM32L073R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L073R(B-Z)Tx", {} },
 }));
-const STM32U535RCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -45093,7 +45093,7 @@ const STM32U535RCTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U535RCTxQ", {} },
 }));
-const @"STM32F042K(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F042K(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -45129,7 +45129,7 @@ const @"STM32F042K(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN32", {} },
     .{ "STM32F042K(4-6)Ux", {} },
 }));
-const STM32L073V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L073V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -45174,7 +45174,7 @@ const STM32L073V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L073V8Ix", {} },
 }));
-const @"STM32F105V(8-B)Hx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F105V(8-B)Hx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE418", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45218,7 +45218,7 @@ const @"STM32F105V(8-B)Hx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LFBGA100", {} },
     .{ "STM32F105V(8-B)Hx", {} },
 }));
-const STM32U585CITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585CITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -45332,7 +45332,7 @@ const STM32U585CITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U585CITx", {} },
 }));
-const STM32F405VGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F405VGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45393,7 +45393,7 @@ const STM32F405VGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "LQFP100", {} },
     .{ "STM32F405VGTx", {} },
 }));
-const STM32U073CCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073CCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -45453,7 +45453,7 @@ const STM32U073CCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32U073CCTx", {} },
 }));
-const STM32F415RGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F415RGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45515,7 +45515,7 @@ const STM32F415RGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "LQFP64", {} },
     .{ "STM32F415RGTx", {} },
 }));
-const STM32G4A1CEUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1CEUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45584,7 +45584,7 @@ const STM32G4A1CEUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "UFQFPN48", {} },
     .{ "STM32G4A1CEUx", {} },
 }));
-const STM32U599ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45708,7 +45708,7 @@ const STM32U599ZITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U599ZITxQ", {} },
 }));
-const @"STM32F722R(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F722R(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45772,7 +45772,7 @@ const @"STM32F722R(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F722R(C-E)Tx", {} },
 }));
-const @"STM32L151R(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151R(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -45812,7 +45812,7 @@ const @"STM32L151R(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L151R(6-8-B)Tx", {} },
 }));
-const STM32F756BGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756BGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -45894,7 +45894,7 @@ const STM32F756BGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32F756BGTx", {} },
 }));
-const STM32F051R8Hx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051R8Hx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -45934,7 +45934,7 @@ const STM32F051R8Hx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32F051R8Hx", {} },
 }));
-const STM32L4Q5VGYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5VGYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -46008,7 +46008,7 @@ const STM32L4Q5VGYx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP100", {} },
     .{ "STM32L4Q5VGYx", {} },
 }));
-const @"STM32F103Z(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103Z(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -46060,7 +46060,7 @@ const @"STM32F103Z(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32F103Z(F-G)Tx", {} },
 }));
-const STM32L072V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L072V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -46104,7 +46104,7 @@ const STM32L072V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L072V8Tx", {} },
 }));
-const @"STM32L072C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -46148,7 +46148,7 @@ const @"STM32L072C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L072C(B-Z)Tx", {} },
 }));
-const @"STM32F411V(C-E)Hx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F411V(C-E)Hx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE431", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -46197,7 +46197,7 @@ const @"STM32F411V(C-E)Hx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA100", {} },
     .{ "STM32F411V(C-E)Hx", {} },
 }));
-const STM32H725ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -46309,7 +46309,7 @@ const STM32H725ZGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H725ZGTx", {} },
 }));
-const STM32F733IETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F733IETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -46381,7 +46381,7 @@ const STM32F733IETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32F733IETx", {} },
 }));
-const @"STM32L031K(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031K(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -46409,7 +46409,7 @@ const @"STM32L031K(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L031K(4-6)Tx", {} },
 }));
-const STM32L151RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -46457,7 +46457,7 @@ const STM32L151RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L151RETx", {} },
 }));
-const STM32U535REIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535REIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -46556,7 +46556,7 @@ const STM32U535REIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA64", {} },
     .{ "STM32U535REIxQ", {} },
 }));
-const STM32L010RBTx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L010RBTx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -46582,7 +46582,7 @@ const STM32L010RBTx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32L010RBTx", {} },
 }));
-const STM32L462REIx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462REIx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -46636,7 +46636,7 @@ const STM32L462REIx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA64", {} },
     .{ "STM32L462REIx", {} },
 }));
-const STM32WB55VGYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VGYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -46687,7 +46687,7 @@ const STM32WB55VGYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "WLCSP100", {} },
     .{ "STM32WB55VGYx", {} },
 }));
-const STM32U545VEIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545VEIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -46792,7 +46792,7 @@ const STM32U545VEIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA100", {} },
     .{ "STM32U545VEIxQ", {} },
 }));
-const STM32H757IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H757IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -46912,7 +46912,7 @@ const STM32H757IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H757IITx", {} },
 }));
-const STM32U535CEUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CEUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -47009,7 +47009,7 @@ const STM32U535CEUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U535CEUx", {} },
 }));
-const STM32G483PEIx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483PEIx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47094,7 +47094,7 @@ const STM32G483PEIx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA121", {} },
     .{ "STM32G483PEIx", {} },
 }));
-const STM32H523CCUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523CCUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47179,7 +47179,7 @@ const STM32H523CCUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32H523CCUx", {} },
 }));
-const STM32F048G6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F048G6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -47214,7 +47214,7 @@ const STM32F048G6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN28", {} },
     .{ "STM32F048G6Ux", {} },
 }));
-const STM32L162QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -47267,7 +47267,7 @@ const STM32L162QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L162QDHx", {} },
 }));
-const STM32H562AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47378,7 +47378,7 @@ const STM32H562AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H562AIIx", {} },
 }));
-const STM32L562RETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562RETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47460,7 +47460,7 @@ const STM32L562RETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L562RETxQ", {} },
 }));
-const @"STM32F401V(D-E)Hx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401V(D-E)Hx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE433", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -47505,7 +47505,7 @@ const @"STM32F401V(D-E)Hx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "UFBGA100", {} },
     .{ "STM32F401V(D-E)Hx", {} },
 }));
-const @"STM32L451C(C-E)Ux" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L451C(C-E)Ux" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -47555,7 +47555,7 @@ const @"STM32L451C(C-E)Ux" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L451C(C-E)Ux", {} },
 }));
-const @"STM32L100R(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L100R(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -47594,7 +47594,7 @@ const @"STM32L100R(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32L100R(8-B)TxA", {} },
 }));
-const @"STM32F205Z(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F205Z(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47655,7 +47655,7 @@ const @"STM32F205Z(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_
     .{ "LQFP144", {} },
     .{ "STM32F205Z(C-E-F-G)Tx", {} },
 }));
-const @"STM32F469Z(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469Z(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47725,7 +47725,7 @@ const @"STM32F469Z(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP144", {} },
     .{ "STM32F469Z(E-G)Tx", {} },
 }));
-const @"STM32G051F(6-8)Px" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G051F(6-8)Px" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -47766,7 +47766,7 @@ const @"STM32G051F(6-8)Px" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "TSSOP20", {} },
     .{ "STM32G051F(6-8)Px", {} },
 }));
-const STM32U535CEUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CEUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -47863,7 +47863,7 @@ const STM32U535CEUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U535CEUxQ", {} },
 }));
-const STM32U5F9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -47990,7 +47990,7 @@ const STM32U5F9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5F9VJTxQ", {} },
 }));
-const @"STM32G0B1M(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1M(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -48052,7 +48052,7 @@ const @"STM32G0B1M(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "LQFP80", {} },
     .{ "STM32G0B1M(B-C-E)Tx", {} },
 }));
-const STM32H7R7Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R7Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -48158,7 +48158,7 @@ const STM32H7R7Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H7R7Z8Jx", {} },
 }));
-const @"STM32F401C(D-E)Ux" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401C(D-E)Ux" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE433", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -48201,7 +48201,7 @@ const @"STM32F401C(D-E)Ux" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "UFQFPN48", {} },
     .{ "STM32F401C(D-E)Ux", {} },
 }));
-const STM32F051K8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051K8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -48239,7 +48239,7 @@ const STM32F051K8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP32", {} },
     .{ "STM32F051K8Tx", {} },
 }));
-const @"STM32F722I(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F722I(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -48310,7 +48310,7 @@ const @"STM32F722I(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP176", {} },
     .{ "STM32F722I(C-E)Tx", {} },
 }));
-const STM32H757BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H757BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -48430,7 +48430,7 @@ const STM32H757BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H757BITx", {} },
 }));
-const STM32L412T8Yx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412T8Yx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -48471,7 +48471,7 @@ const STM32L412T8Yx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP36", {} },
     .{ "STM32L412T8Yx", {} },
 }));
-const STM32L443RCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443RCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -48524,7 +48524,7 @@ const STM32L443RCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32L443RCTx", {} },
 }));
-const STM32L433VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L433VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -48576,7 +48576,7 @@ const STM32L433VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L433VCIx", {} },
 }));
-const STM32G0B0VETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G0B0VETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -48621,7 +48621,7 @@ const STM32G0B0VETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32G0B0VETx", {} },
 }));
-const STM32F756VGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756VGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -48701,7 +48701,7 @@ const STM32F756VGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA100", {} },
     .{ "STM32F756VGHx", {} },
 }));
-const STM32L151VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -48749,7 +48749,7 @@ const STM32L151VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L151VETx", {} },
 }));
-const STM32U595AJHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595AJHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -48869,7 +48869,7 @@ const STM32U595AJHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "TFBGA169", {} },
     .{ "STM32U595AJHx", {} },
 }));
-const STM32WL55CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WL55CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -48930,7 +48930,7 @@ const STM32WL55CCUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WL55CCUx", {} },
 }));
-const STM32L4S7AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S7AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -49001,7 +49001,7 @@ const STM32L4S7AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32L4S7AIIx", {} },
 }));
-const @"STM32L052C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -49040,7 +49040,7 @@ const @"STM32L052C(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L052C(6-8)Tx", {} },
 }));
-const STM32L496ZGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496ZGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49111,7 +49111,7 @@ const STM32L496ZGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32L496ZGTxP", {} },
 }));
-const @"STM32G0B1C(B-C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1C(B-C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -49173,7 +49173,7 @@ const @"STM32G0B1C(B-C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "UFQFPN48", {} },
     .{ "STM32G0B1C(B-C-E)Ux", {} },
 }));
-const STM32F746IGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746IGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49253,7 +49253,7 @@ const STM32F746IGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32F746IGTx", {} },
 }));
-const @"STM32G061C(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G061C(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -49296,7 +49296,7 @@ const @"STM32G061C(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32G061C(6-8)Tx", {} },
 }));
-const STM32H573IITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573IITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49413,7 +49413,7 @@ const STM32H573IITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP176", {} },
     .{ "STM32H573IITxQ", {} },
 }));
-const STM32H730ZBTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730ZBTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49529,7 +49529,7 @@ const STM32H730ZBTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H730ZBTx", {} },
 }));
-const STM32H725ZETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725ZETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49641,7 +49641,7 @@ const STM32H725ZETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H725ZETx", {} },
 }));
-const @"STM32F215R(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F215R(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49703,7 +49703,7 @@ const @"STM32F215R(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "LQFP64", {} },
     .{ "STM32F215R(E-G)Tx", {} },
 }));
-const @"STM32G474Q(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474Q(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49788,7 +49788,7 @@ const @"STM32G474Q(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP128", {} },
     .{ "STM32G474Q(B-C-E)Tx", {} },
 }));
-const STM32L4R5QIIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R5QIIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -49855,7 +49855,7 @@ const STM32L4R5QIIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L4R5QIIxP", {} },
 }));
-const STM32F769NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F769NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -49941,7 +49941,7 @@ const STM32F769NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA216", {} },
     .{ "STM32F769NIHx", {} },
 }));
-const @"STM32F207I(C-E-F-G)Hx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F207I(C-E-F-G)Hx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -50005,7 +50005,7 @@ const @"STM32F207I(C-E-F-G)Hx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_
     .{ "UFBGA176", {} },
     .{ "STM32F207I(C-E-F-G)Hx", {} },
 }));
-const STM32U083RCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083RCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -50066,7 +50066,7 @@ const STM32U083RCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32U083RCTx", {} },
 }));
-const STM32F750V8Tx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F750V8Tx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -50146,7 +50146,7 @@ const STM32F750V8Tx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32F750V8Tx", {} },
 }));
-const STM32H725VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -50255,7 +50255,7 @@ const STM32H725VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H725VGTx", {} },
 }));
-const STM32G030J6Mx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G030J6Mx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -50286,7 +50286,7 @@ const STM32G030J6Mx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "SO8N", {} },
     .{ "STM32G030J6Mx", {} },
 }));
-const STM32L021F4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L021F4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -50314,7 +50314,7 @@ const STM32L021F4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN20", {} },
     .{ "STM32L021F4Ux", {} },
 }));
-const STM32U535VETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -50415,7 +50415,7 @@ const STM32U535VETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32U535VETx", {} },
 }));
-const STM32G031Y8Yx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G031Y8Yx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -50450,7 +50450,7 @@ const STM32G031Y8Yx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "WLCSP18", {} },
     .{ "STM32G031Y8Yx", {} },
 }));
-const STM32L4R5ZITxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R5ZITxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -50517,7 +50517,7 @@ const STM32L4R5ZITxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32L4R5ZITxP", {} },
 }));
-const STM32U585QIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585QIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -50638,7 +50638,7 @@ const STM32U585QIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32U585QIIx", {} },
 }));
-const STM32H743VITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743VITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -50741,7 +50741,7 @@ const STM32H743VITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H743VITx", {} },
 }));
-const STM32U083CCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083CCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -50802,7 +50802,7 @@ const STM32U083CCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32U083CCUx", {} },
 }));
-const STM32H743IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -50906,7 +50906,7 @@ const STM32H743IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H743IGTx", {} },
 }));
-const STM32F378RCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F378RCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -50961,7 +50961,7 @@ const STM32F378RCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32F378RCTx", {} },
 }));
-const STM32U535CBTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CBTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -51058,7 +51058,7 @@ const STM32U535CBTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U535CBTx", {} },
 }));
-const STM32U575AIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575AIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -51174,7 +51174,7 @@ const STM32U575AIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA169", {} },
     .{ "STM32U575AIIxQ", {} },
 }));
-const STM32L152RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -51223,7 +51223,7 @@ const STM32L152RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L152RETx", {} },
 }));
-const STM32H573VITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573VITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -51337,7 +51337,7 @@ const STM32H573VITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32H573VITxQ", {} },
 }));
-const @"STM32F072C(8-B)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F072C(8-B)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -51384,7 +51384,7 @@ const @"STM32F072C(8-B)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32F072C(8-B)Ux", {} },
 }));
-const STM32H725AEIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725AEIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -51496,7 +51496,7 @@ const STM32H725AEIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H725AEIx", {} },
 }));
-const STM32H523CEUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523CEUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -51581,7 +51581,7 @@ const STM32H523CEUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32H523CEUx", {} },
 }));
-const STM32U585OIYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585OIYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -51701,7 +51701,7 @@ const STM32U585OIYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP90", {} },
     .{ "STM32U585OIYxQ", {} },
 }));
-const @"STM32F373V(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F373V(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -51758,7 +51758,7 @@ const @"STM32F373V(8-B-C)Tx" = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F373V(8-B-C)Tx", {} },
 }));
-const STM32U5A5AJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5AJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -51883,7 +51883,7 @@ const STM32U5A5AJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA169", {} },
     .{ "STM32U5A5AJHxQ", {} },
 }));
-const STM32U5A9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52014,7 +52014,7 @@ const STM32U5A9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP208", {} },
     .{ "STM32U5A9BJYxQ", {} },
 }));
-const STM32U595VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52134,7 +52134,7 @@ const STM32U595VJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U595VJTx", {} },
 }));
-const STM32L422CBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422CBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52179,7 +52179,7 @@ const STM32L422CBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32L422CBTx", {} },
 }));
-const STM32F051C6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051C6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -52217,7 +52217,7 @@ const STM32F051C6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32F051C6Ux", {} },
 }));
-const @"STM32F765N(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765N(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52300,7 +52300,7 @@ const @"STM32F765N(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA216", {} },
     .{ "STM32F765N(G-I)Hx", {} },
 }));
-const @"STM32F412Z(E-G)Jx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412Z(E-G)Jx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -52363,7 +52363,7 @@ const @"STM32F412Z(E-G)Jx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA144", {} },
     .{ "STM32F412Z(E-G)Jx", {} },
 }));
-const STM32U073MCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073MCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -52423,7 +52423,7 @@ const STM32U073MCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP80", {} },
     .{ "STM32U073MCTx", {} },
 }));
-const @"STM32L552C(C-E)Ux" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L552C(C-E)Ux" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52500,7 +52500,7 @@ const @"STM32L552C(C-E)Ux" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32L552C(C-E)Ux", {} },
 }));
-const STM32G441CBYx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441CBYx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52564,7 +52564,7 @@ const STM32G441CBYx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP49", {} },
     .{ "STM32G441CBYx", {} },
 }));
-const @"STM32L152C(6-8-B)UxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152C(6-8-B)UxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -52605,7 +52605,7 @@ const @"STM32L152C(6-8-B)UxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "UFQFPN48", {} },
     .{ "STM32L152C(6-8-B)UxA", {} },
 }));
-const STM32H562IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52716,7 +52716,7 @@ const STM32H562IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H562IITx", {} },
 }));
-const @"STM32L073R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L073R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -52761,7 +52761,7 @@ const @"STM32L073R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L073R(B-Z)Hx", {} },
 }));
-const @"STM32G0C1C(C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1C(C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -52825,7 +52825,7 @@ const @"STM32G0C1C(C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.
     .{ "UFQFPN48", {} },
     .{ "STM32G0C1C(C-E)UxN", {} },
 }));
-const STM32U5F9ZIJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9ZIJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -52953,7 +52953,7 @@ const STM32U5F9ZIJxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA144", {} },
     .{ "STM32U5F9ZIJxQ", {} },
 }));
-const @"STM32G431R(6-8-B)Ix" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431R(6-8-B)Ix" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53017,7 +53017,7 @@ const @"STM32G431R(6-8-B)Ix" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "UFBGA64", {} },
     .{ "STM32G431R(6-8-B)Ix", {} },
 }));
-const STM32H533RETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533RETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53109,7 +53109,7 @@ const STM32H533RETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32H533RETx", {} },
 }));
-const STM32G483MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53193,7 +53193,7 @@ const STM32G483MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP81", {} },
     .{ "STM32G483MEYx", {} },
 }));
-const @"STM32F103T(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103T(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53223,7 +53223,7 @@ const @"STM32F103T(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "VFQFPN36", {} },
     .{ "STM32F103T(8-B)Ux", {} },
 }));
-const STM32L151VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -53274,7 +53274,7 @@ const STM32L151VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L151VDTx", {} },
 }));
-const STM32L431VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L431VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -53323,7 +53323,7 @@ const STM32L431VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L431VCTx", {} },
 }));
-const STM32H757AIIx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H757AIIx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53443,7 +53443,7 @@ const STM32H757AIIx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H757AIIx", {} },
 }));
-const @"STM32F205V(B-C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F205V(B-C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53504,7 +53504,7 @@ const @"STM32F205V(B-C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v
     .{ "LQFP100", {} },
     .{ "STM32F205V(B-C-E-F-G)Tx", {} },
 }));
-const STM32H562AGIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562AGIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53615,7 +53615,7 @@ const STM32H562AGIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H562AGIx", {} },
 }));
-const @"STM32L011E(3-4)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011E(3-4)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -53642,7 +53642,7 @@ const @"STM32L011E(3-4)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP25", {} },
     .{ "STM32L011E(3-4)Yx", {} },
 }));
-const STM32U5G9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53776,7 +53776,7 @@ const STM32U5G9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP208", {} },
     .{ "STM32U5G9BJYxQ", {} },
 }));
-const @"STM32F103R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53805,7 +53805,7 @@ const @"STM32F103R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F103R(4-6)Tx", {} },
 }));
-const STM32L496QGIxS = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496QGIxS = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53876,7 +53876,7 @@ const STM32L496QGIxS = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L496QGIxS", {} },
 }));
-const STM32H533CEUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533CEUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -53964,7 +53964,7 @@ const STM32H533CEUx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32H533CEUx", {} },
 }));
-const @"STM32G473Q(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473Q(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54048,7 +54048,7 @@ const @"STM32G473Q(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP128", {} },
     .{ "STM32G473Q(B-C-E)Tx", {} },
 }));
-const STM32F091RCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F091RCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -54097,7 +54097,7 @@ const STM32F091RCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA64", {} },
     .{ "STM32F091RCHx", {} },
 }));
-const STM32F098CCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098CCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -54144,7 +54144,7 @@ const STM32F098CCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32F098CCTx", {} },
 }));
-const STM32G411M8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411M8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54203,7 +54203,7 @@ const STM32G411M8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP80", {} },
     .{ "STM32G411M8Tx", {} },
 }));
-const STM32G0B0KETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G0B0KETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -54248,7 +54248,7 @@ const STM32G0B0KETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP32", {} },
     .{ "STM32G0B0KETx", {} },
 }));
-const STM32G484CEUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484CEUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54331,7 +54331,7 @@ const STM32G484CEUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32G484CEUx", {} },
 }));
-const STM32F769IGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F769IGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54417,7 +54417,7 @@ const STM32F769IGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32F769IGTx", {} },
 }));
-const STM32H563VITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563VITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54528,7 +54528,7 @@ const STM32H563VITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32H563VITxQ", {} },
 }));
-const STM32L152CCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152CCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -54575,7 +54575,7 @@ const STM32L152CCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32L152CCTx", {} },
 }));
-const @"STM32F091V(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F091V(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -54624,7 +54624,7 @@ const @"STM32F091V(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F091V(B-C)Tx", {} },
 }));
-const STM32F098CCUx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098CCUx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -54671,7 +54671,7 @@ const STM32F098CCUx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32F098CCUx", {} },
 }));
-const @"STM32G051C(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G051C(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -54712,7 +54712,7 @@ const @"STM32G051C(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32G051C(6-8)Ux", {} },
 }));
-const STM32H725RGVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725RGVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54811,7 +54811,7 @@ const STM32H725RGVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "VFQFPN68", {} },
     .{ "STM32H725RGVx", {} },
 }));
-const STM32L552CEUxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552CEUxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -54888,7 +54888,7 @@ const STM32L552CEUxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32L552CEUxP", {} },
 }));
-const STM32U599ZIYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599ZIYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -55013,7 +55013,7 @@ const STM32U599ZIYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP150", {} },
     .{ "STM32U599ZIYxQ", {} },
 }));
-const STM32G071EBYx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G071EBYx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -55059,7 +55059,7 @@ const STM32G071EBYx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP25", {} },
     .{ "STM32G071EBYx", {} },
 }));
-const STM32H562VGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562VGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -55169,7 +55169,7 @@ const STM32H562VGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H562VGTx", {} },
 }));
-const @"STM32F767N(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F767N(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -55254,7 +55254,7 @@ const @"STM32F767N(G-I)Hx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA216", {} },
     .{ "STM32F767N(G-I)Hx", {} },
 }));
-const STM32U535CCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -55351,7 +55351,7 @@ const STM32U535CCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U535CCTx", {} },
 }));
-const @"STM32L011F(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011F(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -55378,7 +55378,7 @@ const @"STM32L011F(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN20", {} },
     .{ "STM32L011F(3-4)Ux", {} },
 }));
-const STM32WBA54KEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA54KEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -55448,7 +55448,7 @@ const STM32WBA54KEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN32", {} },
     .{ "STM32WBA54KEUx", {} },
 }));
-const STM32L071V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L071V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -55486,7 +55486,7 @@ const STM32L071V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L071V8Tx", {} },
 }));
-const STM32F732ZETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F732ZETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -55558,7 +55558,7 @@ const STM32F732ZETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32F732ZETx", {} },
 }));
-const STM32L100RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L100RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -55600,7 +55600,7 @@ const STM32L100RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L100RCTx", {} },
 }));
-const @"STM32L152V(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152V(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -55641,7 +55641,7 @@ const @"STM32L152V(8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP100", {} },
     .{ "STM32L152V(8-B)TxA", {} },
 }));
-const @"STM32F303Z(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303Z(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -55706,7 +55706,7 @@ const @"STM32F303Z(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP144", {} },
     .{ "STM32F303Z(D-E)Tx", {} },
 }));
-const @"STM32L072V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -55750,7 +55750,7 @@ const @"STM32L072V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L072V(B-Z)Tx", {} },
 }));
-const STM32G431CBTxZ = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G431CBTxZ = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -55819,7 +55819,7 @@ const STM32G431CBTxZ = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP48", {} },
     .{ "STM32G431CBTxZ", {} },
 }));
-const @"STM32F401R(B-C)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401R(B-C)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE423", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -55863,7 +55863,7 @@ const @"STM32F401R(B-C)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "LQFP64", {} },
     .{ "STM32F401R(B-C)Tx", {} },
 }));
-const STM32L462CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -55916,7 +55916,7 @@ const STM32L462CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L462CETx", {} },
 }));
-const STM32H745XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -56033,7 +56033,7 @@ const STM32H745XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H745XGHx", {} },
 }));
-const STM32L072V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L072V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -56077,7 +56077,7 @@ const STM32L072V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L072V8Ix", {} },
 }));
-const STM32G070CBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G070CBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -56113,7 +56113,7 @@ const STM32G070CBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32G070CBTx", {} },
 }));
-const @"STM32F101R(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101R(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -56154,7 +56154,7 @@ const @"STM32F101R(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F101R(F-G)Tx", {} },
 }));
-const STM32U575QGIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575QGIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -56270,7 +56270,7 @@ const STM32U575QGIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32U575QGIxQ", {} },
 }));
-const STM32H573IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -56387,7 +56387,7 @@ const STM32H573IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H573IITx", {} },
 }));
-const @"STM32G0C1C(C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1C(C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -56451,7 +56451,7 @@ const @"STM32G0C1C(C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "UFQFPN48", {} },
     .{ "STM32G0C1C(C-E)Ux", {} },
 }));
-const STM32F746VETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746VETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -56529,7 +56529,7 @@ const STM32F746VETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32F746VETx", {} },
 }));
-const @"STM32G471V(C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471V(C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -56601,7 +56601,7 @@ const @"STM32G471V(C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA100", {} },
     .{ "STM32G471V(C-E)Ix", {} },
 }));
-const @"STM32L083V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L083V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -56647,7 +56647,7 @@ const @"STM32L083V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L083V(B-Z)Tx", {} },
 }));
-const STM32U545CETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545CETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -56748,7 +56748,7 @@ const STM32U545CETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U545CETx", {} },
 }));
-const STM32F423VHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423VHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -56823,7 +56823,7 @@ const STM32F423VHTx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32F423VHTx", {} },
 }));
-const STM32U5G7VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G7VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -56954,7 +56954,7 @@ const STM32U5G7VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5G7VJTxQ", {} },
 }));
-const STM32L152VDTxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VDTxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -57003,7 +57003,7 @@ const STM32L152VDTxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32L152VDTxX", {} },
 }));
-const STM32U031F8Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031F8Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -57054,7 +57054,7 @@ const STM32U031F8Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "TSSOP20", {} },
     .{ "STM32U031F8Px", {} },
 }));
-const STM32H563AGIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563AGIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57168,7 +57168,7 @@ const STM32H563AGIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H563AGIx", {} },
 }));
-const @"STM32L011F(3-4)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011F(3-4)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -57195,7 +57195,7 @@ const @"STM32L011F(3-4)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TSSOP20", {} },
     .{ "STM32L011F(3-4)Px", {} },
 }));
-const STM32L486RGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L486RGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57261,7 +57261,7 @@ const STM32L486RGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L486RGTx", {} },
 }));
-const STM32WLE5CBUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE5CBUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -57316,7 +57316,7 @@ const STM32WLE5CBUx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WLE5CBUx", {} },
 }));
-const STM32L412K8Ux = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412K8Ux = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57357,7 +57357,7 @@ const STM32L412K8Ux = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32L412K8Ux", {} },
 }));
-const @"STM32F042C(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F042C(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -57394,7 +57394,7 @@ const @"STM32F042C(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32F042C(4-6)Ux", {} },
 }));
-const STM32L4S5QIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S5QIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -57463,7 +57463,7 @@ const STM32L4S5QIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA132", {} },
     .{ "STM32L4S5QIIx", {} },
 }));
-const STM32U5A5QJIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5QJIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57588,7 +57588,7 @@ const STM32U5A5QJIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "UFBGA132", {} },
     .{ "STM32U5A5QJIx", {} },
 }));
-const STM32G4A1KEUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1KEUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57656,7 +57656,7 @@ const STM32G4A1KEUx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "UFQFPN32", {} },
     .{ "STM32G4A1KEUx", {} },
 }));
-const @"STM32G041C(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G041C(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -57693,7 +57693,7 @@ const @"STM32G041C(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "UFQFPN48", {} },
     .{ "STM32G041C(6-8)Ux", {} },
 }));
-const @"STM32F429I(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429I(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57765,7 +57765,7 @@ const @"STM32F429I(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP176", {} },
     .{ "STM32F429I(E-G)Tx", {} },
 }));
-const STM32U595AIHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595AIHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57885,7 +57885,7 @@ const STM32U595AIHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA169", {} },
     .{ "STM32U595AIHxQ", {} },
 }));
-const STM32G411C6Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411C6Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -57944,7 +57944,7 @@ const STM32G411C6Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32G411C6Ux", {} },
 }));
-const STM32L4A6VGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6VGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58016,7 +58016,7 @@ const STM32L4A6VGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP100", {} },
     .{ "STM32L4A6VGYxP", {} },
 }));
-const STM32H563RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58122,7 +58122,7 @@ const STM32H563RITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32H563RITx", {} },
 }));
-const STM32F302VCYx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F302VCYx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58174,7 +58174,7 @@ const STM32F302VCYx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP100", {} },
     .{ "STM32F302VCYx", {} },
 }));
-const STM32WBA55CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA55CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -58244,7 +58244,7 @@ const STM32WBA55CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WBA55CEUx", {} },
 }));
-const STM32L4A6VGYx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6VGYx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58316,7 +58316,7 @@ const STM32L4A6VGYx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP100", {} },
     .{ "STM32L4A6VGYx", {} },
 }));
-const @"STM32L471Q(E-G)Ix" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L471Q(E-G)Ix" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58378,7 +58378,7 @@ const @"STM32L471Q(E-G)Ix" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA132", {} },
     .{ "STM32L471Q(E-G)Ix", {} },
 }));
-const STM32F098RCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098RCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -58427,7 +58427,7 @@ const STM32F098RCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32F098RCTx", {} },
 }));
-const STM32H735VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58540,7 +58540,7 @@ const STM32H735VGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H735VGTx", {} },
 }));
-const STM32U535RETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -58639,7 +58639,7 @@ const STM32U535RETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U535RETxQ", {} },
 }));
-const @"STM32F207V(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F207V(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58703,7 +58703,7 @@ const @"STM32F207V(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_
     .{ "LQFP100", {} },
     .{ "STM32F207V(C-E-F-G)Tx", {} },
 }));
-const STM32H7S3I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58821,7 +58821,7 @@ const STM32H7S3I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H7S3I8Tx", {} },
 }));
-const STM32F098VCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098VCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -58870,7 +58870,7 @@ const STM32F098VCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F098VCTx", {} },
 }));
-const STM32H7B0ZBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B0ZBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -58980,7 +58980,7 @@ const STM32H7B0ZBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H7B0ZBTx", {} },
 }));
-const STM32F078CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -59026,7 +59026,7 @@ const STM32F078CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP49", {} },
     .{ "STM32F078CBYx", {} },
 }));
-const STM32L041G6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041G6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -59055,7 +59055,7 @@ const STM32L041G6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN28", {} },
     .{ "STM32L041G6Ux", {} },
 }));
-const @"STM32L4P5Q(G-E)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5Q(G-E)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -59127,7 +59127,7 @@ const @"STM32L4P5Q(G-E)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA132", {} },
     .{ "STM32L4P5Q(G-E)Ix", {} },
 }));
-const @"STM32L051R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -59160,7 +59160,7 @@ const @"STM32L051R(6-8)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L051R(6-8)Tx", {} },
 }));
-const @"STM32F429V(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429V(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -59230,7 +59230,7 @@ const @"STM32F429V(E-G)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP100", {} },
     .{ "STM32F429V(E-G)Tx", {} },
 }));
-const STM32H563IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -59344,7 +59344,7 @@ const STM32H563IITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H563IITx", {} },
 }));
-const STM32L152ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -59396,7 +59396,7 @@ const STM32L152ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L152ZDTx", {} },
 }));
-const @"STM32G061F(6-8)Px" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G061F(6-8)Px" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -59439,7 +59439,7 @@ const @"STM32G061F(6-8)Px" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "TSSOP20", {} },
     .{ "STM32G061F(6-8)Px", {} },
 }));
-const STM32U595ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -59559,7 +59559,7 @@ const STM32U595ZJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP150", {} },
     .{ "STM32U595ZJYxQ", {} },
 }));
-const STM32U031C8Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031C8Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -59610,7 +59610,7 @@ const STM32U031C8Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFQFPN48", {} },
     .{ "STM32U031C8Ux", {} },
 }));
-const STM32L552ZETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552ZETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -59690,7 +59690,7 @@ const STM32L552ZETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L552ZETx", {} },
 }));
-const @"STM32L4R5V(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R5V(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -59757,7 +59757,7 @@ const @"STM32L4R5V(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32L4R5V(G-I)Tx", {} },
 }));
-const STM32U595VITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595VITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -59877,7 +59877,7 @@ const STM32U595VITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32U595VITx", {} },
 }));
-const STM32U585AIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585AIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -59998,7 +59998,7 @@ const STM32U585AIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA169", {} },
     .{ "STM32U585AIIxQ", {} },
 }));
-const @"STM32G473V(B-C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473V(B-C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -60082,7 +60082,7 @@ const @"STM32G473V(B-C-E)Hx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA100", {} },
     .{ "STM32G473V(B-C-E)Hx", {} },
 }));
-const STM32L462REYx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462REYx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -60136,7 +60136,7 @@ const STM32L462REYx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP64", {} },
     .{ "STM32L462REYx", {} },
 }));
-const @"STM32F413Z(G-H)Jx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F413Z(G-H)Jx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -60210,7 +60210,7 @@ const @"STM32F413Z(G-H)Jx" = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA144", {} },
     .{ "STM32F413Z(G-H)Jx", {} },
 }));
-const @"STM32F412R(E-G)YxP" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412R(E-G)YxP" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -60273,7 +60273,7 @@ const @"STM32F412R(E-G)YxP" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stat
     .{ "WLCSP64", {} },
     .{ "STM32F412R(E-G)YxP", {} },
 }));
-const @"STM32L552C(C-E)Tx" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L552C(C-E)Tx" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -60350,7 +60350,7 @@ const @"STM32L552C(C-E)Tx" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32L552C(C-E)Tx", {} },
 }));
-const STM32F733ZETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F733ZETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -60421,7 +60421,7 @@ const STM32F733ZETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32F733ZETx", {} },
 }));
-const STM32H563ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -60535,7 +60535,7 @@ const STM32H563ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H563ZITx", {} },
 }));
-const @"STM32G0B1K(B-C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1K(B-C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -60596,7 +60596,7 @@ const @"STM32G0B1K(B-C-E)Ux" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "UFQFPN32", {} },
     .{ "STM32G0B1K(B-C-E)Ux", {} },
 }));
-const @"STM32L071V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -60634,7 +60634,7 @@ const @"STM32L071V(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L071V(B-Z)Tx", {} },
 }));
-const STM32U535VCIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VCIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -60735,7 +60735,7 @@ const STM32U535VCIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32U535VCIx", {} },
 }));
-const STM32U535CCUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CCUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -60832,7 +60832,7 @@ const STM32U535CCUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U535CCUxQ", {} },
 }));
-const STM32U545JEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545JEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -60934,7 +60934,7 @@ const STM32U545JEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP72", {} },
     .{ "STM32U545JEYxQ", {} },
 }));
-const STM32H573VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61049,7 +61049,7 @@ const STM32H573VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H573VITx", {} },
 }));
-const @"STM32G474R(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474R(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61132,7 +61132,7 @@ const @"STM32G474R(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32G474R(B-C-E)Tx", {} },
 }));
-const STM32G411RBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411RBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61191,7 +61191,7 @@ const STM32G411RBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32G411RBTx", {} },
 }));
-const STM32WB15CCYx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB15CCYx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE494", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -61230,7 +61230,7 @@ const STM32WB15CCYx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32WB15CCYx", {} },
 }));
-const STM32WBA55UGIx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA55UGIx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -61300,7 +61300,7 @@ const STM32WBA55UGIx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFBGA59", {} },
     .{ "STM32WBA55UGIx", {} },
 }));
-const STM32G071RBIx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G071RBIx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -61349,7 +61349,7 @@ const STM32G071RBIx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA64", {} },
     .{ "STM32G071RBIx", {} },
 }));
-const STM32G483CETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483CETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61430,7 +61430,7 @@ const STM32G483CETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32G483CETx", {} },
 }));
-const @"STM32L451V(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L451V(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -61481,7 +61481,7 @@ const @"STM32L451V(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L451V(C-E)Tx", {} },
 }));
-const STM32L4Q5CGUxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5CGUxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61550,7 +61550,7 @@ const STM32L4Q5CGUxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFQFPN48", {} },
     .{ "STM32L4Q5CGUxP", {} },
 }));
-const @"STM32L100R(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L100R(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -61589,7 +61589,7 @@ const @"STM32L100R(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP64", {} },
     .{ "STM32L100R(8-B)Tx", {} },
 }));
-const STM32L062K8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L062K8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -61625,7 +61625,7 @@ const STM32L062K8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32L062K8Tx", {} },
 }));
-const STM32F103VBIx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F103VBIx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61658,7 +61658,7 @@ const STM32F103VBIx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA100", {} },
     .{ "STM32F103VBIx", {} },
 }));
-const @"STM32F302V(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302V(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61710,7 +61710,7 @@ const @"STM32F302V(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32F302V(B-C)Tx", {} },
 }));
-const STM32L4R7ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R7ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -61779,7 +61779,7 @@ const STM32L4R7ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32L4R7ZITx", {} },
 }));
-const STM32H745IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61896,7 +61896,7 @@ const STM32H745IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H745IITx", {} },
 }));
-const STM32L4A6AGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6AGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61968,7 +61968,7 @@ const STM32L4A6AGIxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32L4A6AGIxP", {} },
 }));
-const @"STM32F103R(4-6)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(4-6)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -61997,7 +61997,7 @@ const @"STM32F103R(4-6)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA64", {} },
     .{ "STM32F103R(4-6)Hx", {} },
 }));
-const @"STM32G0B1C(B-C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1C(B-C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -62059,7 +62059,7 @@ const @"STM32G0B1C(B-C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(st
     .{ "UFQFPN48", {} },
     .{ "STM32G0B1C(B-C-E)UxN", {} },
 }));
-const @"STM32F301K(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F301K(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -62099,7 +62099,7 @@ const @"STM32F301K(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32F301K(6-8)Tx", {} },
 }));
-const STM32G411K6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411K6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -62158,7 +62158,7 @@ const STM32G411K6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32G411K6Tx", {} },
 }));
-const STM32F732VETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F732VETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -62229,7 +62229,7 @@ const STM32F732VETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F732VETx", {} },
 }));
-const STM32H523ZCJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523ZCJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -62319,7 +62319,7 @@ const STM32H523ZCJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFBGA144", {} },
     .{ "STM32H523ZCJx", {} },
 }));
-const @"STM32G0C1C(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1C(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -62383,7 +62383,7 @@ const @"STM32G0C1C(C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.
     .{ "LQFP48", {} },
     .{ "STM32G0C1C(C-E)TxN", {} },
 }));
-const @"STM32F301R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F301R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -62425,7 +62425,7 @@ const @"STM32F301R(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32F301R(6-8)Tx", {} },
 }));
-const @"STM32H747A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H747A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -62543,7 +62543,7 @@ const @"STM32H747A(G-I)Ix" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA169", {} },
     .{ "STM32H747A(G-I)Ix", {} },
 }));
-const STM32WB55VEYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VEYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -62594,7 +62594,7 @@ const STM32WB55VEYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "WLCSP100", {} },
     .{ "STM32WB55VEYx", {} },
 }));
-const STM32U535VETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -62695,7 +62695,7 @@ const STM32U535VETxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32U535VETxQ", {} },
 }));
-const @"STM32G031C(4-6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031C(4-6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -62730,7 +62730,7 @@ const @"STM32G031C(4-6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Stat
     .{ "LQFP48", {} },
     .{ "STM32G031C(4-6-8)Tx", {} },
 }));
-const @"STM32L081C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L081C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -62769,7 +62769,7 @@ const @"STM32L081C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L081C(B-Z)Tx", {} },
 }));
-const STM32L4S9VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S9VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -62841,7 +62841,7 @@ const STM32L4S9VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32L4S9VITx", {} },
 }));
-const STM32F730V8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F730V8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -62912,7 +62912,7 @@ const STM32F730V8Tx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F730V8Tx", {} },
 }));
-const @"STM32F767B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F767B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -62997,7 +62997,7 @@ const @"STM32F767B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP208", {} },
     .{ "STM32F767B(G-I)Tx", {} },
 }));
-const STM32U5G9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63130,7 +63130,7 @@ const STM32U5G9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U5G9ZJTxQ", {} },
 }));
-const STM32F429ZIYx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F429ZIYx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63202,7 +63202,7 @@ const STM32F429ZIYx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "WLCSP143", {} },
     .{ "STM32F429ZIYx", {} },
 }));
-const STM32WLE5JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE5JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -63257,7 +63257,7 @@ const STM32WLE5JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WLE5JCIx", {} },
 }));
-const STM32H7S3A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63375,7 +63375,7 @@ const STM32H7S3A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H7S3A8Ix", {} },
 }));
-const @"STM32L4P5V(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5V(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63447,7 +63447,7 @@ const @"STM32L4P5V(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32L4P5V(G-E)Tx", {} },
 }));
-const STM32L162VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -63500,7 +63500,7 @@ const STM32L162VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L162VDTx", {} },
 }));
-const STM32L041C6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041C6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -63529,7 +63529,7 @@ const STM32L041C6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L041C6Ux", {} },
 }));
-const STM32U031G8Yx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031G8Yx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -63580,7 +63580,7 @@ const STM32U031G8Yx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "WLCSP27", {} },
     .{ "STM32U031G8Yx", {} },
 }));
-const @"STM32F429I(E-G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429I(E-G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63652,7 +63652,7 @@ const @"STM32F429I(E-G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree
     .{ "UFBGA176", {} },
     .{ "STM32F429I(E-G-I)Hx", {} },
 }));
-const STM32L443RCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443RCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -63705,7 +63705,7 @@ const STM32L443RCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA64", {} },
     .{ "STM32L443RCIx", {} },
 }));
-const STM32WB10CCUx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB10CCUx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE494", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -63742,7 +63742,7 @@ const STM32WB10CCUx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WB10CCUx", {} },
 }));
-const STM32L071C8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L071C8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -63780,7 +63780,7 @@ const STM32L071C8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L071C8Tx", {} },
 }));
-const STM32H563IGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563IGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63894,7 +63894,7 @@ const STM32H563IGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H563IGTx", {} },
 }));
-const @"STM32G474V(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474V(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -63979,7 +63979,7 @@ const @"STM32G474V(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32G474V(B-C-E)Tx", {} },
 }));
-const STM32G411R6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411R6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64038,7 +64038,7 @@ const STM32G411R6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32G411R6Tx", {} },
 }));
-const STM32WBA54CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA54CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -64108,7 +64108,7 @@ const STM32WBA54CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WBA54CGUx", {} },
 }));
-const @"STM32L151C(6-8-B)Ux" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151C(6-8-B)Ux" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -64148,7 +64148,7 @@ const @"STM32L151C(6-8-B)Ux" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L151C(6-8-B)Ux", {} },
 }));
-const STM32L4Q5VGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5VGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64222,7 +64222,7 @@ const STM32L4Q5VGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32L4Q5VGTx", {} },
 }));
-const @"STM32G061G(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G061G(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -64265,7 +64265,7 @@ const @"STM32G061G(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFQFPN28", {} },
     .{ "STM32G061G(6-8)Ux", {} },
 }));
-const @"STM32F723V(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F723V(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64333,7 +64333,7 @@ const @"STM32F723V(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F723V(C-E)Tx", {} },
 }));
-const STM32L496WGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496WGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64404,7 +64404,7 @@ const STM32L496WGYxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP115", {} },
     .{ "STM32L496WGYxP", {} },
 }));
-const STM32H735VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64519,7 +64519,7 @@ const STM32H735VGHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H735VGHx", {} },
 }));
-const STM32U595ZIYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595ZIYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64639,7 +64639,7 @@ const STM32U595ZIYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP150", {} },
     .{ "STM32U595ZIYxQ", {} },
 }));
-const STM32H735VGYx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735VGYx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64751,7 +64751,7 @@ const STM32H735VGYx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP115", {} },
     .{ "STM32H735VGYx", {} },
 }));
-const STM32L083V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L083V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -64797,7 +64797,7 @@ const STM32L083V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L083V8Tx", {} },
 }));
-const STM32H562ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -64908,7 +64908,7 @@ const STM32H562ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H562ZITx", {} },
 }));
-const @"STM32L152V(8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152V(8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -64949,7 +64949,7 @@ const @"STM32L152V(8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA100", {} },
     .{ "STM32L152V(8-B)Hx", {} },
 }));
-const @"STM32F767I(G-I)Kx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F767I(G-I)Kx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65034,7 +65034,7 @@ const @"STM32F767I(G-I)Kx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA176", {} },
     .{ "STM32F767I(G-I)Kx", {} },
 }));
-const @"STM32F427V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F427V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65103,7 +65103,7 @@ const @"STM32F427V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP100", {} },
     .{ "STM32F427V(G-I)Tx", {} },
 }));
-const STM32U031K4Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031K4Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -65154,7 +65154,7 @@ const STM32U031K4Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFQFPN32", {} },
     .{ "STM32U031K4Ux", {} },
 }));
-const @"STM32H742Z(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742Z(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65256,7 +65256,7 @@ const @"STM32H742Z(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP144", {} },
     .{ "STM32H742Z(G-I)Tx", {} },
 }));
-const @"STM32F412V(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F412V(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE441", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -65319,7 +65319,7 @@ const @"STM32F412V(E-G)Tx" = @"STM32F412_STM32F412-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP100", {} },
     .{ "STM32F412V(E-G)Tx", {} },
 }));
-const STM32U545RETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545RETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -65422,7 +65422,7 @@ const STM32U545RETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U545RETx", {} },
 }));
-const STM32H753XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65528,7 +65528,7 @@ const STM32H753XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H753XIHx", {} },
 }));
-const @"STM32F042G(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F042G(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -65564,7 +65564,7 @@ const @"STM32F042G(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN28", {} },
     .{ "STM32F042G(4-6)Ux", {} },
 }));
-const @"STM32F446Z(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F446Z(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE421", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65633,7 +65633,7 @@ const @"STM32F446Z(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP144", {} },
     .{ "STM32F446Z(C-E)Tx", {} },
 }));
-const @"STM32F746V(E-G)Hx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F746V(E-G)Hx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65711,7 +65711,7 @@ const @"STM32F746V(E-G)Hx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "TFBGA100", {} },
     .{ "STM32F746V(E-G)Hx", {} },
 }));
-const @"STM32L451R(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L451R(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -65762,7 +65762,7 @@ const @"STM32L451R(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L451R(C-E)Tx", {} },
 }));
-const STM32G070KBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G070KBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -65798,7 +65798,7 @@ const STM32G070KBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP32", {} },
     .{ "STM32G070KBTx", {} },
 }));
-const @"STM32F217I(E-G)Hx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F217I(E-G)Hx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65864,7 +65864,7 @@ const @"STM32F217I(E-G)Hx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "UFBGA176", {} },
     .{ "STM32F217I(E-G)Hx", {} },
 }));
-const @"STM32L431R(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431R(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -65913,7 +65913,7 @@ const @"STM32L431R(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L431R(B-C)Tx", {} },
 }));
-const STM32G414MBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414MBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -65982,7 +65982,7 @@ const STM32G414MBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP80", {} },
     .{ "STM32G414MBTx", {} },
 }));
-const STM32H753VITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753VITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -66087,7 +66087,7 @@ const STM32H753VITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H753VITx", {} },
 }));
-const STM32F051K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66125,7 +66125,7 @@ const STM32F051K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP32", {} },
     .{ "STM32F051K6Tx", {} },
 }));
-const STM32F078CBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078CBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66171,7 +66171,7 @@ const STM32F078CBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F078CBTx", {} },
 }));
-const STM32U575ZITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575ZITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -66287,7 +66287,7 @@ const STM32U575ZITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32U575ZITx", {} },
 }));
-const STM32F058R8Hx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F058R8Hx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66327,7 +66327,7 @@ const STM32F058R8Hx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32F058R8Hx", {} },
 }));
-const STM32L152QEHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152QEHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66376,7 +66376,7 @@ const STM32L152QEHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L152QEHx", {} },
 }));
-const @"STM32F101R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -66404,7 +66404,7 @@ const @"STM32F101R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F101R(8-B)Tx", {} },
 }));
-const STM32G414RCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414RCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -66473,7 +66473,7 @@ const STM32G414RCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32G414RCTx", {} },
 }));
-const STM32U031K6Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031K6Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66524,7 +66524,7 @@ const STM32U031K6Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFQFPN32", {} },
     .{ "STM32U031K6Ux", {} },
 }));
-const STM32L152VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66571,7 +66571,7 @@ const STM32L152VCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L152VCTx", {} },
 }));
-const STM32U5F9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -66700,7 +66700,7 @@ const STM32U5F9BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP208", {} },
     .{ "STM32U5F9BJYxQ", {} },
 }));
-const STM32F378CCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F378CCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -66755,7 +66755,7 @@ const STM32F378CCTx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32F378CCTx", {} },
 }));
-const @"STM32F072V(8-B)Hx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F072V(8-B)Hx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -66802,7 +66802,7 @@ const @"STM32F072V(8-B)Hx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA100", {} },
     .{ "STM32F072V(8-B)Hx", {} },
 }));
-const @"STM32G071R(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071R(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -66851,7 +66851,7 @@ const @"STM32G071R(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP64", {} },
     .{ "STM32G071R(6-8-B)Tx", {} },
 }));
-const STM32WBA52CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA52CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -66917,7 +66917,7 @@ const STM32WBA52CEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WBA52CEUx", {} },
 }));
-const @"STM32F769B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F769B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67003,7 +67003,7 @@ const @"STM32F769B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP208", {} },
     .{ "STM32F769B(G-I)Tx", {} },
 }));
-const STM32L010C6Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L010C6Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -67028,7 +67028,7 @@ const STM32L010C6Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L010C6Tx", {} },
 }));
-const STM32U083MCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083MCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -67089,7 +67089,7 @@ const STM32U083MCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP80", {} },
     .{ "STM32U083MCTx", {} },
 }));
-const STM32L496RGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496RGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67158,7 +67158,7 @@ const STM32L496RGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32L496RGTxP", {} },
 }));
-const @"STM32F746I(E-G)Kx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F746I(E-G)Kx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67238,7 +67238,7 @@ const @"STM32F746I(E-G)Kx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA176", {} },
     .{ "STM32F746I(E-G)Kx", {} },
 }));
-const STM32G081KBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081KBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -67288,7 +67288,7 @@ const STM32G081KBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN32", {} },
     .{ "STM32G081KBUx", {} },
 }));
-const STM32U545VEIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545VEIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -67393,7 +67393,7 @@ const STM32U545VEIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32U545VEIx", {} },
 }));
-const STM32U535RCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -67492,7 +67492,7 @@ const STM32U535RCTx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U535RCTx", {} },
 }));
-const @"STM32G473P(B-C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473P(B-C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67576,7 +67576,7 @@ const @"STM32G473P(B-C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA121", {} },
     .{ "STM32G473P(B-C-E)Ix", {} },
 }));
-const STM32F732IEKx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F732IEKx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67648,7 +67648,7 @@ const STM32F732IEKx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32F732IEKx", {} },
 }));
-const @"STM32H7A3N(G-I)Hx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3N(G-I)Hx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67754,7 +67754,7 @@ const @"STM32H7A3N(G-I)Hx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "TFBGA216", {} },
     .{ "STM32H7A3N(G-I)Hx", {} },
 }));
-const @"STM32L476J(E-G)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L476J(E-G)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -67819,7 +67819,7 @@ const @"STM32L476J(E-G)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "WLCSP72", {} },
     .{ "STM32L476J(E-G)Yx", {} },
 }));
-const STM32U585ZITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585ZITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -67940,7 +67940,7 @@ const STM32U585ZITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32U585ZITx", {} },
 }));
-const @"STM32F437I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F437I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -68013,7 +68013,7 @@ const @"STM32F437I(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP176", {} },
     .{ "STM32F437I(G-I)Tx", {} },
 }));
-const @"STM32G471V(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471V(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -68085,7 +68085,7 @@ const @"STM32G471V(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32G471V(C-E)Tx", {} },
 }));
-const STM32L010R8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L010R8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -68110,7 +68110,7 @@ const STM32L010R8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32L010R8Tx", {} },
 }));
-const STM32L433RCTxP = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L433RCTxP = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -68161,7 +68161,7 @@ const STM32L433RCTxP = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "LQFP64", {} },
     .{ "STM32L433RCTxP", {} },
 }));
-const STM32L152QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -68208,7 +68208,7 @@ const STM32L152QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L152QCHx", {} },
 }));
-const @"STM32L083V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L083V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -68254,7 +68254,7 @@ const @"STM32L083V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA100", {} },
     .{ "STM32L083V(B-Z)Ix", {} },
 }));
-const STM32U545REIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545REIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -68357,7 +68357,7 @@ const STM32U545REIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32U545REIx", {} },
 }));
-const STM32G081CBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081CBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -68408,7 +68408,7 @@ const STM32G081CBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32G081CBUx", {} },
 }));
-const STM32F051C8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051C8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -68448,7 +68448,7 @@ const STM32F051C8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32F051C8Ux", {} },
 }));
-const STM32H735IGKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735IGKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -68564,7 +68564,7 @@ const STM32H735IGKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H735IGKx", {} },
 }));
-const STM32WLE4C8Ux = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE4C8Ux = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -68618,7 +68618,7 @@ const STM32WLE4C8Ux = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WLE4C8Ux", {} },
 }));
-const STM32U535VEIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VEIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -68719,7 +68719,7 @@ const STM32U535VEIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32U535VEIx", {} },
 }));
-const @"STM32L083R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L083R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -68765,7 +68765,7 @@ const @"STM32L083R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L083R(B-Z)Hx", {} },
 }));
-const STM32L151RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -68815,7 +68815,7 @@ const STM32L151RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L151RDTx", {} },
 }));
-const STM32G0B0CETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G0B0CETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -68860,7 +68860,7 @@ const STM32G0B0CETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32G0B0CETx", {} },
 }));
-const @"STM32F469I(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469I(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -68934,7 +68934,7 @@ const @"STM32F469I(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP176", {} },
     .{ "STM32F469I(E-G)Tx", {} },
 }));
-const STM32U585CIUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585CIUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -69048,7 +69048,7 @@ const STM32U585CIUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U585CIUx", {} },
 }));
-const STM32F437AIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F437AIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69120,7 +69120,7 @@ const STM32F437AIHx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "UFBGA169", {} },
     .{ "STM32F437AIHx", {} },
 }));
-const STM32H730IBTxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730IBTxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69236,7 +69236,7 @@ const STM32H730IBTxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP176", {} },
     .{ "STM32H730IBTxQ", {} },
 }));
-const STM32U5A5ZJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5ZJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69361,7 +69361,7 @@ const STM32U5A5ZJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32U5A5ZJTx", {} },
 }));
-const @"STM32L4R9Z(G-I)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R9Z(G-I)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -69431,7 +69431,7 @@ const @"STM32L4R9Z(G-I)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "WLCSP144", {} },
     .{ "STM32L4R9Z(G-I)Yx", {} },
 }));
-const STM32G081CBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081CBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -69482,7 +69482,7 @@ const STM32G081CBTx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32G081CBTx", {} },
 }));
-const @"STM32G474P(B-C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474P(B-C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69567,7 +69567,7 @@ const @"STM32G474P(B-C-E)Ix" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA121", {} },
     .{ "STM32G474P(B-C-E)Ix", {} },
 }));
-const @"STM32L431K(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431K(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -69612,7 +69612,7 @@ const @"STM32L431K(B-C)Ux" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L431K(B-C)Ux", {} },
 }));
-const @"STM32L4P5C(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5C(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69679,7 +69679,7 @@ const @"STM32L4P5C(G-E)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32L4P5C(G-E)Tx", {} },
 }));
-const @"STM32L031F(4-6)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031F(4-6)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -69707,7 +69707,7 @@ const @"STM32L031F(4-6)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TSSOP20", {} },
     .{ "STM32L031F(4-6)Px", {} },
 }));
-const @"STM32F479A(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479A(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69780,7 +69780,7 @@ const @"STM32F479A(G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "UFBGA169", {} },
     .{ "STM32F479A(G-I)Hx", {} },
 }));
-const STM32H563VGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563VGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -69892,7 +69892,7 @@ const STM32H563VGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H563VGTx", {} },
 }));
-const STM32U575RGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575RGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -70004,7 +70004,7 @@ const STM32U575RGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U575RGTxQ", {} },
 }));
-const STM32H753ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -70110,7 +70110,7 @@ const STM32H753ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H753ZITx", {} },
 }));
-const STM32H573RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -70219,7 +70219,7 @@ const STM32H573RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "VFQFPN68", {} },
     .{ "STM32H573RIVx", {} },
 }));
-const STM32L443CCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443CCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -70271,7 +70271,7 @@ const STM32L443CCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L443CCTx", {} },
 }));
-const @"STM32F401C(B-C)Yx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401C(B-C)Yx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE423", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -70314,7 +70314,7 @@ const @"STM32F401C(B-C)Yx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "WLCSP49", {} },
     .{ "STM32F401C(B-C)Yx", {} },
 }));
-const @"STM32L431R(B-C)Ix" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431R(B-C)Ix" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -70363,7 +70363,7 @@ const @"STM32L431R(B-C)Ix" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA64", {} },
     .{ "STM32L431R(B-C)Ix", {} },
 }));
-const @"STM32F410R(8-B)Ix" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F410R(8-B)Ix" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE458", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -70404,7 +70404,7 @@ const @"STM32F410R(8-B)Ix" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.Stati
     .{ "UFBGA64", {} },
     .{ "STM32F410R(8-B)Ix", {} },
 }));
-const STM32F779NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F779NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -70492,7 +70492,7 @@ const STM32F779NIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA216", {} },
     .{ "STM32F779NIHx", {} },
 }));
-const STM32L562ZETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562ZETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -70575,7 +70575,7 @@ const STM32L562ZETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32L562ZETxQ", {} },
 }));
-const STM32L151VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -70623,7 +70623,7 @@ const STM32L151VEYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP104", {} },
     .{ "STM32L151VEYx", {} },
 }));
-const @"STM32L152R(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152R(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -70664,7 +70664,7 @@ const @"STM32L152R(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L152R(6-8-B)Tx", {} },
 }));
-const STM32L462CEUx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462CEUx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -70717,7 +70717,7 @@ const STM32L462CEUx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L462CEUx", {} },
 }));
-const STM32U5A9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -70846,7 +70846,7 @@ const STM32U5A9ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U5A9ZJTxQ", {} },
 }));
-const STM32U5A5VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -70971,7 +70971,7 @@ const STM32U5A5VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5A5VJTxQ", {} },
 }));
-const STM32L562QEIx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562QEIx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71054,7 +71054,7 @@ const STM32L562QEIx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L562QEIx", {} },
 }));
-const STM32U595VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71174,7 +71174,7 @@ const STM32U595VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U595VITxQ", {} },
 }));
-const STM32U031F4Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031F4Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -71225,7 +71225,7 @@ const STM32U031F4Px = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "TSSOP20", {} },
     .{ "STM32U031F4Px", {} },
 }));
-const STM32H745IGKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745IGKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71342,7 +71342,7 @@ const STM32H745IGKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H745IGKx", {} },
 }));
-const STM32H7S3L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71461,7 +71461,7 @@ const STM32H7S3L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA225_OCTO_SMPS", {} },
     .{ "STM32H7S3L8Hx", {} },
 }));
-const STM32F051K4Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051K4Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -71498,7 +71498,7 @@ const STM32F051K4Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN32", {} },
     .{ "STM32F051K4Ux", {} },
 }));
-const STM32F756NGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756NGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71580,7 +71580,7 @@ const STM32F756NGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA216", {} },
     .{ "STM32F756NGHx", {} },
 }));
-const @"STM32L051K(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L051K(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -71609,7 +71609,7 @@ const @"STM32L051K(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32L051K(6-8)Ux", {} },
 }));
-const STM32U535RCIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RCIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -71708,7 +71708,7 @@ const STM32U535RCIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA64", {} },
     .{ "STM32U535RCIxQ", {} },
 }));
-const STM32L412RBIxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412RBIxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71752,7 +71752,7 @@ const STM32L412RBIxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA64", {} },
     .{ "STM32L412RBIxP", {} },
 }));
-const STM32L412R8Ix = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412R8Ix = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71796,7 +71796,7 @@ const STM32L412R8Ix = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA64", {} },
     .{ "STM32L412R8Ix", {} },
 }));
-const STM32H533VETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533VETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -71889,7 +71889,7 @@ const STM32H533VETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP100", {} },
     .{ "STM32H533VETx", {} },
 }));
-const STM32L431VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L431VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -71938,7 +71938,7 @@ const STM32L431VCIx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L431VCIx", {} },
 }));
-const STM32F042T6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F042T6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -71974,7 +71974,7 @@ const STM32F042T6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP36", {} },
     .{ "STM32F042T6Yx", {} },
 }));
-const STM32H503KBUx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H503KBUx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE474", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -72038,7 +72038,7 @@ const STM32H503KBUx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32H503KBUx", {} },
 }));
-const STM32G441MBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441MBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72103,7 +72103,7 @@ const STM32G441MBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP80", {} },
     .{ "STM32G441MBTx", {} },
 }));
-const STM32F423ZHJx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423ZHJx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -72178,7 +72178,7 @@ const STM32F423ZHJx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "UFBGA144", {} },
     .{ "STM32F423ZHJx", {} },
 }));
-const STM32H7S3Z8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3Z8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72296,7 +72296,7 @@ const STM32H7S3Z8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H7S3Z8Tx", {} },
 }));
-const STM32L151QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -72347,7 +72347,7 @@ const STM32L151QDHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L151QDHx", {} },
 }));
-const @"STM32F407I(E-G)Hx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F407I(E-G)Hx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72411,7 +72411,7 @@ const @"STM32F407I(E-G)Hx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "UFBGA176", {} },
     .{ "STM32F407I(E-G)Hx", {} },
 }));
-const @"STM32G474C(B-C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474C(B-C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72493,7 +72493,7 @@ const @"STM32G474C(B-C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32G474C(B-C-E)Ux", {} },
 }));
-const STM32U031G6Yx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031G6Yx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -72544,7 +72544,7 @@ const STM32U031G6Yx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "WLCSP27", {} },
     .{ "STM32U031G6Yx", {} },
 }));
-const @"STM32F217Z(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F217Z(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72610,7 +72610,7 @@ const @"STM32F217Z(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "LQFP144", {} },
     .{ "STM32F217Z(E-G)Tx", {} },
 }));
-const STM32U5G9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5G9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72745,7 +72745,7 @@ const STM32U5G9NJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA216", {} },
     .{ "STM32U5G9NJHxQ", {} },
 }));
-const STM32L4A6QGIx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6QGIx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -72817,7 +72817,7 @@ const STM32L4A6QGIx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA132", {} },
     .{ "STM32L4A6QGIx", {} },
 }));
-const @"STM32L151C(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151C(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -72857,7 +72857,7 @@ const @"STM32L151C(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L151C(6-8-B)Tx", {} },
 }));
-const STM32F078CBUx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078CBUx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -72903,7 +72903,7 @@ const STM32F078CBUx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32F078CBUx", {} },
 }));
-const @"STM32G0C1R(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1R(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -72967,7 +72967,7 @@ const @"STM32G0C1R(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "LQFP64", {} },
     .{ "STM32G0C1R(C-E)Tx", {} },
 }));
-const @"STM32F765V(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765V(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73049,7 +73049,7 @@ const @"STM32F765V(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F765V(G-I)Tx", {} },
 }));
-const STM32H7B3LIHxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3LIHxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73159,7 +73159,7 @@ const STM32H7B3LIHxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "TFBGA225", {} },
     .{ "STM32H7B3LIHxQ", {} },
 }));
-const STM32F051C4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051C4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -73196,7 +73196,7 @@ const STM32F051C4Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F051C4Tx", {} },
 }));
-const STM32H562ZGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562ZGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73307,7 +73307,7 @@ const STM32H562ZGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H562ZGTx", {} },
 }));
-const STM32L422RBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422RBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73352,7 +73352,7 @@ const STM32L422RBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32L422RBTx", {} },
 }));
-const STM32F070F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F070F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -73382,7 +73382,7 @@ const STM32F070F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TSSOP20", {} },
     .{ "STM32F070F6Px", {} },
 }));
-const STM32L486QGIx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L486QGIx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73449,7 +73449,7 @@ const STM32L486QGIx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L486QGIx", {} },
 }));
-const @"STM32G0B1K(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1K(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -73510,7 +73510,7 @@ const @"STM32G0B1K(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(st
     .{ "LQFP32", {} },
     .{ "STM32G0B1K(B-C-E)TxN", {} },
 }));
-const STM32U073CCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073CCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -73570,7 +73570,7 @@ const STM32U073CCUx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32U073CCUx", {} },
 }));
-const STM32L151ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -73618,7 +73618,7 @@ const STM32L151ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L151ZETx", {} },
 }));
-const STM32F328C8Tx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F328C8Tx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73660,7 +73660,7 @@ const STM32F328C8Tx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32F328C8Tx", {} },
 }));
-const @"STM32G0B1V(B-C-E)Ix" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1V(B-C-E)Ix" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -73722,7 +73722,7 @@ const @"STM32G0B1V(B-C-E)Ix" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "UFBGA100", {} },
     .{ "STM32G0B1V(B-C-E)Ix", {} },
 }));
-const @"STM32L452V(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L452V(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -73775,7 +73775,7 @@ const @"STM32L452V(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L452V(C-E)Tx", {} },
 }));
-const STM32G050C8Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G050C8Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -73809,7 +73809,7 @@ const STM32G050C8Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32G050C8Tx", {} },
 }));
-const STM32L010F4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L010F4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -73834,7 +73834,7 @@ const STM32L010F4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "TSSOP20", {} },
     .{ "STM32L010F4Px", {} },
 }));
-const STM32L152VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -73886,7 +73886,7 @@ const STM32L152VDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L152VDTx", {} },
 }));
-const @"STM32F102C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F102C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -73916,7 +73916,7 @@ const @"STM32F102C(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F102C(8-B)Tx", {} },
 }));
-const @"STM32L476M(E-G)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L476M(E-G)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -73981,7 +73981,7 @@ const @"STM32L476M(E-G)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "WLCSP81", {} },
     .{ "STM32L476M(E-G)Yx", {} },
 }));
-const STM32F042F4Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F042F4Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -74017,7 +74017,7 @@ const STM32F042F4Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TSSOP20", {} },
     .{ "STM32F042F4Px", {} },
 }));
-const STM32H750XBHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H750XBHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74123,7 +74123,7 @@ const STM32H750XBHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H750XBHx", {} },
 }));
-const @"STM32F439Z(G-I)Yx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439Z(G-I)Yx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74197,7 +74197,7 @@ const @"STM32F439Z(G-I)Yx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "WLCSP143", {} },
     .{ "STM32F439Z(G-I)Yx", {} },
 }));
-const STM32L4Q5RGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5RGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74269,7 +74269,7 @@ const STM32L4Q5RGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32L4Q5RGTxP", {} },
 }));
-const STM32H7B3VIHxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3VIHxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74377,7 +74377,7 @@ const STM32H7B3VIHxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "TFBGA100", {} },
     .{ "STM32H7B3VIHxQ", {} },
 }));
-const @"STM32F723I(C-E)Kx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F723I(C-E)Kx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74448,7 +74448,7 @@ const @"STM32F723I(C-E)Kx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA176", {} },
     .{ "STM32F723I(C-E)Kx", {} },
 }));
-const STM32G051F8Yx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G051F8Yx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -74489,7 +74489,7 @@ const STM32G051F8Yx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP20", {} },
     .{ "STM32G051F8Yx", {} },
 }));
-const STM32WBA54KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA54KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -74559,7 +74559,7 @@ const STM32WBA54KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN32", {} },
     .{ "STM32WBA54KGUx", {} },
 }));
-const @"STM32F031G(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F031G(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -74588,7 +74588,7 @@ const @"STM32F031G(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN28", {} },
     .{ "STM32F031G(4-6)Ux", {} },
 }));
-const STM32H747XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74706,7 +74706,7 @@ const STM32H747XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H747XIHx", {} },
 }));
-const STM32F746ZGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746ZGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74786,7 +74786,7 @@ const STM32F746ZGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32F746ZGTx", {} },
 }));
-const @"STM32F102C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F102C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -74812,7 +74812,7 @@ const @"STM32F102C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F102C(4-6)Tx", {} },
 }));
-const STM32L010K8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L010K8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -74836,7 +74836,7 @@ const STM32L010K8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32L010K8Tx", {} },
 }));
-const STM32F070C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F070C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -74866,7 +74866,7 @@ const STM32F070C6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F070C6Tx", {} },
 }));
-const STM32F038E6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F038E6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -74895,7 +74895,7 @@ const STM32F038E6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP25", {} },
     .{ "STM32F038E6Yx", {} },
 }));
-const STM32L4Q5ZGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5ZGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -74969,7 +74969,7 @@ const STM32L4Q5ZGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32L4Q5ZGTx", {} },
 }));
-const STM32U575CITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -75078,7 +75078,7 @@ const STM32U575CITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U575CITxQ", {} },
 }));
-const @"STM32H7A3I(G-I)Kx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3I(G-I)Kx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75184,7 +75184,7 @@ const @"STM32H7A3I(G-I)Kx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA176", {} },
     .{ "STM32H7A3I(G-I)Kx", {} },
 }));
-const STM32L021G4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L021G4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -75212,7 +75212,7 @@ const STM32L021G4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN28", {} },
     .{ "STM32L021G4Ux", {} },
 }));
-const STM32H7R7I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R7I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75321,7 +75321,7 @@ const STM32H7R7I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H7R7I8Tx", {} },
 }));
-const @"STM32F437Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F437Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75394,7 +75394,7 @@ const @"STM32F437Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP144", {} },
     .{ "STM32F437Z(G-I)Tx", {} },
 }));
-const @"STM32L452R(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L452R(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -75447,7 +75447,7 @@ const @"STM32L452R(C-E)Tx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L452R(C-E)Tx", {} },
 }));
-const STM32L4Q5AGIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5AGIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75521,7 +75521,7 @@ const STM32L4Q5AGIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32L4Q5AGIx", {} },
 }));
-const STM32U575CITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -75630,7 +75630,7 @@ const STM32U575CITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U575CITx", {} },
 }));
-const STM32L422KBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422KBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75672,7 +75672,7 @@ const STM32L422KBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32L422KBUx", {} },
 }));
-const STM32H562IGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562IGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75783,7 +75783,7 @@ const STM32H562IGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H562IGTx", {} },
 }));
-const STM32L4S9ZIJx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S9ZIJx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -75855,7 +75855,7 @@ const STM32L4S9ZIJx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32L4S9ZIJx", {} },
 }));
-const STM32U073RBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073RBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -75915,7 +75915,7 @@ const STM32U073RBTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32U073RBTx", {} },
 }));
-const STM32F334C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F334C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -75958,7 +75958,7 @@ const STM32F334C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32F334C8Yx", {} },
 }));
-const STM32F423VHHx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423VHHx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -76033,7 +76033,7 @@ const STM32F423VHHx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "UFBGA100", {} },
     .{ "STM32F423VHHx", {} },
 }));
-const STM32U073H8Yx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073H8Yx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -76093,7 +76093,7 @@ const STM32U073H8Yx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "WLCSP42", {} },
     .{ "STM32U073H8Yx", {} },
 }));
-const STM32F777VITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777VITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -76179,7 +76179,7 @@ const STM32F777VITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F777VITx", {} },
 }));
-const @"STM32G071K(8-B)TxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071K(8-B)TxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -76228,7 +76228,7 @@ const @"STM32G071K(8-B)TxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32G071K(8-B)TxN", {} },
 }));
-const STM32U595QIIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595QIIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -76348,7 +76348,7 @@ const STM32U595QIIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32U595QIIxQ", {} },
 }));
-const @"STM32F301K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F301K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -76388,7 +76388,7 @@ const @"STM32F301K(6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN32", {} },
     .{ "STM32F301K(6-8)Ux", {} },
 }));
-const STM32U5A5QIIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5QIIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -76513,7 +76513,7 @@ const STM32U5A5QIIxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32U5A5QIIxQ", {} },
 }));
-const STM32WB55VGQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VGQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -76564,7 +76564,7 @@ const STM32WB55VGQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFBGA129", {} },
     .{ "STM32WB55VGQx", {} },
 }));
-const @"STM32F302C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -76609,7 +76609,7 @@ const @"STM32F302C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32F302C(6-8)Tx", {} },
 }));
-const STM32L083CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L083CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -76655,7 +76655,7 @@ const STM32L083CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L083CZUx", {} },
 }));
-const STM32F777IIKx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777IIKx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -76742,7 +76742,7 @@ const STM32F777IIKx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32F777IIKx", {} },
 }));
-const STM32L162VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -76790,7 +76790,7 @@ const STM32L162VCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP100", {} },
     .{ "STM32L162VCTxA", {} },
 }));
-const @"STM32F072C(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F072C(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -76837,7 +76837,7 @@ const @"STM32F072C(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32F072C(8-B)Tx", {} },
 }));
-const STM32H743XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -76941,7 +76941,7 @@ const STM32H743XGHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H743XGHx", {} },
 }));
-const STM32L562MEYxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562MEYxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77023,7 +77023,7 @@ const STM32L562MEYxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP81", {} },
     .{ "STM32L562MEYxQ", {} },
 }));
-const STM32L452CETxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L452CETxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -77075,7 +77075,7 @@ const STM32L452CETxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "LQFP48", {} },
     .{ "STM32L452CETxP", {} },
 }));
-const STM32L4S9ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S9ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -77147,7 +77147,7 @@ const STM32L4S9ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32L4S9ZITx", {} },
 }));
-const @"STM32C011J(4-6)Mx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C011J(4-6)Mx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE443", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -77179,7 +77179,7 @@ const @"STM32C011J(4-6)Mx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "SO8N", {} },
     .{ "STM32C011J(4-6)Mx", {} },
 }));
-const STM32F415VGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F415VGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77242,7 +77242,7 @@ const STM32F415VGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "LQFP100", {} },
     .{ "STM32F415VGTx", {} },
 }));
-const STM32L486ZGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L486ZGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77309,7 +77309,7 @@ const STM32L486ZGTx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L486ZGTx", {} },
 }));
-const @"STM32C031C(4-6)Tx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C031C(4-6)Tx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE453", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -77341,7 +77341,7 @@ const @"STM32C031C(4-6)Tx" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32C031C(4-6)Tx", {} },
 }));
-const @"STM32F439N(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439N(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77415,7 +77415,7 @@ const @"STM32F439N(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "TFBGA216", {} },
     .{ "STM32F439N(G-I)Hx", {} },
 }));
-const @"STM32L073V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L073V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -77460,7 +77460,7 @@ const @"STM32L073V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA100", {} },
     .{ "STM32L073V(B-Z)Ix", {} },
 }));
-const @"STM32L452R(C-E)Yx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L452R(C-E)Yx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -77513,7 +77513,7 @@ const @"STM32L452R(C-E)Yx" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP64", {} },
     .{ "STM32L452R(C-E)Yx", {} },
 }));
-const STM32H730ZBIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730ZBIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77629,7 +77629,7 @@ const STM32H730ZBIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H730ZBIx", {} },
 }));
-const STM32U535RBIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535RBIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -77728,7 +77728,7 @@ const STM32U535RBIx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32U535RBIx", {} },
 }));
-const STM32H7S7I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S7I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77843,7 +77843,7 @@ const STM32H7S7I8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H7S7I8Tx", {} },
 }));
-const @"STM32L052R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L052R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -77882,7 +77882,7 @@ const @"STM32L052R(6-8)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L052R(6-8)Hx", {} },
 }));
-const STM32F767ZITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F767ZITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -77967,7 +77967,7 @@ const STM32F767ZITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32F767ZITx", {} },
 }));
-const STM32H7A3QIYxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7A3QIYxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78072,7 +78072,7 @@ const STM32H7A3QIYxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP132", {} },
     .{ "STM32H7A3QIYxQ", {} },
 }));
-const @"STM32H742X(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742X(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78174,7 +78174,7 @@ const @"STM32H742X(G-I)Hx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "TFBGA240", {} },
     .{ "STM32H742X(G-I)Hx", {} },
 }));
-const STM32U031C8Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031C8Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -78225,7 +78225,7 @@ const STM32U031C8Tx = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "LQFP48", {} },
     .{ "STM32U031C8Tx", {} },
 }));
-const @"STM32H7A3Z(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3Z(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78331,7 +78331,7 @@ const @"STM32H7A3Z(G-I)TxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP144", {} },
     .{ "STM32H7A3Z(G-I)TxQ", {} },
 }));
-const STM32L486JGYx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L486JGYx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78397,7 +78397,7 @@ const STM32L486JGYx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP72", {} },
     .{ "STM32L486JGYx", {} },
 }));
-const @"STM32L071V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -78435,7 +78435,7 @@ const @"STM32L071V(B-Z)Ix" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA100", {} },
     .{ "STM32L071V(B-Z)Ix", {} },
 }));
-const @"STM32F071C(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F071C(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -78479,7 +78479,7 @@ const @"STM32F071C(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32F071C(8-B)Tx", {} },
 }));
-const @"STM32F469A(E-G-I)Yx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469A(E-G-I)Yx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78550,7 +78550,7 @@ const @"STM32F469A(E-G-I)Yx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree
     .{ "WLCSP168", {} },
     .{ "STM32F469A(E-G-I)Yx", {} },
 }));
-const STM32G483RETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483RETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78633,7 +78633,7 @@ const STM32G483RETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32G483RETx", {} },
 }));
-const STM32U535VCIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535VCIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -78734,7 +78734,7 @@ const STM32U535VCIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA100", {} },
     .{ "STM32U535VCIxQ", {} },
 }));
-const STM32L152RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -78781,7 +78781,7 @@ const STM32L152RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L152RCTx", {} },
 }));
-const STM32L151VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -78827,7 +78827,7 @@ const STM32L151VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32L151VCHx", {} },
 }));
-const @"STM32F429N(E-G)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429N(E-G)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -78899,7 +78899,7 @@ const @"STM32F429N(E-G)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "TFBGA216", {} },
     .{ "STM32F429N(E-G)Hx", {} },
 }));
-const STM32H745ZGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745ZGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79016,7 +79016,7 @@ const STM32H745ZGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H745ZGTx", {} },
 }));
-const STM32L562RETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562RETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79097,7 +79097,7 @@ const STM32L562RETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L562RETxP", {} },
 }));
-const STM32L4S7ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S7ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -79168,7 +79168,7 @@ const STM32L4S7ZITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32L4S7ZITx", {} },
 }));
-const STM32F778AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F778AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79253,7 +79253,7 @@ const STM32F778AIYx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP180", {} },
     .{ "STM32F778AIYx", {} },
 }));
-const @"STM32G041K(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G041K(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -79290,7 +79290,7 @@ const @"STM32G041K(6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Static
     .{ "UFQFPN32", {} },
     .{ "STM32G041K(6-8)Ux", {} },
 }));
-const STM32F767VITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F767VITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79374,7 +79374,7 @@ const STM32F767VITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F767VITx", {} },
 }));
-const STM32U575RGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575RGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -79488,7 +79488,7 @@ const STM32U575RGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U575RGTx", {} },
 }));
-const STM32L082CZYx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L082CZYx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -79533,7 +79533,7 @@ const STM32L082CZYx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32L082CZYx", {} },
 }));
-const STM32H755XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H755XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79652,7 +79652,7 @@ const STM32H755XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H755XIHx", {} },
 }));
-const STM32F767VGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F767VGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79736,7 +79736,7 @@ const STM32F767VGTx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F767VGTx", {} },
 }));
-const STM32L433VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L433VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -79788,7 +79788,7 @@ const STM32L433VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L433VCTx", {} },
 }));
-const @"STM32F401V(D-E)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401V(D-E)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE433", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -79833,7 +79833,7 @@ const @"STM32F401V(D-E)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "LQFP100", {} },
     .{ "STM32F401V(D-E)Tx", {} },
 }));
-const STM32H562IGKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562IGKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -79944,7 +79944,7 @@ const STM32H562IGKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H562IGKx", {} },
 }));
-const @"STM32G0B1R(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1R(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -80006,7 +80006,7 @@ const @"STM32G0B1R(B-C-E)TxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(st
     .{ "LQFP64", {} },
     .{ "STM32G0B1R(B-C-E)TxN", {} },
 }));
-const STM32U575CGUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CGUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -80115,7 +80115,7 @@ const STM32U575CGUx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U575CGUx", {} },
 }));
-const STM32H533CETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533CETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -80203,7 +80203,7 @@ const STM32H533CETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32H533CETx", {} },
 }));
-const STM32H753VIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753VIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -80308,7 +80308,7 @@ const STM32H753VIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA100", {} },
     .{ "STM32H753VIHx", {} },
 }));
-const STM32F042F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F042F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -80344,7 +80344,7 @@ const STM32F042F6Px = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TSSOP20", {} },
     .{ "STM32F042F6Px", {} },
 }));
-const @"STM32L011D(3-4)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011D(3-4)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -80371,7 +80371,7 @@ const @"STM32L011D(3-4)Px" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TSSOP14", {} },
     .{ "STM32L011D(3-4)Px", {} },
 }));
-const STM32U595AJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595AJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -80491,7 +80491,7 @@ const STM32U595AJHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA169", {} },
     .{ "STM32U595AJHxQ", {} },
 }));
-const STM32WBA52CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA52CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -80557,7 +80557,7 @@ const STM32WBA52CGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WBA52CGUx", {} },
 }));
-const @"STM32F723Z(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F723Z(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -80627,7 +80627,7 @@ const @"STM32F723Z(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32F723Z(C-E)Tx", {} },
 }));
-const STM32U073M8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073M8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -80687,7 +80687,7 @@ const STM32U073M8Tx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP80", {} },
     .{ "STM32U073M8Tx", {} },
 }));
-const STM32L152VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -80734,7 +80734,7 @@ const STM32L152VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32L152VCHx", {} },
 }));
-const STM32F756ZGYx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756ZGYx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -80816,7 +80816,7 @@ const STM32F756ZGYx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP143", {} },
     .{ "STM32F756ZGYx", {} },
 }));
-const STM32F048T6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F048T6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -80851,7 +80851,7 @@ const STM32F048T6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP36", {} },
     .{ "STM32F048T6Yx", {} },
 }));
-const STM32H7R3L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -80964,7 +80964,7 @@ const STM32H7R3L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA225_OCTO_SMPS", {} },
     .{ "STM32H7R3L8Hx", {} },
 }));
-const STM32L081CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L081CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -81003,7 +81003,7 @@ const STM32L081CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L081CZUx", {} },
 }));
-const @"STM32G0C1K(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1K(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -81066,7 +81066,7 @@ const @"STM32G0C1K(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "LQFP32", {} },
     .{ "STM32G0C1K(C-E)Tx", {} },
 }));
-const STM32U031K8Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031K8Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -81117,7 +81117,7 @@ const STM32U031K8Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFQFPN32", {} },
     .{ "STM32U031K8Ux", {} },
 }));
-const STM32L4Q5CGUx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5CGUx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81186,7 +81186,7 @@ const STM32L4Q5CGUx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32L4Q5CGUx", {} },
 }));
-const @"STM32L011K(3-4)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011K(3-4)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -81213,7 +81213,7 @@ const @"STM32L011K(3-4)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32L011K(3-4)Tx", {} },
 }));
-const STM32G411C6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411C6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81272,7 +81272,7 @@ const STM32G411C6Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32G411C6Tx", {} },
 }));
-const STM32C011D6Yx = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32C011D6Yx = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE443", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -81304,7 +81304,7 @@ const STM32C011D6Yx = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP12", {} },
     .{ "STM32C011D6Yx", {} },
 }));
-const @"STM32L152V(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152V(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -81345,7 +81345,7 @@ const @"STM32L152V(8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32L152V(8-B)Tx", {} },
 }));
-const STM32G4A1RETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1RETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81416,7 +81416,7 @@ const STM32G4A1RETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32G4A1RETx", {} },
 }));
-const STM32F733VETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F733VETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81485,7 +81485,7 @@ const STM32F733VETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32F733VETx", {} },
 }));
-const STM32H573IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81602,7 +81602,7 @@ const STM32H573IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H573IIKx", {} },
 }));
-const STM32F058T8Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F058T8Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -81640,7 +81640,7 @@ const STM32F058T8Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP36", {} },
     .{ "STM32F058T8Yx", {} },
 }));
-const @"STM32F303K(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303K(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81680,7 +81680,7 @@ const @"STM32F303K(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP32", {} },
     .{ "STM32F303K(6-8)Tx", {} },
 }));
-const STM32U595RITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595RITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81796,7 +81796,7 @@ const STM32U595RITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32U595RITx", {} },
 }));
-const @"STM32G491C(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491C(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81864,7 +81864,7 @@ const @"STM32G491C(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "LQFP48", {} },
     .{ "STM32G491C(C-E)Tx", {} },
 }));
-const @"STM32F479Z(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479Z(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -81936,7 +81936,7 @@ const @"STM32F479Z(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP144", {} },
     .{ "STM32F479Z(G-I)Tx", {} },
 }));
-const STM32L152RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -81983,7 +81983,7 @@ const STM32L152RCTxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L152RCTxA", {} },
 }));
-const STM32L071V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L071V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -82021,7 +82021,7 @@ const STM32L071V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L071V8Ix", {} },
 }));
-const STM32F746NGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746NGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82101,7 +82101,7 @@ const STM32F746NGHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA216", {} },
     .{ "STM32F746NGHx", {} },
 }));
-const STM32L412KBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412KBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82142,7 +82142,7 @@ const STM32L412KBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32L412KBTx", {} },
 }));
-const STM32F103CBUx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F103CBUx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82175,7 +82175,7 @@ const STM32F103CBUx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32F103CBUx", {} },
 }));
-const @"STM32G0C1C(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1C(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -82239,7 +82239,7 @@ const @"STM32G0C1C(C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.S
     .{ "LQFP48", {} },
     .{ "STM32G0C1C(C-E)Tx", {} },
 }));
-const @"STM32G0B1R(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0B1R(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -82301,7 +82301,7 @@ const @"STM32G0B1R(B-C-E)Tx" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std
     .{ "LQFP64", {} },
     .{ "STM32G0B1R(B-C-E)Tx", {} },
 }));
-const @"STM32L433C(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L433C(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -82352,7 +82352,7 @@ const @"STM32L433C(B-C)Tx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L433C(B-C)Tx", {} },
 }));
-const STM32U575RITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575RITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -82466,7 +82466,7 @@ const STM32U575RITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32U575RITx", {} },
 }));
-const @"STM32L496R(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L496R(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82536,7 +82536,7 @@ const @"STM32L496R(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32L496R(E-G)Tx", {} },
 }));
-const @"STM32F745I(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F745I(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82615,7 +82615,7 @@ const @"STM32F745I(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP176", {} },
     .{ "STM32F745I(E-G)Tx", {} },
 }));
-const STM32U575QIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575QIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -82731,7 +82731,7 @@ const STM32U575QIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32U575QIIxQ", {} },
 }));
-const STM32G411CCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411CCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82791,7 +82791,7 @@ const STM32G411CCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32G411CCTx", {} },
 }));
-const STM32H725VGYx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725VGYx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82899,7 +82899,7 @@ const STM32H725VGYx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP115", {} },
     .{ "STM32H725VGYx", {} },
 }));
-const STM32F779IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F779IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -82987,7 +82987,7 @@ const STM32F779IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32F779IITx", {} },
 }));
-const @"STM32L4R9Z(G-I)Jx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R9Z(G-I)Jx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -83057,7 +83057,7 @@ const @"STM32L4R9Z(G-I)Jx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA144", {} },
     .{ "STM32L4R9Z(G-I)Jx", {} },
 }));
-const STM32L151ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -83108,7 +83108,7 @@ const STM32L151ZDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L151ZDTx", {} },
 }));
-const @"STM32F446M(C-E)Yx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F446M(C-E)Yx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE421", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83176,7 +83176,7 @@ const @"STM32F446M(C-E)Yx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.Stati
     .{ "WLCSP81", {} },
     .{ "STM32F446M(C-E)Yx", {} },
 }));
-const @"STM32L552Q(C-E)IxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L552Q(C-E)IxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83256,7 +83256,7 @@ const @"STM32L552Q(C-E)IxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFBGA132", {} },
     .{ "STM32L552Q(C-E)IxQ", {} },
 }));
-const @"STM32F439V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83328,7 +83328,7 @@ const @"STM32F439V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP100", {} },
     .{ "STM32F439V(G-I)Tx", {} },
 }));
-const STM32F078RBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078RBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -83374,7 +83374,7 @@ const STM32F078RBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA64", {} },
     .{ "STM32F078RBHx", {} },
 }));
-const @"STM32G491R(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491R(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83444,7 +83444,7 @@ const @"STM32G491R(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "LQFP64", {} },
     .{ "STM32G491R(C-E)Tx", {} },
 }));
-const STM32G414CBUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414CBUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83513,7 +83513,7 @@ const STM32G414CBUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32G414CBUx", {} },
 }));
-const STM32F423MHYx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423MHYx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -83585,7 +83585,7 @@ const STM32F423MHYx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "WLCSP81", {} },
     .{ "STM32F423MHYx", {} },
 }));
-const STM32H750VBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H750VBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83690,7 +83690,7 @@ const STM32H750VBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H750VBTx", {} },
 }));
-const STM32L412C8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412C8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83734,7 +83734,7 @@ const STM32L412C8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32L412C8Tx", {} },
 }));
-const STM32H523ZETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523ZETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83824,7 +83824,7 @@ const STM32H523ZETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP144", {} },
     .{ "STM32H523ZETx", {} },
 }));
-const @"STM32L552V(C-E)TxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L552V(C-E)TxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -83904,7 +83904,7 @@ const @"STM32L552V(C-E)TxQ" = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP100", {} },
     .{ "STM32L552V(C-E)TxQ", {} },
 }));
-const STM32H503CBTx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H503CBTx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE474", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -83968,7 +83968,7 @@ const STM32H503CBTx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStrin
     .{ "LQFP48", {} },
     .{ "STM32H503CBTx", {} },
 }));
-const STM32H723VEHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723VEHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84079,7 +84079,7 @@ const STM32H723VEHx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H723VEHx", {} },
 }));
-const STM32F098RCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098RCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -84128,7 +84128,7 @@ const STM32F098RCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA64", {} },
     .{ "STM32F098RCHx", {} },
 }));
-const @"STM32G431K(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431K(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84190,7 +84190,7 @@ const @"STM32G431K(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP32", {} },
     .{ "STM32G431K(6-8-B)Tx", {} },
 }));
-const @"STM32F334K(4-6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F334K(4-6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84231,7 +84231,7 @@ const @"STM32F334K(4-6-8)Ux" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFQFPN32", {} },
     .{ "STM32F334K(4-6-8)Ux", {} },
 }));
-const @"STM32G474M(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G474M(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84315,7 +84315,7 @@ const @"STM32G474M(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP80", {} },
     .{ "STM32G474M(B-C-E)Tx", {} },
 }));
-const STM32U595ZJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595ZJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84435,7 +84435,7 @@ const STM32U595ZJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32U595ZJTx", {} },
 }));
-const @"STM32L471R(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L471R(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84496,7 +84496,7 @@ const @"STM32L471R(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP64", {} },
     .{ "STM32L471R(E-G)Tx", {} },
 }));
-const STM32F070CBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F070CBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -84533,7 +84533,7 @@ const STM32F070CBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F070CBTx", {} },
 }));
-const @"STM32G431C(6-8-B)Ux" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431C(6-8-B)Ux" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84597,7 +84597,7 @@ const @"STM32G431C(6-8-B)Ux" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "UFQFPN48", {} },
     .{ "STM32G431C(6-8-B)Ux", {} },
 }));
-const STM32H725IGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725IGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84709,7 +84709,7 @@ const STM32H725IGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H725IGTx", {} },
 }));
-const STM32U575AIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575AIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -84825,7 +84825,7 @@ const STM32U575AIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32U575AIIx", {} },
 }));
-const STM32U595RJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595RJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -84939,7 +84939,7 @@ const STM32U595RJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32U595RJTxQ", {} },
 }));
-const @"STM32G491K(C-E)Ux" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491K(C-E)Ux" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85006,7 +85006,7 @@ const @"STM32G491K(C-E)Ux" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "UFQFPN32", {} },
     .{ "STM32G491K(C-E)Ux", {} },
 }));
-const STM32U073RCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073RCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -85066,7 +85066,7 @@ const STM32U073RCTx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32U073RCTx", {} },
 }));
-const @"STM32H7A3I(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3I(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85172,7 +85172,7 @@ const @"STM32H7A3I(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP176", {} },
     .{ "STM32H7A3I(G-I)Tx", {} },
 }));
-const STM32G414VCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414VCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85241,7 +85241,7 @@ const STM32G414VCTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32G414VCTx", {} },
 }));
-const STM32L041G6UxS = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041G6UxS = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -85270,7 +85270,7 @@ const STM32L041G6UxS = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN28", {} },
     .{ "STM32L041G6UxS", {} },
 }));
-const STM32G491RETxZ = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G491RETxZ = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85345,7 +85345,7 @@ const STM32G491RETxZ = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticS
     .{ "LQFP64", {} },
     .{ "STM32G491RETxZ", {} },
 }));
-const @"STM32F722V(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F722V(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85415,7 +85415,7 @@ const @"STM32F722V(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F722V(C-E)Tx", {} },
 }));
-const STM32U031C6Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U031C6Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE459", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -85466,7 +85466,7 @@ const STM32U031C6Ux = STM32U0_64_STM32U0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "UFQFPN48", {} },
     .{ "STM32U031C6Ux", {} },
 }));
-const STM32U585RITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585RITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -85583,7 +85583,7 @@ const STM32U585RITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U585RITxQ", {} },
 }));
-const STM32U575ZGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575ZGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -85699,7 +85699,7 @@ const STM32U575ZGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32U575ZGTx", {} },
 }));
-const STM32F031E6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F031E6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -85728,7 +85728,7 @@ const STM32F031E6Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP25", {} },
     .{ "STM32F031E6Yx", {} },
 }));
-const STM32L452RETxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L452RETxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -85780,7 +85780,7 @@ const STM32L452RETxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "LQFP64", {} },
     .{ "STM32L452RETxP", {} },
 }));
-const @"STM32F301C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F301C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -85822,7 +85822,7 @@ const @"STM32F301C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32F301C(6-8)Tx", {} },
 }));
-const @"STM32F302V(D-E)Hx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302V(D-E)Hx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85877,7 +85877,7 @@ const @"STM32F302V(D-E)Hx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "UFBGA100", {} },
     .{ "STM32F302V(D-E)Hx", {} },
 }));
-const STM32H723ZETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723ZETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -85989,7 +85989,7 @@ const STM32H723ZETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32H723ZETx", {} },
 }));
-const STM32H7B0RBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B0RBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86088,7 +86088,7 @@ const STM32H7B0RBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32H7B0RBTx", {} },
 }));
-const STM32H755ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H755ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86207,7 +86207,7 @@ const STM32H755ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H755ZITx", {} },
 }));
-const @"STM32F103Z(F-G)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103Z(F-G)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86259,7 +86259,7 @@ const @"STM32F103Z(F-G)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LFBGA144", {} },
     .{ "STM32F103Z(F-G)Hx", {} },
 }));
-const STM32L052T8Fx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L052T8Fx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -86296,7 +86296,7 @@ const STM32L052T8Fx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP36", {} },
     .{ "STM32L052T8Fx", {} },
 }));
-const STM32F071CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F071CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -86340,7 +86340,7 @@ const STM32F071CBYx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP49", {} },
     .{ "STM32F071CBYx", {} },
 }));
-const STM32G4A1CETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1CETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86409,7 +86409,7 @@ const STM32G4A1CETx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32G4A1CETx", {} },
 }));
-const @"STM32F103V(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103V(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86455,7 +86455,7 @@ const @"STM32F103V(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP100", {} },
     .{ "STM32F103V(C-D-E)Tx", {} },
 }));
-const @"STM32H742I(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742I(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86557,7 +86557,7 @@ const @"STM32H742I(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP176", {} },
     .{ "STM32H742I(G-I)Tx", {} },
 }));
-const STM32L151QEHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151QEHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -86605,7 +86605,7 @@ const STM32L151QEHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L151QEHx", {} },
 }));
-const @"STM32L476V(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L476V(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86671,7 +86671,7 @@ const @"STM32L476V(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L476V(C-E-G)Tx", {} },
 }));
-const @"STM32F469A(E-G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469A(E-G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86742,7 +86742,7 @@ const @"STM32F469A(E-G-I)Hx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree
     .{ "UFBGA169", {} },
     .{ "STM32F469A(E-G-I)Hx", {} },
 }));
-const @"STM32F217I(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F217I(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86808,7 +86808,7 @@ const @"STM32F217I(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "LQFP176", {} },
     .{ "STM32F217I(E-G)Tx", {} },
 }));
-const STM32WB55RCVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55RCVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -86859,7 +86859,7 @@ const STM32WB55RCVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "VFQFPN68", {} },
     .{ "STM32WB55RCVx", {} },
 }));
-const STM32F732RETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F732RETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86924,7 +86924,7 @@ const STM32F732RETx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32F732RETx", {} },
 }));
-const @"STM32F205R(B-C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F205R(B-C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -86984,7 +86984,7 @@ const @"STM32F205R(B-C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v
     .{ "LQFP64", {} },
     .{ "STM32F205R(B-C-E-F-G)Tx", {} },
 }));
-const STM32H7R3V8Yx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3V8Yx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87079,7 +87079,7 @@ const STM32H7R3V8Yx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP101", {} },
     .{ "STM32H7R3V8Yx", {} },
 }));
-const @"STM32H742B(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H742B(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87181,7 +87181,7 @@ const @"STM32H742B(G-I)Tx" = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP208", {} },
     .{ "STM32H742B(G-I)Tx", {} },
 }));
-const @"STM32L083C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L083C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -87227,7 +87227,7 @@ const @"STM32L083C(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L083C(B-Z)Tx", {} },
 }));
-const @"STM32L4R9V(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R9V(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -87297,7 +87297,7 @@ const @"STM32L4R9V(G-I)Tx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32L4R9V(G-I)Tx", {} },
 }));
-const STM32L082CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L082CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -87342,7 +87342,7 @@ const STM32L082CZUx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L082CZUx", {} },
 }));
-const STM32H725REVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725REVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87441,7 +87441,7 @@ const STM32H725REVx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "VFQFPN68", {} },
     .{ "STM32H725REVx", {} },
 }));
-const STM32H562RGVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562RGVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87545,7 +87545,7 @@ const STM32H562RGVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "VFQFPN68", {} },
     .{ "STM32H562RGVx", {} },
 }));
-const @"STM32F479I(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479I(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87621,7 +87621,7 @@ const @"STM32F479I(G-I)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP176", {} },
     .{ "STM32F479I(G-I)Tx", {} },
 }));
-const STM32L4P5CGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5CGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87688,7 +87688,7 @@ const STM32L4P5CGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP48", {} },
     .{ "STM32L4P5CGTxP", {} },
 }));
-const STM32H562RGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562RGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87792,7 +87792,7 @@ const STM32H562RGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32H562RGTx", {} },
 }));
-const STM32F078VBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078VBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -87838,7 +87838,7 @@ const STM32F078VBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32F078VBTx", {} },
 }));
-const STM32H747BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -87956,7 +87956,7 @@ const STM32H747BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H747BITx", {} },
 }));
-const @"STM32L151R(6-8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151R(6-8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -87996,7 +87996,7 @@ const @"STM32L151R(6-8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L151R(6-8-B)Hx", {} },
 }));
-const @"STM32G031K(4-6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031K(4-6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -88031,7 +88031,7 @@ const @"STM32G031K(4-6-8)Tx" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Stat
     .{ "LQFP32", {} },
     .{ "STM32G031K(4-6-8)Tx", {} },
 }));
-const STM32G411MCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411MCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88091,7 +88091,7 @@ const STM32G411MCTx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP80", {} },
     .{ "STM32G411MCTx", {} },
 }));
-const @"STM32F103R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88124,7 +88124,7 @@ const @"STM32F103R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F103R(8-B)Tx", {} },
 }));
-const STM32H723VETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723VETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88235,7 +88235,7 @@ const STM32H723VETx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H723VETx", {} },
 }));
-const @"STM32F479A(G-I)Yx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F479A(G-I)Yx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88308,7 +88308,7 @@ const @"STM32F479A(G-I)Yx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "WLCSP168", {} },
     .{ "STM32F479A(G-I)Yx", {} },
 }));
-const STM32H562IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88419,7 +88419,7 @@ const STM32H562IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H562IIKx", {} },
 }));
-const @"STM32L431R(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L431R(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -88468,7 +88468,7 @@ const @"STM32L431R(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP64", {} },
     .{ "STM32L431R(B-C)Yx", {} },
 }));
-const STM32H743IGKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743IGKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88572,7 +88572,7 @@ const STM32H743IGKx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176+25", {} },
     .{ "STM32H743IGKx", {} },
 }));
-const @"STM32G031G(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G031G(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -88607,7 +88607,7 @@ const @"STM32G031G(4-6-8)Ux" = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.Stat
     .{ "UFQFPN28", {} },
     .{ "STM32G031G(4-6-8)Ux", {} },
 }));
-const STM32L443CCYx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443CCYx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -88659,7 +88659,7 @@ const STM32L443CCYx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32L443CCYx", {} },
 }));
-const STM32H523RCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523RCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88748,7 +88748,7 @@ const STM32H523RCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32H523RCTx", {} },
 }));
-const @"STM32F102R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F102R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -88774,7 +88774,7 @@ const @"STM32F102R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F102R(4-6)Tx", {} },
 }));
-const STM32WB55RGVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55RGVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -88825,7 +88825,7 @@ const STM32WB55RGVx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "VFQFPN68", {} },
     .{ "STM32WB55RGVx", {} },
 }));
-const STM32F051K8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051K8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -88863,7 +88863,7 @@ const STM32F051K8Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN32", {} },
     .{ "STM32F051K8Ux", {} },
 }));
-const @"STM32H7A3V(G-I)HxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3V(G-I)HxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -88968,7 +88968,7 @@ const @"STM32H7A3V(G-I)HxQ" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticS
     .{ "TFBGA100", {} },
     .{ "STM32H7A3V(G-I)HxQ", {} },
 }));
-const STM32H7R7A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R7A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89077,7 +89077,7 @@ const STM32H7R7A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H7R7A8Ix", {} },
 }));
-const STM32H7S3V8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3V8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89179,7 +89179,7 @@ const STM32H7S3V8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H7S3V8Hx", {} },
 }));
-const STM32H503RBTx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H503RBTx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE474", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -89243,7 +89243,7 @@ const STM32H503RBTx = STM32H5_128_STM32H5_rcc_v1_128_0.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32H503RBTx", {} },
 }));
-const @"STM32G071G(8-B)UxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071G(8-B)UxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -89292,7 +89292,7 @@ const @"STM32G071G(8-B)UxN" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN28", {} },
     .{ "STM32G071G(8-B)UxN", {} },
 }));
-const STM32H743IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89396,7 +89396,7 @@ const STM32H743IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H743IITx", {} },
 }));
-const STM32U073R8Ix = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073R8Ix = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -89456,7 +89456,7 @@ const STM32U073R8Ix = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA64", {} },
     .{ "STM32U073R8Ix", {} },
 }));
-const @"STM32G071K(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071K(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -89504,7 +89504,7 @@ const @"STM32G071K(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStr
     .{ "UFQFPN32", {} },
     .{ "STM32G071K(6-8-B)Ux", {} },
 }));
-const STM32L151RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -89554,7 +89554,7 @@ const STM32L151RDYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP64", {} },
     .{ "STM32L151RDYx", {} },
 }));
-const STM32F777ZITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777ZITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89641,7 +89641,7 @@ const STM32F777ZITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32F777ZITx", {} },
 }));
-const STM32F405ZGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F405ZGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89702,7 +89702,7 @@ const STM32F405ZGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "LQFP144", {} },
     .{ "STM32F405ZGTx", {} },
 }));
-const @"STM32L496V(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L496V(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89773,7 +89773,7 @@ const @"STM32L496V(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32L496V(E-G)Tx", {} },
 }));
-const STM32G473QETxZ = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G473QETxZ = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89862,7 +89862,7 @@ const STM32G473QETxZ = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP128", {} },
     .{ "STM32G473QETxZ", {} },
 }));
-const STM32L4A6VGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6VGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -89934,7 +89934,7 @@ const STM32L4A6VGTxP = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32L4A6VGTxP", {} },
 }));
-const STM32U575RITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575RITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -90046,7 +90046,7 @@ const STM32U575RITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32U575RITxQ", {} },
 }));
-const @"STM32H7A3Z(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32H7A3Z(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90152,7 +90152,7 @@ const @"STM32H7A3Z(G-I)Tx" = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32H7A3Z(G-I)Tx", {} },
 }));
-const STM32U599VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90276,7 +90276,7 @@ const STM32U599VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U599VITxQ", {} },
 }));
-const STM32H745BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90393,7 +90393,7 @@ const STM32H745BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H745BGTx", {} },
 }));
-const STM32WB50CGUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB50CGUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -90431,7 +90431,7 @@ const STM32WB50CGUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFQFPN48", {} },
     .{ "STM32WB50CGUx", {} },
 }));
-const STM32L562CETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562CETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90511,7 +90511,7 @@ const STM32L562CETx = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32L562CETx", {} },
 }));
-const STM32F101RBHx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F101RBHx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -90539,7 +90539,7 @@ const STM32F101RBHx = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA64", {} },
     .{ "STM32F101RBHx", {} },
 }));
-const @"STM32L152C(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152C(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -90580,7 +90580,7 @@ const @"STM32L152C(6-8-B)Tx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L152C(6-8-B)Tx", {} },
 }));
-const STM32U599BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90706,7 +90706,7 @@ const STM32U599BJYxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "WLCSP208", {} },
     .{ "STM32U599BJYxQ", {} },
 }));
-const @"STM32F103V(C-D-E)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103V(C-D-E)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90752,7 +90752,7 @@ const @"STM32F103V(C-D-E)Hx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LFBGA100", {} },
     .{ "STM32F103V(C-D-E)Hx", {} },
 }));
-const STM32L412CBTxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412CBTxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90796,7 +90796,7 @@ const STM32L412CBTxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP48", {} },
     .{ "STM32L412CBTxP", {} },
 }));
-const STM32H745XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90913,7 +90913,7 @@ const STM32H745XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H745XIHx", {} },
 }));
-const @"STM32F303C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -90955,7 +90955,7 @@ const @"STM32F303C(6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32F303C(6-8)Tx", {} },
 }));
-const STM32L162ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -91005,7 +91005,7 @@ const STM32L162ZETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32L162ZETx", {} },
 }));
-const @"STM32L451V(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L451V(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -91056,7 +91056,7 @@ const @"STM32L451V(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA100", {} },
     .{ "STM32L451V(C-E)Ix", {} },
 }));
-const STM32F030RCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030RCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -91093,7 +91093,7 @@ const STM32F030RCTx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32F030RCTx", {} },
 }));
-const @"STM32L152C(6-8-B)Ux" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152C(6-8-B)Ux" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -91134,7 +91134,7 @@ const @"STM32L152C(6-8-B)Ux" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L152C(6-8-B)Ux", {} },
 }));
-const @"STM32L152C(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152C(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -91175,7 +91175,7 @@ const @"STM32L152C(6-8-B)TxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP48", {} },
     .{ "STM32L152C(6-8-B)TxA", {} },
 }));
-const @"STM32C011F(4-6)Px" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C011F(4-6)Px" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE443", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -91207,7 +91207,7 @@ const @"STM32C011F(4-6)Px" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "TSSOP20", {} },
     .{ "STM32C011F(4-6)Px", {} },
 }));
-const STM32F358RCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F358RCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91266,7 +91266,7 @@ const STM32F358RCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32F358RCTx", {} },
 }));
-const STM32H7B0IBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B0IBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91376,7 +91376,7 @@ const STM32H7B0IBTx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H7B0IBTx", {} },
 }));
-const STM32G411C8Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411C8Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91435,7 +91435,7 @@ const STM32G411C8Ux = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32G411C8Ux", {} },
 }));
-const STM32H523ZCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523ZCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91525,7 +91525,7 @@ const STM32H523ZCTx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP144", {} },
     .{ "STM32H523ZCTx", {} },
 }));
-const @"STM32L496Z(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L496Z(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91596,7 +91596,7 @@ const @"STM32L496Z(E-G)Tx" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32L496Z(E-G)Tx", {} },
 }));
-const STM32F756VGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756VGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91676,7 +91676,7 @@ const STM32F756VGTx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32F756VGTx", {} },
 }));
-const STM32L162VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -91724,7 +91724,7 @@ const STM32L162VCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32L162VCHx", {} },
 }));
-const STM32L073RZIx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L073RZIx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -91769,7 +91769,7 @@ const STM32L073RZIx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA64", {} },
     .{ "STM32L073RZIx", {} },
 }));
-const STM32L151QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -91815,7 +91815,7 @@ const STM32L151QCHx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32L151QCHx", {} },
 }));
-const STM32H730IBKxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H730IBKxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91931,7 +91931,7 @@ const STM32H730IBKxQ = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA176", {} },
     .{ "STM32H730IBKxQ", {} },
 }));
-const @"STM32G431R(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431R(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -91995,7 +91995,7 @@ const @"STM32G431R(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP64", {} },
     .{ "STM32G431R(6-8-B)Tx", {} },
 }));
-const @"STM32F101C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -92019,7 +92019,7 @@ const @"STM32F101C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F101C(4-6)Tx", {} },
 }));
-const @"STM32F100C(4-6)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100C(4-6)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -92051,7 +92051,7 @@ const @"STM32F100C(4-6)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F100C(4-6)Tx", {} },
 }));
-const STM32H743BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92155,7 +92155,7 @@ const STM32H743BGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H743BGTx", {} },
 }));
-const STM32L4Q5CGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5CGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92224,7 +92224,7 @@ const STM32L4Q5CGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP48", {} },
     .{ "STM32L4Q5CGTxP", {} },
 }));
-const STM32F469VITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F469VITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92293,7 +92293,7 @@ const STM32F469VITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.Stat
     .{ "LQFP100", {} },
     .{ "STM32F469VITx", {} },
 }));
-const @"STM32G071K(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071K(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -92341,7 +92341,7 @@ const @"STM32G071K(6-8-B)Tx" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStr
     .{ "LQFP32", {} },
     .{ "STM32G071K(6-8-B)Tx", {} },
 }));
-const @"STM32F207I(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F207I(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92405,7 +92405,7 @@ const @"STM32F207I(C-E-F-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_
     .{ "LQFP176", {} },
     .{ "STM32F207I(C-E-F-G)Tx", {} },
 }));
-const @"STM32F302R(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302R(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92458,7 +92458,7 @@ const @"STM32F302R(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP64", {} },
     .{ "STM32F302R(D-E)Tx", {} },
 }));
-const STM32G050K6Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G050K6Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -92492,7 +92492,7 @@ const STM32G050K6Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP32", {} },
     .{ "STM32G050K6Tx", {} },
 }));
-const @"STM32F215Z(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F215Z(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92555,7 +92555,7 @@ const @"STM32F215Z(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "LQFP144", {} },
     .{ "STM32F215Z(E-G)Tx", {} },
 }));
-const STM32L412R8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412R8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92599,7 +92599,7 @@ const STM32L412R8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32L412R8Tx", {} },
 }));
-const STM32F378RCYx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F378RCYx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -92654,7 +92654,7 @@ const STM32F378RCYx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP66", {} },
     .{ "STM32F378RCYx", {} },
 }));
-const @"STM32L031E(4-6)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L031E(4-6)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -92682,7 +92682,7 @@ const @"STM32L031E(4-6)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP25", {} },
     .{ "STM32L031E(4-6)Yx", {} },
 }));
-const @"STM32F722I(C-E)Kx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F722I(C-E)Kx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92753,7 +92753,7 @@ const @"STM32F722I(C-E)Kx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA176", {} },
     .{ "STM32F722I(C-E)Kx", {} },
 }));
-const STM32H7R3Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92865,7 +92865,7 @@ const STM32H7R3Z8Jx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H7R3Z8Jx", {} },
 }));
-const STM32L152VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -92914,7 +92914,7 @@ const STM32L152VETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32L152VETx", {} },
 }));
-const @"STM32F215V(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F215V(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -92977,7 +92977,7 @@ const @"STM32F215V(E-G)Tx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "LQFP100", {} },
     .{ "STM32F215V(E-G)Tx", {} },
 }));
-const STM32U595ZITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595ZITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -93097,7 +93097,7 @@ const STM32U595ZITx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32U595ZITx", {} },
 }));
-const STM32U575AGIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575AGIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -93213,7 +93213,7 @@ const STM32U575AGIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA169", {} },
     .{ "STM32U575AGIxQ", {} },
 }));
-const STM32G414CCUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414CCUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -93282,7 +93282,7 @@ const STM32G414CCUx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32G414CCUx", {} },
 }));
-const STM32WB15CCUxE = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB15CCUxE = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE494", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -93321,7 +93321,7 @@ const STM32WB15CCUxE = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN48", {} },
     .{ "STM32WB15CCUxE", {} },
 }));
-const STM32L083V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L083V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -93367,7 +93367,7 @@ const STM32L083V8Ix = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32L083V8Ix", {} },
 }));
-const STM32U595QJIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595QJIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -93487,7 +93487,7 @@ const STM32U595QJIx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "UFBGA132", {} },
     .{ "STM32U595QJIx", {} },
 }));
-const STM32WBA52KEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA52KEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -93553,7 +93553,7 @@ const STM32WBA52KEUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN32", {} },
     .{ "STM32WBA52KEUx", {} },
 }));
-const @"STM32F071V(8-B)Hx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F071V(8-B)Hx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -93597,7 +93597,7 @@ const @"STM32F071V(8-B)Hx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA100", {} },
     .{ "STM32F071V(8-B)Hx", {} },
 }));
-const @"STM32F100C(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100C(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -93633,7 +93633,7 @@ const @"STM32F100C(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F100C(8-B)Tx", {} },
 }));
-const STM32U575ZGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575ZGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -93749,7 +93749,7 @@ const STM32U575ZGTxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32U575ZGTxQ", {} },
 }));
-const STM32U595ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -93869,7 +93869,7 @@ const STM32U595ZJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32U595ZJTxQ", {} },
 }));
-const STM32H725AGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725AGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -93981,7 +93981,7 @@ const STM32H725AGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H725AGIx", {} },
 }));
-const STM32WB55VCQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VCQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -94032,7 +94032,7 @@ const STM32WB55VCQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFBGA129", {} },
     .{ "STM32WB55VCQx", {} },
 }));
-const STM32G474MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G474MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -94116,7 +94116,7 @@ const STM32G474MEYx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP81", {} },
     .{ "STM32G474MEYx", {} },
 }));
-const STM32U575OGYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575OGYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -94231,7 +94231,7 @@ const STM32U575OGYxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP90", {} },
     .{ "STM32U575OGYxQ", {} },
 }));
-const STM32F048C6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F048C6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -94267,7 +94267,7 @@ const STM32F048C6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32F048C6Ux", {} },
 }));
-const @"STM32F072R(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F072R(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -94314,7 +94314,7 @@ const @"STM32F072R(8-B)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP64", {} },
     .{ "STM32F072R(8-B)Tx", {} },
 }));
-const STM32WB30CEUxA = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB30CEUxA = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -94352,7 +94352,7 @@ const STM32WB30CEUxA = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void
     .{ "UFQFPN48", {} },
     .{ "STM32WB30CEUxA", {} },
 }));
-const @"STM32F469V(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F469V(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -94421,7 +94421,7 @@ const @"STM32F469V(E-G)Tx" = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(s
     .{ "LQFP100", {} },
     .{ "STM32F469V(E-G)Tx", {} },
 }));
-const STM32L4Q5ZGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5ZGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -94495,7 +94495,7 @@ const STM32L4Q5ZGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32L4Q5ZGTxP", {} },
 }));
-const @"STM32G051K(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G051K(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -94536,7 +94536,7 @@ const @"STM32G051K(6-8)Ux" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFQFPN32", {} },
     .{ "STM32G051K(6-8)Ux", {} },
 }));
-const STM32F378VCHx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F378VCHx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE432", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -94591,7 +94591,7 @@ const STM32F378VCHx = STM32F373_STM32F3_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA100", {} },
     .{ "STM32F378VCHx", {} },
 }));
-const @"STM32L433R(B-C)Ix" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L433R(B-C)Ix" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -94643,7 +94643,7 @@ const @"STM32L433R(B-C)Ix" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA64", {} },
     .{ "STM32L433R(B-C)Ix", {} },
 }));
-const STM32U545REIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545REIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -94746,7 +94746,7 @@ const STM32U545REIxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA64", {} },
     .{ "STM32U545REIxQ", {} },
 }));
-const STM32L443RCYx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443RCYx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -94799,7 +94799,7 @@ const STM32L443RCYx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP64", {} },
     .{ "STM32L443RCYx", {} },
 }));
-const STM32F031K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F031K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -94828,7 +94828,7 @@ const STM32F031K6Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP32", {} },
     .{ "STM32F031K6Tx", {} },
 }));
-const STM32U5A9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -94957,7 +94957,7 @@ const STM32U5A9VJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5A9VJTxQ", {} },
 }));
-const @"STM32G491R(C-E)Ix" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491R(C-E)Ix" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -95027,7 +95027,7 @@ const @"STM32G491R(C-E)Ix" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "UFBGA64", {} },
     .{ "STM32G491R(C-E)Ix", {} },
 }));
-const STM32G0B0RETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G0B0RETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -95072,7 +95072,7 @@ const STM32G0B0RETx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32G0B0RETx", {} },
 }));
-const STM32L151UCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151UCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -95118,7 +95118,7 @@ const STM32L151UCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP63", {} },
     .{ "STM32L151UCYx", {} },
 }));
-const @"STM32L072R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -95162,7 +95162,7 @@ const @"STM32L072R(B-Z)Hx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L072R(B-Z)Hx", {} },
 }));
-const STM32U575QIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575QIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -95278,7 +95278,7 @@ const STM32U575QIIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA132", {} },
     .{ "STM32U575QIIx", {} },
 }));
-const @"STM32F101V(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101V(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -95306,7 +95306,7 @@ const @"STM32F101V(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F101V(8-B)Tx", {} },
 }));
-const STM32WB55CCUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55CCUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -95354,7 +95354,7 @@ const STM32WB55CCUx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFQFPN48", {} },
     .{ "STM32WB55CCUx", {} },
 }));
-const @"STM32F405O(E-G)Yx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F405O(E-G)Yx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -95415,7 +95415,7 @@ const @"STM32F405O(E-G)Yx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "WLCSP90", {} },
     .{ "STM32F405O(E-G)Yx", {} },
 }));
-const STM32G484VETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484VETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -95501,7 +95501,7 @@ const STM32G484VETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32G484VETx", {} },
 }));
-const STM32L162RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -95551,7 +95551,7 @@ const STM32L162RETx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L162RETx", {} },
 }));
-const STM32L496VGYx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L496VGYx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -95622,7 +95622,7 @@ const STM32L496VGYx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP100", {} },
     .{ "STM32L496VGYx", {} },
 }));
-const @"STM32C031K(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32C031K(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE453", {} },
     .{ "ADC1_Exist", {} },
     .{ "CORTEX_M0+_Exist", {} },
@@ -95654,7 +95654,7 @@ const @"STM32C031K(4-6)Ux" = STM32C0_STM32C0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN32", {} },
     .{ "STM32C031K(4-6)Ux", {} },
 }));
-const STM32U5A5RJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5RJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -95773,7 +95773,7 @@ const STM32U5A5RJTxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32U5A5RJTxQ", {} },
 }));
-const STM32U545CEUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545CEUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -95874,7 +95874,7 @@ const STM32U545CEUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U545CEUx", {} },
 }));
-const STM32H563AIIxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563AIIxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -95988,7 +95988,7 @@ const STM32H563AIIxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA169", {} },
     .{ "STM32H563AIIxQ", {} },
 }));
-const STM32L476QGIxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L476QGIxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96054,7 +96054,7 @@ const STM32L476QGIxP = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32L476QGIxP", {} },
 }));
-const STM32H523ZEJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523ZEJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96144,7 +96144,7 @@ const STM32H523ZEJx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFBGA144", {} },
     .{ "STM32H523ZEJx", {} },
 }));
-const STM32H563RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96250,7 +96250,7 @@ const STM32H563RIVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "VFQFPN68", {} },
     .{ "STM32H563RIVx", {} },
 }));
-const @"STM32L152R(6-8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152R(6-8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE416", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -96291,7 +96291,7 @@ const @"STM32L152R(6-8-B)Hx" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStri
     .{ "TFBGA64", {} },
     .{ "STM32L152R(6-8-B)Hx", {} },
 }));
-const STM32L162VDYxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162VDYxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -96341,7 +96341,7 @@ const STM32L162VDYxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP104", {} },
     .{ "STM32L162VDYxX", {} },
 }));
-const STM32L162RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -96389,7 +96389,7 @@ const STM32L162RCTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L162RCTx", {} },
 }));
-const STM32L412RBTxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412RBTxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96433,7 +96433,7 @@ const STM32L412RBTxP = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32L412RBTxP", {} },
 }));
-const STM32G441RBIx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441RBIx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96498,7 +96498,7 @@ const STM32G441RBIx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA64", {} },
     .{ "STM32G441RBIx", {} },
 }));
-const STM32F423CHUx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F423CHUx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE463", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -96567,7 +96567,7 @@ const STM32F423CHUx = @"STM32F413_STM32F413-rcc_v1_0".ClockTree(std.StaticString
     .{ "UFQFPN48", {} },
     .{ "STM32F423CHUx", {} },
 }));
-const @"STM32F102R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F102R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -96597,7 +96597,7 @@ const @"STM32F102R(8-B)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F102R(8-B)Tx", {} },
 }));
-const STM32H563RGVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563RGVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96703,7 +96703,7 @@ const STM32H563RGVx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "VFQFPN68", {} },
     .{ "STM32H563RGVx", {} },
 }));
-const @"STM32F439Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F439Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96777,7 +96777,7 @@ const @"STM32F439Z(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP144", {} },
     .{ "STM32F439Z(G-I)Tx", {} },
 }));
-const STM32L4S5AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S5AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -96846,7 +96846,7 @@ const STM32L4S5AIIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32L4S5AIIx", {} },
 }));
-const STM32L476ZGJx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L476ZGJx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96912,7 +96912,7 @@ const STM32L476ZGJx = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA144", {} },
     .{ "STM32L476ZGJx", {} },
 }));
-const STM32L412RBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412RBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -96956,7 +96956,7 @@ const STM32L412RBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32L412RBTx", {} },
 }));
-const @"STM32F722Z(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F722Z(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97027,7 +97027,7 @@ const @"STM32F722Z(C-E)Tx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP144", {} },
     .{ "STM32F722Z(C-E)Tx", {} },
 }));
-const @"STM32F723V(C-E)Yx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F723V(C-E)Yx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97095,7 +97095,7 @@ const @"STM32F723V(C-E)Yx" = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticSt
     .{ "WLCSP100", {} },
     .{ "STM32F723V(C-E)Yx", {} },
 }));
-const STM32G081GBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081GBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -97143,7 +97143,7 @@ const STM32G081GBUx = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN28", {} },
     .{ "STM32G081GBUx", {} },
 }));
-const @"STM32F417V(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F417V(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97209,7 +97209,7 @@ const @"STM32F417V(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "LQFP100", {} },
     .{ "STM32F417V(E-G)Tx", {} },
 }));
-const STM32H745IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97326,7 +97326,7 @@ const STM32H745IGTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H745IGTx", {} },
 }));
-const @"STM32G471Q(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G471Q(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97398,7 +97398,7 @@ const @"STM32G471Q(C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP128", {} },
     .{ "STM32G471Q(C-E)Tx", {} },
 }));
-const @"STM32F101V(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101V(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE414", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -97434,7 +97434,7 @@ const @"STM32F101V(C-D-E)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP100", {} },
     .{ "STM32F101V(C-D-E)Tx", {} },
 }));
-const STM32U073M8Ix = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073M8Ix = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -97494,7 +97494,7 @@ const STM32U073M8Ix = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA81", {} },
     .{ "STM32U073M8Ix", {} },
 }));
-const STM32H7B3IIKx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3IIKx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97604,7 +97604,7 @@ const STM32H7B3IIKx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H7B3IIKx", {} },
 }));
-const STM32F746NEHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746NEHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97684,7 +97684,7 @@ const STM32F746NEHx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA216", {} },
     .{ "STM32F746NEHx", {} },
 }));
-const @"STM32F410R(8-B)Tx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F410R(8-B)Tx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE458", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -97725,7 +97725,7 @@ const @"STM32F410R(8-B)Tx" = @"STM32F410_STM32F410-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP64", {} },
     .{ "STM32F410R(8-B)Tx", {} },
 }));
-const @"STM32G0C1K(C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G0C1K(C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -97788,7 +97788,7 @@ const @"STM32G0C1K(C-E)UxN" = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.
     .{ "UFQFPN32", {} },
     .{ "STM32G0C1K(C-E)UxN", {} },
 }));
-const STM32U5F9VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5F9VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE476", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -97915,7 +97915,7 @@ const STM32U5F9VITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32U5F9VITxQ", {} },
 }));
-const @"STM32F042C(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F042C(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE445", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -97952,7 +97952,7 @@ const @"STM32F042C(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32F042C(4-6)Tx", {} },
 }));
-const STM32U535NEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535NEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -98050,7 +98050,7 @@ const STM32U535NEYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP56", {} },
     .{ "STM32U535NEYxQ", {} },
 }));
-const STM32H7S3V8Yx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3V8Yx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98151,7 +98151,7 @@ const STM32H7S3V8Yx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP101", {} },
     .{ "STM32H7S3V8Yx", {} },
 }));
-const STM32L4Q5QGIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5QGIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98225,7 +98225,7 @@ const STM32L4Q5QGIx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA132", {} },
     .{ "STM32L4Q5QGIx", {} },
 }));
-const STM32U535CBTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CBTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -98322,7 +98322,7 @@ const STM32U535CBTxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32U535CBTxQ", {} },
 }));
-const STM32U599NIHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U599NIHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98448,7 +98448,7 @@ const STM32U599NIHxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "TFBGA216", {} },
     .{ "STM32U599NIHxQ", {} },
 }));
-const STM32WLE4JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE4JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -98502,7 +98502,7 @@ const STM32WLE4JCIx = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFBGA73", {} },
     .{ "STM32WLE4JCIx", {} },
 }));
-const @"STM32L471Z(E-G)Jx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L471Z(E-G)Jx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98564,7 +98564,7 @@ const @"STM32L471Z(E-G)Jx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA144", {} },
     .{ "STM32L471Z(E-G)Jx", {} },
 }));
-const STM32L452CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L452CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -98616,7 +98616,7 @@ const STM32L452CETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP48", {} },
     .{ "STM32L452CETx", {} },
 }));
-const STM32G411KBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411KBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98675,7 +98675,7 @@ const STM32G411KBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32G411KBTx", {} },
 }));
-const STM32L452REYxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L452REYxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -98728,7 +98728,7 @@ const STM32L452REYxP = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "WLCSP64", {} },
     .{ "STM32L452REYxP", {} },
 }));
-const STM32F098RCYx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F098RCYx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -98777,7 +98777,7 @@ const STM32F098RCYx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP64", {} },
     .{ "STM32F098RCYx", {} },
 }));
-const STM32G483VETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G483VETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98862,7 +98862,7 @@ const STM32G483VETx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32G483VETx", {} },
 }));
-const STM32L4S5VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S5VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -98931,7 +98931,7 @@ const STM32L4S5VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32L4S5VITx", {} },
 }));
-const @"STM32F446R(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F446R(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE421", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -98997,7 +98997,7 @@ const @"STM32F446R(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP64", {} },
     .{ "STM32F446R(C-E)Tx", {} },
 }));
-const @"STM32G473R(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473R(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99079,7 +99079,7 @@ const @"STM32G473R(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32G473R(B-C-E)Tx", {} },
 }));
-const @"STM32F103C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99108,7 +99108,7 @@ const @"STM32F103C(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F103C(4-6)Tx", {} },
 }));
-const STM32U585QIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585QIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -99229,7 +99229,7 @@ const STM32U585QIIxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32U585QIIxQ", {} },
 }));
-const STM32U083MCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U083MCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -99290,7 +99290,7 @@ const STM32U083MCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA81", {} },
     .{ "STM32U083MCIx", {} },
 }));
-const @"STM32F429B(E-G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F429B(E-G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99362,7 +99362,7 @@ const @"STM32F429B(E-G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree
     .{ "LQFP208", {} },
     .{ "STM32F429B(E-G-I)Tx", {} },
 }));
-const STM32L422TBYx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422TBYx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99404,7 +99404,7 @@ const STM32L422TBYx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "WLCSP36", {} },
     .{ "STM32L422TBYx", {} },
 }));
-const STM32G414RBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414RBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99473,7 +99473,7 @@ const STM32G414RBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32G414RBTx", {} },
 }));
-const @"STM32L072R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -99517,7 +99517,7 @@ const @"STM32L072R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L072R(B-Z)Tx", {} },
 }));
-const STM32L412K8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412K8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99558,7 +99558,7 @@ const STM32L412K8Tx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32L412K8Tx", {} },
 }));
-const STM32H750ZBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H750ZBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99664,7 +99664,7 @@ const STM32H750ZBTx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H750ZBTx", {} },
 }));
-const @"STM32F401R(D-E)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F401R(D-E)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE433", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -99708,7 +99708,7 @@ const @"STM32F401R(D-E)Tx" = @"STM32F4_F401_STM32F417-rcc_v1_0".ClockTree(std.St
     .{ "LQFP64", {} },
     .{ "STM32F401R(D-E)Tx", {} },
 }));
-const STM32G4A1MESx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1MESx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99779,7 +99779,7 @@ const STM32G4A1MESx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "LQFP80", {} },
     .{ "STM32G4A1MESx", {} },
 }));
-const @"STM32L071R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L071R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -99817,7 +99817,7 @@ const @"STM32L071R(B-Z)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP64", {} },
     .{ "STM32L071R(B-Z)Tx", {} },
 }));
-const STM32U585ZITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585ZITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -99938,7 +99938,7 @@ const STM32U585ZITxQ = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32U585ZITxQ", {} },
 }));
-const @"STM32F334K(4-6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F334K(4-6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE438", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -99979,7 +99979,7 @@ const @"STM32F334K(4-6-8)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP32", {} },
     .{ "STM32F334K(4-6-8)Tx", {} },
 }));
-const STM32F767VGHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F767VGHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100063,7 +100063,7 @@ const STM32F767VGHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32F767VGHx", {} },
 }));
-const STM32H523VETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523VETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100153,7 +100153,7 @@ const STM32H523VETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP100", {} },
     .{ "STM32H523VETx", {} },
 }));
-const STM32U535CETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -100250,7 +100250,7 @@ const STM32U535CETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U535CETx", {} },
 }));
-const STM32F733ZEIx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F733ZEIx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE452", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100321,7 +100321,7 @@ const STM32F733ZEIx = STM32F722_STM32F722_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32F733ZEIx", {} },
 }));
-const STM32L071C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L071C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -100359,7 +100359,7 @@ const STM32L071C8Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32L071C8Ux", {} },
 }));
-const STM32F301C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F301C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP2_Exist", {} },
@@ -100401,7 +100401,7 @@ const STM32F301C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32F301C8Yx", {} },
 }));
-const STM32G411K8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G411K8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100460,7 +100460,7 @@ const STM32G411K8Tx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32G411K8Tx", {} },
 }));
-const STM32L422CBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422CBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100505,7 +100505,7 @@ const STM32L422CBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32L422CBUx", {} },
 }));
-const STM32WB15CCUx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB15CCUx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE494", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES2_Exist", {} },
@@ -100544,7 +100544,7 @@ const STM32WB15CCUx = STM32WB1_STM32WB1_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WB15CCUx", {} },
 }));
-const STM32H7R7L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R7L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100660,7 +100660,7 @@ const STM32H7R7L8Hx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA225_OCTO_SMPS", {} },
     .{ "STM32H7R7L8Hx", {} },
 }));
-const @"STM32G473C(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473C(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100740,7 +100740,7 @@ const @"STM32G473C(B-C-E)Tx" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32G473C(B-C-E)Tx", {} },
 }));
-const STM32WLE5C8Ux = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WLE5C8Ux = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE497", {} },
     .{ "ADC_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -100795,7 +100795,7 @@ const STM32WLE5C8Ux = STM32WL_STM32WLxx_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN48", {} },
     .{ "STM32WLE5C8Ux", {} },
 }));
-const STM32F051T8Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F051T8Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -100833,7 +100833,7 @@ const STM32F051T8Yx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP36", {} },
     .{ "STM32F051T8Yx", {} },
 }));
-const @"STM32F205R(E-G)Yx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F205R(E-G)Yx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE411", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100893,7 +100893,7 @@ const @"STM32F205R(E-G)Yx" = @"STM32F2_F205-F207-F215-F217_STM32F217-rcc_v1_0".C
     .{ "WLCSP66", {} },
     .{ "STM32F205R(E-G)Yx", {} },
 }));
-const @"STM32L471Z(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L471Z(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -100955,7 +100955,7 @@ const @"STM32L471Z(E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP144", {} },
     .{ "STM32L471Z(E-G)Tx", {} },
 }));
-const STM32L552RETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552RETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101033,7 +101033,7 @@ const STM32L552RETxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L552RETxP", {} },
 }));
-const STM32H7S7A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S7A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101148,7 +101148,7 @@ const STM32H7S7A8Ix = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H7S7A8Ix", {} },
 }));
-const STM32L412KBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412KBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101189,7 +101189,7 @@ const STM32L412KBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN32", {} },
     .{ "STM32L412KBUx", {} },
 }));
-const STM32H573AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101306,7 +101306,7 @@ const STM32H573AIIx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32H573AIIx", {} },
 }));
-const @"STM32L451R(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L451R(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -101357,7 +101357,7 @@ const @"STM32L451R(C-E)Ix" = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFBGA64", {} },
     .{ "STM32L451R(C-E)Ix", {} },
 }));
-const STM32G4A1REYx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G4A1REYx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101428,7 +101428,7 @@ const STM32G4A1REYx = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticSt
     .{ "WLCSP64", {} },
     .{ "STM32G4A1REYx", {} },
 }));
-const STM32H563IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101542,7 +101542,7 @@ const STM32H563IIKx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32H563IIKx", {} },
 }));
-const STM32WB55VEQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VEQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -101593,7 +101593,7 @@ const STM32WB55VEQx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "UFBGA129", {} },
     .{ "STM32WB55VEQx", {} },
 }));
-const STM32L462RETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L462RETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE462", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -101647,7 +101647,7 @@ const STM32L462RETx = STM32L46_STM32L46_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP64", {} },
     .{ "STM32L462RETx", {} },
 }));
-const @"STM32F091C(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F091C(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -101694,7 +101694,7 @@ const @"STM32F091C(B-C)Tx" = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP48", {} },
     .{ "STM32F091C(B-C)Tx", {} },
 }));
-const @"STM32L475V(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L475V(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101759,7 +101759,7 @@ const @"STM32L475V(C-E-G)Tx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP100", {} },
     .{ "STM32L475V(C-E-G)Tx", {} },
 }));
-const STM32L4P5ZGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5ZGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101831,7 +101831,7 @@ const STM32L4P5ZGTxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP144", {} },
     .{ "STM32L4P5ZGTxP", {} },
 }));
-const STM32H725IGKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H725IGKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -101943,7 +101943,7 @@ const STM32H725IGKx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H725IGKx", {} },
 }));
-const @"STM32F411C(C-E)Yx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F411C(C-E)Yx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE431", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -101992,7 +101992,7 @@ const @"STM32F411C(C-E)Yx" = @"STM32F411_STM32F411-rcc_v1_0".ClockTree(std.Stati
     .{ "WLCSP49", {} },
     .{ "STM32F411C(C-E)Yx", {} },
 }));
-const STM32L4A6ZGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4A6ZGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102064,7 +102064,7 @@ const STM32L4A6ZGTx = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP144", {} },
     .{ "STM32L4A6ZGTx", {} },
 }));
-const STM32U073C8Ux = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073C8Ux = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -102124,7 +102124,7 @@ const STM32U073C8Ux = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFQFPN48", {} },
     .{ "STM32U073C8Ux", {} },
 }));
-const STM32H743XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H743XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102228,7 +102228,7 @@ const STM32H743XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H743XIHx", {} },
 }));
-const @"STM32G473C(B-C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G473C(B-C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102309,7 +102309,7 @@ const @"STM32G473C(B-C-E)Ux" = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32G473C(B-C-E)Ux", {} },
 }));
-const STM32F038K6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F038K6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -102338,7 +102338,7 @@ const STM32F038K6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN32", {} },
     .{ "STM32F038K6Ux", {} },
 }));
-const STM32U545VETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545VETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -102443,7 +102443,7 @@ const STM32U545VETx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32U545VETx", {} },
 }));
-const @"STM32F446V(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F446V(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE421", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102512,7 +102512,7 @@ const @"STM32F446V(C-E)Tx" = @"STM32F446_STM32F446-rcc_v1_0".ClockTree(std.Stati
     .{ "LQFP100", {} },
     .{ "STM32F446V(C-E)Tx", {} },
 }));
-const STM32F777BITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777BITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102599,7 +102599,7 @@ const STM32F777BITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP208", {} },
     .{ "STM32F777BITx", {} },
 }));
-const STM32H562VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H562VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102709,7 +102709,7 @@ const STM32H562VITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32H562VITx", {} },
 }));
-const STM32U585VITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U585VITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -102830,7 +102830,7 @@ const STM32U585VITx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP100", {} },
     .{ "STM32U585VITx", {} },
 }));
-const STM32H7B3QIYxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3QIYxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -102938,7 +102938,7 @@ const STM32H7B3QIYxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP132", {} },
     .{ "STM32H7B3QIYxQ", {} },
 }));
-const STM32L552MEYxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552MEYxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103017,7 +103017,7 @@ const STM32L552MEYxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP81", {} },
     .{ "STM32L552MEYxQ", {} },
 }));
-const STM32F469ZITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F469ZITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103087,7 +103087,7 @@ const STM32F469ZITx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.Stat
     .{ "LQFP144", {} },
     .{ "STM32F469ZITx", {} },
 }));
-const @"STM32F101T(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101T(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE410", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -103112,7 +103112,7 @@ const @"STM32F101T(8-B)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "VFQFPN36", {} },
     .{ "STM32F101T(8-B)Ux", {} },
 }));
-const @"STM32L152V(8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L152V(8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -103153,7 +103153,7 @@ const @"STM32L152V(8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFBGA100", {} },
     .{ "STM32L152V(8-B)HxA", {} },
 }));
-const @"STM32G071G(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G071G(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -103199,7 +103199,7 @@ const @"STM32G071G(6-8-B)Ux" = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStr
     .{ "UFQFPN28", {} },
     .{ "STM32G071G(6-8-B)Ux", {} },
 }));
-const @"STM32L476Q(E-G)Ix" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L476Q(E-G)Ix" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103265,7 +103265,7 @@ const @"STM32L476Q(E-G)Ix" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFBGA132", {} },
     .{ "STM32L476Q(E-G)Ix", {} },
 }));
-const STM32L4R7VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R7VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -103334,7 +103334,7 @@ const STM32L4R7VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32L4R7VITx", {} },
 }));
-const STM32L4S7VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4S7VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -103405,7 +103405,7 @@ const STM32L4S7VITx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32L4S7VITx", {} },
 }));
-const STM32G484PEIx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484PEIx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103491,7 +103491,7 @@ const STM32G484PEIx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA121", {} },
     .{ "STM32G484PEIx", {} },
 }));
-const @"STM32F765B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F765B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103574,7 +103574,7 @@ const @"STM32F765B(G-I)Tx" = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP208", {} },
     .{ "STM32F765B(G-I)Tx", {} },
 }));
-const @"STM32F107R(B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F107R(B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE418", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103619,7 +103619,7 @@ const @"STM32F107R(B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F107R(B-C)Tx", {} },
 }));
-const @"STM32L011G(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L011G(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -103646,7 +103646,7 @@ const @"STM32L011G(3-4)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN28", {} },
     .{ "STM32L011G(3-4)Ux", {} },
 }));
-const STM32H7S3V8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3V8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103750,7 +103750,7 @@ const STM32H7S3V8Tx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP100", {} },
     .{ "STM32H7S3V8Tx", {} },
 }));
-const @"STM32L433R(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L433R(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -103802,7 +103802,7 @@ const @"STM32L433R(B-C)Yx" = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP64", {} },
     .{ "STM32L433R(B-C)Yx", {} },
 }));
-const STM32G484METx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G484METx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -103887,7 +103887,7 @@ const STM32G484METx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP80", {} },
     .{ "STM32G484METx", {} },
 }));
-const STM32F030C8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F030C8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE440", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -103919,7 +103919,7 @@ const STM32F030C8Tx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32F030C8Tx", {} },
 }));
-const STM32F038G6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F038G6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -103948,7 +103948,7 @@ const STM32F038G6Ux = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN28", {} },
     .{ "STM32F038G6Ux", {} },
 }));
-const @"STM32F407Z(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F407Z(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104012,7 +104012,7 @@ const @"STM32F407Z(E-G)Tx" = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".C
     .{ "LQFP144", {} },
     .{ "STM32F407Z(E-G)Tx", {} },
 }));
-const STM32H755BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H755BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104131,7 +104131,7 @@ const STM32H755BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H755BITx", {} },
 }));
-const STM32H723ZEIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H723ZEIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104243,7 +104243,7 @@ const STM32H723ZEIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA144", {} },
     .{ "STM32H723ZEIx", {} },
 }));
-const STM32U073MCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U073MCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE489", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -104303,7 +104303,7 @@ const STM32U073MCIx = STM32U0_256_STM32U0_256_rcc_v1_2.ClockTree(std.StaticStrin
     .{ "UFBGA81", {} },
     .{ "STM32U073MCIx", {} },
 }));
-const STM32F429ZGYx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F429ZGYx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104375,7 +104375,7 @@ const STM32F429ZGYx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "WLCSP143", {} },
     .{ "STM32F429ZGYx", {} },
 }));
-const STM32F469NIHx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F469NIHx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE434", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104449,7 +104449,7 @@ const STM32F469NIHx = @"STM32F4_F469-F479_STM32F469-rcc_v1_0".ClockTree(std.Stat
     .{ "TFBGA216", {} },
     .{ "STM32F469NIHx", {} },
 }));
-const STM32L152UCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L152UCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE427", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -104496,7 +104496,7 @@ const STM32L152UCYx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "WLCSP63", {} },
     .{ "STM32L152UCYx", {} },
 }));
-const STM32H523RETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H523RETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104585,7 +104585,7 @@ const STM32H523RETx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "LQFP64", {} },
     .{ "STM32H523RETx", {} },
 }));
-const STM32G050C6Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G050C6Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -104619,7 +104619,7 @@ const STM32G050C6Tx = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP48", {} },
     .{ "STM32G050C6Tx", {} },
 }));
-const STM32U535CBUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535CBUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -104716,7 +104716,7 @@ const STM32U535CBUx = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(voi
     .{ "UFQFPN48", {} },
     .{ "STM32U535CBUx", {} },
 }));
-const STM32L010K4Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L010K4Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -104741,7 +104741,7 @@ const STM32L010K4Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP32", {} },
     .{ "STM32L010K4Tx", {} },
 }));
-const STM32G041J6Mx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G041J6Mx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE466", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -104778,7 +104778,7 @@ const STM32G041J6Mx = STM32G0_64_STM32G0_64_rcc_v1_0.ClockTree(std.StaticStringM
     .{ "SO8N", {} },
     .{ "STM32G041J6Mx", {} },
 }));
-const STM32U535NCYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U535NCYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -104876,7 +104876,7 @@ const STM32U535NCYxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP56", {} },
     .{ "STM32U535NCYxQ", {} },
 }));
-const STM32H573ZITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573ZITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -104992,7 +104992,7 @@ const STM32H573ZITxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP144", {} },
     .{ "STM32H573ZITxQ", {} },
 }));
-const @"STM32F101R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -105016,7 +105016,7 @@ const @"STM32F101R(4-6)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F101R(4-6)Tx", {} },
 }));
-const @"STM32F105V(8-B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F105V(8-B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE418", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105060,7 +105060,7 @@ const @"STM32F105V(8-B-C)Tx" = STM32F105_STM32F105_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP100", {} },
     .{ "STM32F105V(8-B-C)Tx", {} },
 }));
-const STM32L4Q5CGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5CGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105129,7 +105129,7 @@ const STM32L4Q5CGTx = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP48", {} },
     .{ "STM32L4Q5CGTx", {} },
 }));
-const @"STM32F303V(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303V(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105194,7 +105194,7 @@ const @"STM32F303V(D-E)Tx" = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticS
     .{ "LQFP100", {} },
     .{ "STM32F303V(D-E)Tx", {} },
 }));
-const @"STM32F302C(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F302C(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105244,7 +105244,7 @@ const @"STM32F302C(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32F302C(B-C)Tx", {} },
 }));
-const STM32L562CEUxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562CEUxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105324,7 +105324,7 @@ const STM32L562CEUxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32L562CEUxP", {} },
 }));
-const @"STM32L151V(8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151V(8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -105364,7 +105364,7 @@ const @"STM32L151V(8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "UFBGA100", {} },
     .{ "STM32L151V(8-B)HxA", {} },
 }));
-const @"STM32G491V(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491V(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105434,7 +105434,7 @@ const @"STM32G491V(C-E)Tx" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "LQFP100", {} },
     .{ "STM32G491V(C-E)Tx", {} },
 }));
-const STM32L151VDYxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L151VDYxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE437", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -105482,7 +105482,7 @@ const STM32L151VDYxX = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP104", {} },
     .{ "STM32L151VDYxX", {} },
 }));
-const @"STM32L485J(C-E)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L485J(C-E)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE415", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105547,7 +105547,7 @@ const @"STM32L485J(C-E)Yx" = STM32L4_STM32L4_rcc_v1_0.ClockTree(std.StaticString
     .{ "WLCSP72", {} },
     .{ "STM32L485J(C-E)Yx", {} },
 }));
-const STM32F078VBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078VBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -105593,7 +105593,7 @@ const STM32F078VBHx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA100", {} },
     .{ "STM32F078VBHx", {} },
 }));
-const @"STM32F103T(4-6)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103T(4-6)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105622,7 +105622,7 @@ const @"STM32F103T(4-6)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "VFQFPN36", {} },
     .{ "STM32F103T(4-6)Ux", {} },
 }));
-const STM32L552RETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L552RETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105701,7 +105701,7 @@ const STM32L552RETxQ = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "LQFP64", {} },
     .{ "STM32L552RETxQ", {} },
 }));
-const STM32L4Q5AGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5AGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105775,7 +105775,7 @@ const STM32L4Q5AGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32L4Q5AGIxP", {} },
 }));
-const STM32F750N8Hx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F750N8Hx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105857,7 +105857,7 @@ const STM32F750N8Hx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA216", {} },
     .{ "STM32F750N8Hx", {} },
 }));
-const STM32L443VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L443VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE435", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -105910,7 +105910,7 @@ const STM32L443VCTx = STM32L43_STM32L43_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L443VCTx", {} },
 }));
-const STM32F303VEYx = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F303VEYx = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -105975,7 +105975,7 @@ const STM32F303VEYx = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP100", {} },
     .{ "STM32F303VEYx", {} },
 }));
-const STM32U5A5AJHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U5A5AJHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106100,7 +106100,7 @@ const STM32U5A5AJHx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "TFBGA169", {} },
     .{ "STM32U5A5AJHx", {} },
 }));
-const STM32H735IGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735IGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106216,7 +106216,7 @@ const STM32H735IGTx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H735IGTx", {} },
 }));
-const STM32L100C6UxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L100C6UxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -106255,7 +106255,7 @@ const STM32L100C6UxA = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32L100C6UxA", {} },
 }));
-const @"STM32F745V(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F745V(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106332,7 +106332,7 @@ const @"STM32F745V(E-G)Tx" = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP100", {} },
     .{ "STM32F745V(E-G)Tx", {} },
 }));
-const @"STM32L4P5V(G-E)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4P5V(G-E)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106404,7 +106404,7 @@ const @"STM32L4P5V(G-E)Yx" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "WLCSP100", {} },
     .{ "STM32L4P5V(G-E)Yx", {} },
 }));
-const @"STM32F101T(4-6)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101T(4-6)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE412", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -106428,7 +106428,7 @@ const @"STM32F101T(4-6)Ux" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "VFQFPN36", {} },
     .{ "STM32F101T(4-6)Ux", {} },
 }));
-const @"STM32F101V(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F101V(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -106470,7 +106470,7 @@ const @"STM32F101V(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F101V(F-G)Tx", {} },
 }));
-const STM32L162RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L162RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE436", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -106522,7 +106522,7 @@ const STM32L162RDTx = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32L162RDTx", {} },
 }));
-const STM32L4R9ZIYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4R9ZIYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -106592,7 +106592,7 @@ const STM32L4R9ZIYxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "WLCSP144", {} },
     .{ "STM32L4R9ZIYxP", {} },
 }));
-const STM32H757XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H757XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106712,7 +106712,7 @@ const STM32H757XIHx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "TFBGA240", {} },
     .{ "STM32H757XIHx", {} },
 }));
-const STM32F746ZETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F746ZETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106792,7 +106792,7 @@ const STM32F746ZETx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32F746ZETx", {} },
 }));
-const STM32L4P5AGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4P5AGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106864,7 +106864,7 @@ const STM32L4P5AGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32L4P5AGIxP", {} },
 }));
-const STM32G414CBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G414CBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE469", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -106933,7 +106933,7 @@ const STM32G414CBTx = STM32G4_STM32G4_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32G414CBTx", {} },
 }));
-const STM32F777IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F777IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107020,7 +107020,7 @@ const STM32F777IITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32F777IITx", {} },
 }));
-const @"STM32F303C(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F303C(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107079,7 +107079,7 @@ const @"STM32F303C(B-C)Tx" = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32F303C(B-C)Tx", {} },
 }));
-const @"STM32F031K(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F031K(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -107108,7 +107108,7 @@ const @"STM32F031K(4-6)Ux" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "UFQFPN32", {} },
     .{ "STM32F031K(4-6)Ux", {} },
 }));
-const @"STM32F103V(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F103V(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE430", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107160,7 +107160,7 @@ const @"STM32F103V(F-G)Tx" = STM32F102_STM32F102_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP100", {} },
     .{ "STM32F103V(F-G)Tx", {} },
 }));
-const @"STM32G431M(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G431M(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107224,7 +107224,7 @@ const @"STM32G431M(6-8-B)Tx" = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.Static
     .{ "LQFP80", {} },
     .{ "STM32G431M(6-8-B)Tx", {} },
 }));
-const @"STM32F031C(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F031C(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE444", {} },
     .{ "ADC_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -107253,7 +107253,7 @@ const @"STM32F031C(4-6)Tx" = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticString
     .{ "LQFP48", {} },
     .{ "STM32F031C(4-6)Tx", {} },
 }));
-const STM32H533VEIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H533VEIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE478", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107346,7 +107346,7 @@ const STM32H533VEIx = STM32H5_512_STM32H5_rcc_v1_512_0.ClockTree(std.StaticStrin
     .{ "UFBGA100", {} },
     .{ "STM32H533VEIx", {} },
 }));
-const STM32F091VCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F091VCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE442", {} },
     .{ "ADC_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -107395,7 +107395,7 @@ const STM32F091VCHx = STM32F091_STM32F091_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA100", {} },
     .{ "STM32F091VCHx", {} },
 }));
-const STM32H745ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H745ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107512,7 +107512,7 @@ const STM32H745ZITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H745ZITx", {} },
 }));
-const @"STM32F437V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F437V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107583,7 +107583,7 @@ const @"STM32F437V(G-I)Tx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "LQFP100", {} },
     .{ "STM32F437V(G-I)Tx", {} },
 }));
-const @"STM32L053C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L053C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE417", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -107623,7 +107623,7 @@ const @"STM32L053C(6-8)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L053C(6-8)Ux", {} },
 }));
-const STM32H7S3I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107741,7 +107741,7 @@ const STM32H7S3I8Kx = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA176", {} },
     .{ "STM32H7S3I8Kx", {} },
 }));
-const STM32U545CEUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U545CEUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE455", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -107842,7 +107842,7 @@ const STM32U545CEUxQ = STM32U5_STM32U5_rcc_v1_2.ClockTree(std.StaticStringMap(vo
     .{ "UFQFPN48", {} },
     .{ "STM32U545CEUxQ", {} },
 }));
-const STM32WB55VYYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WB55VYYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE495", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES1_Exist", {} },
@@ -107893,7 +107893,7 @@ const STM32WB55VYYx = STM32W_STM32W_rcc_v1_0.ClockTree(std.StaticStringMap(void)
     .{ "WLCSP100", {} },
     .{ "STM32WB55VYYx", {} },
 }));
-const STM32G441RBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G441RBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE468", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -107958,7 +107958,7 @@ const STM32G441RBTx = STM32G454_STM32G454_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32G441RBTx", {} },
 }));
-const @"STM32L151R(6-8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L151R(6-8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE429", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -107998,7 +107998,7 @@ const @"STM32L151R(6-8-B)HxA" = STM32L1_STM32L1_rcc_v1_0.ClockTree(std.StaticStr
     .{ "TFBGA64", {} },
     .{ "STM32L151R(6-8-B)HxA", {} },
 }));
-const STM32H7S3L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7S3L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108117,7 +108117,7 @@ const STM32H7S3L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "TFBGA225_HEXA_SMPS", {} },
     .{ "STM32H7S3L8HxH", {} },
 }));
-const STM32U595RJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595RJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108233,7 +108233,7 @@ const STM32U595RJTx = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap
     .{ "LQFP64", {} },
     .{ "STM32U595RJTx", {} },
 }));
-const STM32U595RITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U595RITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE481", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108347,7 +108347,7 @@ const STM32U595RITxQ = STM32U5_9_A_STM32U5_rcc_v1_1.ClockTree(std.StaticStringMa
     .{ "LQFP64", {} },
     .{ "STM32U595RITxQ", {} },
 }));
-const STM32H7B3VIHx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3VIHx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108455,7 +108455,7 @@ const STM32H7B3VIHx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32H7B3VIHx", {} },
 }));
-const STM32F405RGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F405RGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE413", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108515,7 +108515,7 @@ const STM32F405RGTx = @"STM32F4_F405-F407-F415-F417_STM32F417-rcc_v1_0".ClockTre
     .{ "LQFP64", {} },
     .{ "STM32F405RGTx", {} },
 }));
-const STM32L021K4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L021K4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -108543,7 +108543,7 @@ const STM32L021K4Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32L021K4Ux", {} },
 }));
-const STM32H563RGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H563RGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108649,7 +108649,7 @@ const STM32H563RGTx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32H563RGTx", {} },
 }));
-const STM32U575CGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575CGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -108758,7 +108758,7 @@ const STM32U575CGTx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP48", {} },
     .{ "STM32U575CGTx", {} },
 }));
-const STM32F429ZITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F429ZITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108830,7 +108830,7 @@ const STM32F429ZITx = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.Stat
     .{ "LQFP144", {} },
     .{ "STM32F429ZITx", {} },
 }));
-const STM32H747IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H747IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -108948,7 +108948,7 @@ const STM32H747IITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP176", {} },
     .{ "STM32H747IITx", {} },
 }));
-const @"STM32G051K(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G051K(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE456", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -108989,7 +108989,7 @@ const @"STM32G051K(6-8)Tx" = STM32G0_STM32G06_rcc_v1_0.ClockTree(std.StaticStrin
     .{ "LQFP32", {} },
     .{ "STM32G051K(6-8)Tx", {} },
 }));
-const @"STM32L072C(B-Z)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L072C(B-Z)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -109033,7 +109033,7 @@ const @"STM32L072C(B-Z)Yx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "WLCSP49", {} },
     .{ "STM32L072C(B-Z)Yx", {} },
 }));
-const STM32H735AGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H735AGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE483", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109149,7 +109149,7 @@ const STM32H735AGIx = STM32H723_STM32H723_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFBGA169", {} },
     .{ "STM32H735AGIx", {} },
 }));
-const STM32H7B3AIIxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3AIIxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109259,7 +109259,7 @@ const STM32H7B3AIIxQ = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA169", {} },
     .{ "STM32H7B3AIIxQ", {} },
 }));
-const @"STM32L4R5Q(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L4R5Q(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE470", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN1_Exist", {} },
@@ -109326,7 +109326,7 @@ const @"STM32L4R5Q(G-I)Ix" = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA132", {} },
     .{ "STM32L4R5Q(G-I)Ix", {} },
 }));
-const STM32H753BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H753BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE450", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109432,7 +109432,7 @@ const STM32H753BITx = STM32H7_STM32H7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP208", {} },
     .{ "STM32H753BITx", {} },
 }));
-const STM32H573ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109549,7 +109549,7 @@ const STM32H573ZITx = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP144", {} },
     .{ "STM32H573ZITx", {} },
 }));
-const @"STM32L496Q(E-G)Ix" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L496Q(E-G)Ix" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE461", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109620,7 +109620,7 @@ const @"STM32L496Q(E-G)Ix" = STM32L4x6_STM32L4x6_rcc_v1_0.ClockTree(std.StaticSt
     .{ "UFBGA132", {} },
     .{ "STM32L496Q(E-G)Ix", {} },
 }));
-const STM32F779BITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F779BITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109708,7 +109708,7 @@ const STM32F779BITx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP208", {} },
     .{ "STM32F779BITx", {} },
 }));
-const STM32L041K6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L041K6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -109737,7 +109737,7 @@ const STM32L041K6Ux = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN32", {} },
     .{ "STM32L041K6Ux", {} },
 }));
-const STM32L412CBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L412CBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109781,7 +109781,7 @@ const STM32L412CBUx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "UFQFPN48", {} },
     .{ "STM32L412CBUx", {} },
 }));
-const STM32H573MIYxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573MIYxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109893,7 +109893,7 @@ const STM32H573MIYxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "WLCSP80", {} },
     .{ "STM32H573MIYxQ", {} },
 }));
-const STM32F358VCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F358VCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE422", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -109952,7 +109952,7 @@ const STM32F358VCTx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32F358VCTx", {} },
 }));
-const @"STM32F427I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F427I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE419", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110023,7 +110023,7 @@ const @"STM32F427I(G-I)Hx" = @"STM32F4_F427-F437_STM32F427-rcc_v1_0".ClockTree(s
     .{ "UFBGA176", {} },
     .{ "STM32F427I(G-I)Hx", {} },
 }));
-const STM32H573IIKxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H573IIKxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE484", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110140,7 +110140,7 @@ const STM32H573IIKxQ = STM32H5_STM32H5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA176", {} },
     .{ "STM32H573IIKxQ", {} },
 }));
-const STM32L4Q5QGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L4Q5QGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE471", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110214,7 +110214,7 @@ const STM32L4Q5QGIxP = STM32L4RS_STM32L4RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "UFBGA132", {} },
     .{ "STM32L4Q5QGIxP", {} },
 }));
-const @"STM32L073C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L073C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -110259,7 +110259,7 @@ const @"STM32L073C(B-Z)Ux" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "UFQFPN48", {} },
     .{ "STM32L073C(B-Z)Ux", {} },
 }));
-const STM32G081GBUxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G081GBUxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE460", {} },
     .{ "ADC1_Exist", {} },
     .{ "AES_Exist", {} },
@@ -110310,7 +110310,7 @@ const STM32G081GBUxN = STM32G0_STM32G05_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "UFQFPN28", {} },
     .{ "STM32G081GBUxN", {} },
 }));
-const STM32F767VIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F767VIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE451", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110394,7 +110394,7 @@ const STM32F767VIHx = STM32F777_STM32F777_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "TFBGA100", {} },
     .{ "STM32F767VIHx", {} },
 }));
-const STM32F756IGKx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F756IGKx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE449", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110476,7 +110476,7 @@ const STM32F756IGKx = STM32F7_STM32F7_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA176", {} },
     .{ "STM32F756IGKx", {} },
 }));
-const STM32H7R3L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7R3L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE485", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110589,7 +110589,7 @@ const STM32H7R3L8HxH = STM32H7RS_STM32H7RS_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "TFBGA225_HEXA_SMPS", {} },
     .{ "STM32H7R3L8HxH", {} },
 }));
-const STM32L562QEIxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L562QEIxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE472", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110672,7 +110672,7 @@ const STM32L562QEIxP = STM32L5_STM32L5_rcc_v1_0.ClockTree(std.StaticStringMap(vo
     .{ "UFBGA132", {} },
     .{ "STM32L562QEIxP", {} },
 }));
-const STM32G0B1NEYx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32G0B1NEYx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE467", {} },
     .{ "ADC1_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -110734,7 +110734,7 @@ const STM32G0B1NEYx = @"STM32G0-512_STM32G0-512_rcc_v1_0".ClockTree(std.StaticSt
     .{ "WLCSP52", {} },
     .{ "STM32G0B1NEYx", {} },
 }));
-const STM32L073V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L073V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE447", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -110779,7 +110779,7 @@ const STM32L073V8Tx = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "LQFP100", {} },
     .{ "STM32L073V8Tx", {} },
 }));
-const STM32H7B3IITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32H7B3IITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE480", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110889,7 +110889,7 @@ const STM32H7B3IITx = STM32H7AB_STM32H7AB_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP176", {} },
     .{ "STM32H7B3IITx", {} },
 }));
-const STM32F398VETx = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F398VETx = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE446", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -110952,7 +110952,7 @@ const STM32F398VETx = STM32F303_STM32F303E_rcc_v1_0.ClockTree(std.StaticStringMa
     .{ "LQFP100", {} },
     .{ "STM32F398VETx", {} },
 }));
-const STM32WBA50KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32WBA50KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE492", {} },
     .{ "ADC4_Exist", {} },
     .{ "ADV_TRACE_Exist", {} },
@@ -111002,7 +111002,7 @@ const STM32WBA50KGUx = STM32WBA_STM32WBA_rcc_v1_0.ClockTree(std.StaticStringMap(
     .{ "UFQFPN32", {} },
     .{ "STM32WBA50KGUx", {} },
 }));
-const @"STM32F100R(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32F100R(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE420", {} },
     .{ "ADC1_Exist", {} },
     .{ "CRC_Exist", {} },
@@ -111038,7 +111038,7 @@ const @"STM32F100R(8-B)Tx" = STM32F100_STM32F100_rcc_v1_0.ClockTree(std.StaticSt
     .{ "LQFP64", {} },
     .{ "STM32F100R(8-B)Tx", {} },
 }));
-const STM32L021D4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L021D4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE457", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -111066,7 +111066,7 @@ const STM32L021D4Px = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "TSSOP14", {} },
     .{ "STM32L021D4Px", {} },
 }));
-const @"STM32L041C(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32L041C(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE425", {} },
     .{ "ADC_Exist", {} },
     .{ "AES_Exist", {} },
@@ -111095,7 +111095,7 @@ const @"STM32L041C(4-6)Tx" = STM32L0_STM32L051_rcc_v1_0.ClockTree(std.StaticStri
     .{ "LQFP48", {} },
     .{ "STM32L041C(4-6)Tx", {} },
 }));
-const STM32F078RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F078RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE448", {} },
     .{ "ADC_Exist", {} },
     .{ "COMP1_Exist", {} },
@@ -111141,7 +111141,7 @@ const STM32F078RBTx = STM32F0_STM32F0_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "LQFP64", {} },
     .{ "STM32F078RBTx", {} },
 }));
-const STM32F302C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32F302C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE439", {} },
     .{ "ADC1_Exist", {} },
     .{ "CAN_Exist", {} },
@@ -111186,7 +111186,7 @@ const STM32F302C8Yx = STM32F3_STM32F303_rcc_v1_0.ClockTree(std.StaticStringMap(v
     .{ "WLCSP49", {} },
     .{ "STM32F302C8Yx", {} },
 }));
-const STM32L422KBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32L422KBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE464", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -111228,7 +111228,7 @@ const STM32L422KBTx = STM32L4x2_STM32L4x2_rcc_v1_0.ClockTree(std.StaticStringMap
     .{ "LQFP32", {} },
     .{ "STM32L422KBTx", {} },
 }));
-const @"STM32G491C(C-E)Ux" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const @"STM32G491C(C-E)Ux" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE479", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC2_Exist", {} },
@@ -111297,7 +111297,7 @@ const @"STM32G491C(C-E)Ux" = @"STM32G4-479_STM32G4-479_rcc_v1_0".ClockTree(std.S
     .{ "UFQFPN48", {} },
     .{ "STM32G491C(C-E)Ux", {} },
 }));
-const STM32U575AGIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
+pub const STM32U575AGIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(void).initComptime(.{
     .{ "DIE482", {} },
     .{ "ADC1_Exist", {} },
     .{ "ADC4_Exist", {} },
@@ -111413,2803 +111413,2803 @@ const STM32U575AGIx = STM32U5_STM32U5_rcc_v1_0.ClockTree(std.StaticStringMap(voi
     .{ "UFBGA169", {} },
     .{ "STM32U575AGIx", {} },
 }));
-const STM32U5F7VJ = STM32U5F7VJTx;
+pub const STM32U5F7VJ = STM32U5F7VJTx;
 
-const STM32U599VI = STM32U599VITxQ;
+pub const STM32U599VI = STM32U599VITxQ;
 
-const STM32F722RE = @"STM32F722R(C-E)Tx";
+pub const STM32F722RE = @"STM32F722R(C-E)Tx";
 
-const STM32F767NG = @"STM32F767N(G-I)Hx";
+pub const STM32F767NG = @"STM32F767N(G-I)Hx";
 
-const STM32L476VC = @"STM32L476V(C-E-G)Tx";
+pub const STM32L476VC = @"STM32L476V(C-E-G)Tx";
 
-const STM32F215VG = @"STM32F215V(E-G)Tx";
+pub const STM32F215VG = @"STM32F215V(E-G)Tx";
 
-const STM32H503EB = STM32H503EBYx;
+pub const STM32H503EB = STM32H503EBYx;
 
-const STM32F103RE = @"STM32F103R(C-D-E)Tx";
+pub const STM32F103RE = @"STM32F103R(C-D-E)Tx";
 
-const STM32G041G6 = @"STM32G041G(6-8)Ux";
+pub const STM32G041G6 = @"STM32G041G(6-8)Ux";
 
-const STM32F429NI = STM32F429NIHx;
+pub const STM32F429NI = STM32F429NIHx;
 
-const STM32L431KB = @"STM32L431K(B-C)Ux";
+pub const STM32L431KB = @"STM32L431K(B-C)Ux";
 
-const STM32G483PE = STM32G483PEIx;
+pub const STM32G483PE = STM32G483PEIx;
 
-const STM32L073RZ = @"STM32L073R(B-Z)Hx";
+pub const STM32L073RZ = @"STM32L073R(B-Z)Hx";
 
-const STM32G071EB = STM32G071EBYx;
+pub const STM32G071EB = STM32G071EBYx;
 
-const STM32L071C8 = STM32L071C8Tx;
+pub const STM32L071C8 = STM32L071C8Tx;
 
-const STM32H7B3NI = STM32H7B3NIHx;
+pub const STM32H7B3NI = STM32H7B3NIHx;
 
-const STM32F031K4 = @"STM32F031K(4-6)Ux";
+pub const STM32F031K4 = @"STM32F031K(4-6)Ux";
 
-const STM32L151ZE = STM32L151ZETx;
+pub const STM32L151ZE = STM32L151ZETx;
 
-const STM32L452VC = @"STM32L452V(C-E)Ix";
+pub const STM32L452VC = @"STM32L452V(C-E)Ix";
 
-const STM32U535VC = STM32U535VCIx;
+pub const STM32U535VC = STM32U535VCIx;
 
-const STM32F479BI = @"STM32F479B(G-I)Tx";
+pub const STM32F479BI = @"STM32F479B(G-I)Tx";
 
-const STM32L486RG = STM32L486RGTx;
+pub const STM32L486RG = STM32L486RGTx;
 
-const STM32L152R6 = @"STM32L152R(6-8-B)Hx";
+pub const STM32L152R6 = @"STM32L152R(6-8-B)Hx";
 
-const STM32F730R8 = STM32F730R8Tx;
+pub const STM32F730R8 = STM32F730R8Tx;
 
-const STM32H562VI = STM32H562VITx;
+pub const STM32H562VI = STM32H562VITx;
 
-const STM32H742XG = @"STM32H742X(G-I)Hx";
+pub const STM32H742XG = @"STM32H742X(G-I)Hx";
 
-const STM32F410T8 = @"STM32F410T(8-B)Yx";
+pub const STM32F410T8 = @"STM32F410T(8-B)Yx";
 
-const STM32F303K6 = @"STM32F303K(6-8)Tx";
+pub const STM32F303K6 = @"STM32F303K(6-8)Tx";
 
-const STM32L051C8 = @"STM32L051C(6-8)Tx";
+pub const STM32L051C8 = @"STM32L051C(6-8)Tx";
 
-const STM32F423VH = STM32F423VHHx;
+pub const STM32F423VH = STM32F423VHHx;
 
-const STM32F091CB = @"STM32F091C(B-C)Tx";
+pub const STM32F091CB = @"STM32F091C(B-C)Tx";
 
-const STM32F207ZF = @"STM32F207Z(C-E-F-G)Tx";
+pub const STM32F207ZF = @"STM32F207Z(C-E-F-G)Tx";
 
-const STM32F769NG = STM32F769NGHx;
+pub const STM32F769NG = STM32F769NGHx;
 
-const STM32F205RF = @"STM32F205R(B-C-E-F-G)Tx";
+pub const STM32F205RF = @"STM32F205R(B-C-E-F-G)Tx";
 
-const STM32H7R3L8 = STM32H7R3L8Hx;
+pub const STM32H7R3L8 = STM32H7R3L8Hx;
 
-const STM32F750N8 = STM32F750N8Hx;
+pub const STM32F750N8 = STM32F750N8Hx;
 
-const STM32L451RC = @"STM32L451R(C-E)Ix";
+pub const STM32L451RC = @"STM32L451R(C-E)Ix";
 
-const STM32L152V8 = @"STM32L152V(8-B)Hx";
+pub const STM32L152V8 = @"STM32L152V(8-B)Hx";
 
-const STM32G491KE = @"STM32G491K(C-E)Ux";
+pub const STM32G491KE = @"STM32G491K(C-E)Ux";
 
-const STM32F723VC = @"STM32F723V(C-E)Tx";
+pub const STM32F723VC = @"STM32F723V(C-E)Tx";
 
-const STM32F101RF = @"STM32F101R(F-G)Tx";
+pub const STM32F101RF = @"STM32F101R(F-G)Tx";
 
-const STM32F103VG = @"STM32F103V(F-G)Tx";
+pub const STM32F103VG = @"STM32F103V(F-G)Tx";
 
-const STM32L162VD = STM32L162VDTx;
+pub const STM32L162VD = STM32L162VDTx;
 
-const STM32L031F6 = @"STM32L031F(4-6)Px";
+pub const STM32L031F6 = @"STM32L031F(4-6)Px";
 
-const STM32F373CC = @"STM32F373C(8-B-C)Tx";
+pub const STM32F373CC = @"STM32F373C(8-B-C)Tx";
 
-const STM32L072CB = @"STM32L072C(B-Z)Tx";
+pub const STM32L072CB = @"STM32L072C(B-Z)Tx";
 
-const STM32F101T6 = @"STM32F101T(4-6)Ux";
+pub const STM32F101T6 = @"STM32F101T(4-6)Ux";
 
-const STM32U575QI = STM32U575QIIx;
+pub const STM32U575QI = STM32U575QIIx;
 
-const STM32U5A5QJ = STM32U5A5QJIx;
+pub const STM32U5A5QJ = STM32U5A5QJIx;
 
-const STM32F429II = @"STM32F429I(E-G-I)Hx";
+pub const STM32F429II = @"STM32F429I(E-G-I)Hx";
 
-const STM32L496AE = @"STM32L496A(E-G)Ix";
+pub const STM32L496AE = @"STM32L496A(E-G)Ix";
 
-const STM32L4S5ZI = STM32L4S5ZITx;
+pub const STM32L4S5ZI = STM32L4S5ZITx;
 
-const STM32L452RE = @"STM32L452R(C-E)Ix";
+pub const STM32L452RE = @"STM32L452R(C-E)Ix";
 
-const STM32U083CC = STM32U083CCTx;
+pub const STM32U083CC = STM32U083CCTx;
 
-const STM32G071K6 = @"STM32G071K(6-8-B)Tx";
+pub const STM32G071K6 = @"STM32G071K(6-8-B)Tx";
 
-const STM32H523VE = STM32H523VEIx;
+pub const STM32H523VE = STM32H523VEIx;
 
-const STM32H743XI = STM32H743XIHx;
+pub const STM32H743XI = STM32H743XIHx;
 
-const STM32C011F4 = @"STM32C011F(4-6)Px";
+pub const STM32C011F4 = @"STM32C011F(4-6)Px";
 
-const STM32H753II = STM32H753IIKx;
+pub const STM32H753II = STM32H753IIKx;
 
-const STM32F205RB = @"STM32F205R(B-C-E-F-G)Tx";
+pub const STM32F205RB = @"STM32F205R(B-C-E-F-G)Tx";
 
-const STM32L041K6 = STM32L041K6Tx;
+pub const STM32L041K6 = STM32L041K6Tx;
 
-const STM32F373RC = @"STM32F373R(8-B-C)Tx";
+pub const STM32F373RC = @"STM32F373R(8-B-C)Tx";
 
-const STM32U575CI = STM32U575CITx;
+pub const STM32U575CI = STM32U575CITx;
 
-const STM32G041K6 = @"STM32G041K(6-8)Tx";
+pub const STM32G041K6 = @"STM32G041K(6-8)Tx";
 
-const STM32F415RG = STM32F415RGTx;
+pub const STM32F415RG = STM32F415RGTx;
 
-const STM32L162VC = STM32L162VCHx;
+pub const STM32L162VC = STM32L162VCHx;
 
-const STM32F398VE = STM32F398VETx;
+pub const STM32F398VE = STM32F398VETx;
 
-const STM32L053R8 = @"STM32L053R(6-8)Hx";
+pub const STM32L053R8 = @"STM32L053R(6-8)Hx";
 
-const STM32L082KZ = @"STM32L082K(B-Z)Tx";
+pub const STM32L082KZ = @"STM32L082K(B-Z)Tx";
 
-const STM32L152RC = STM32L152RCTx;
+pub const STM32L152RC = STM32L152RCTx;
 
-const STM32L011G4 = @"STM32L011G(3-4)Ux";
+pub const STM32L011G4 = @"STM32L011G(3-4)Ux";
 
-const STM32L081KZ = STM32L081KZTx;
+pub const STM32L081KZ = STM32L081KZTx;
 
-const @"STM32L152R6-A" = @"STM32L152R(6-8-B)HxA";
+pub const @"STM32L152R6-A" = @"STM32L152R(6-8-B)HxA";
 
-const STM32G484VE = STM32G484VEHx;
+pub const STM32G484VE = STM32G484VEHx;
 
-const STM32L476ZE = @"STM32L476Z(E-G)Tx";
+pub const STM32L476ZE = @"STM32L476Z(E-G)Tx";
 
-const STM32F318K8 = STM32F318K8Ux;
+pub const STM32F318K8 = STM32F318K8Ux;
 
-const STM32F031G6 = @"STM32F031G(4-6)Ux";
+pub const STM32F031G6 = @"STM32F031G(4-6)Ux";
 
-const STM32WLE4JB = STM32WLE4JBIx;
+pub const STM32WLE4JB = STM32WLE4JBIx;
 
-const STM32H723ZG = STM32H723ZGIx;
+pub const STM32H723ZG = STM32H723ZGIx;
 
-const STM32L4S5VI = STM32L4S5VITx;
+pub const STM32L4S5VI = STM32L4S5VITx;
 
-const STM32F217ZE = @"STM32F217Z(E-G)Tx";
+pub const STM32F217ZE = @"STM32F217Z(E-G)Tx";
 
-const STM32G031F6 = @"STM32G031F(4-6-8)Px";
+pub const STM32G031F6 = @"STM32G031F(4-6-8)Px";
 
-const STM32H7A3ZI = @"STM32H7A3Z(G-I)Tx";
+pub const STM32H7A3ZI = @"STM32H7A3Z(G-I)Tx";
 
-const STM32F429BE = @"STM32F429B(E-G-I)Tx";
+pub const STM32F429BE = @"STM32F429B(E-G-I)Tx";
 
-const STM32F105V8 = @"STM32F105V(8-B)Hx";
+pub const STM32F105V8 = @"STM32F105V(8-B)Hx";
 
-const STM32L010RB = STM32L010RBTx;
+pub const STM32L010RB = STM32L010RBTx;
 
-const STM32H723VE = STM32H723VEHx;
+pub const STM32H723VE = STM32H723VEHx;
 
-const STM32F446ZE = @"STM32F446Z(C-E)Hx";
+pub const STM32F446ZE = @"STM32F446Z(C-E)Hx";
 
-const STM32L471QE = @"STM32L471Q(E-G)Ix";
+pub const STM32L471QE = @"STM32L471Q(E-G)Ix";
 
-const STM32F722VC = @"STM32F722V(C-E)Tx";
+pub const STM32F722VC = @"STM32F722V(C-E)Tx";
 
-const STM32F746VG = @"STM32F746V(E-G)Hx";
+pub const STM32F746VG = @"STM32F746V(E-G)Hx";
 
-const STM32F779II = STM32F779IITx;
+pub const STM32F779II = STM32F779IITx;
 
-const STM32U5F9NJ = STM32U5F9NJHxQ;
+pub const STM32U5F9NJ = STM32U5F9NJHxQ;
 
-const STM32L152QD = STM32L152QDHx;
+pub const STM32L152QD = STM32L152QDHx;
 
-const STM32G471CC = @"STM32G471C(C-E)Tx";
+pub const STM32G471CC = @"STM32G471C(C-E)Tx";
 
-const STM32L100C6 = STM32L100C6Ux;
+pub const STM32L100C6 = STM32L100C6Ux;
 
-const STM32F439BI = @"STM32F439B(G-I)Tx";
+pub const STM32F439BI = @"STM32F439B(G-I)Tx";
 
-const STM32L151ZD = STM32L151ZDTx;
+pub const STM32L151ZD = STM32L151ZDTx;
 
-const STM32L051T6 = @"STM32L051T(6-8)Yx";
+pub const STM32L051T6 = @"STM32L051T(6-8)Yx";
 
-const STM32F429AG = @"STM32F429A(G-I)Hx";
+pub const STM32F429AG = @"STM32F429A(G-I)Hx";
 
-const STM32F051C8 = STM32F051C8Tx;
+pub const STM32F051C8 = STM32F051C8Tx;
 
-const STM32G431V6 = @"STM32G431V(6-8-B)Tx";
+pub const STM32G431V6 = @"STM32G431V(6-8-B)Tx";
 
-const STM32F439NI = @"STM32F439N(G-I)Hx";
+pub const STM32F439NI = @"STM32F439N(G-I)Hx";
 
-const STM32G061K6 = @"STM32G061K(6-8)Tx";
+pub const STM32G061K6 = @"STM32G061K(6-8)Tx";
 
-const STM32F078VB = STM32F078VBHx;
+pub const STM32F078VB = STM32F078VBHx;
 
-const STM32F048G6 = STM32F048G6Ux;
+pub const STM32F048G6 = STM32F048G6Ux;
 
-const STM32H523ZE = STM32H523ZEJx;
+pub const STM32H523ZE = STM32H523ZEJx;
 
-const STM32F722ZC = @"STM32F722Z(C-E)Tx";
+pub const STM32F722ZC = @"STM32F722Z(C-E)Tx";
 
-const STM32F048C6 = STM32F048C6Ux;
+pub const STM32F048C6 = STM32F048C6Ux;
 
-const STM32G4A1CE = STM32G4A1CETx;
+pub const STM32G4A1CE = STM32G4A1CETx;
 
-const STM32L031F4 = @"STM32L031F(4-6)Px";
+pub const STM32L031F4 = @"STM32L031F(4-6)Px";
 
-const STM32H7B3AI = STM32H7B3AIIxQ;
+pub const STM32H7B3AI = STM32H7B3AIIxQ;
 
-const @"STM32L151RC-A" = STM32L151RCTxA;
+pub const @"STM32L151RC-A" = STM32L151RCTxA;
 
-const STM32L010K4 = STM32L010K4Tx;
+pub const STM32L010K4 = STM32L010K4Tx;
 
-const STM32F070RB = STM32F070RBTx;
+pub const STM32F070RB = STM32F070RBTx;
 
-const STM32F413RG = @"STM32F413R(G-H)Tx";
+pub const STM32F413RG = @"STM32F413R(G-H)Tx";
 
-const STM32F779NI = STM32F779NIHx;
+pub const STM32F779NI = STM32F779NIHx;
 
-const STM32L4R5ZI = @"STM32L4R5Z(G-I)Tx";
+pub const STM32L4R5ZI = @"STM32L4R5Z(G-I)Tx";
 
-const STM32F469BG = @"STM32F469B(E-G-I)Tx";
+pub const STM32F469BG = @"STM32F469B(E-G-I)Tx";
 
-const STM32H753VI = STM32H753VIHx;
+pub const STM32H753VI = STM32H753VIHx;
 
-const STM32F205ZE = @"STM32F205Z(C-E-F-G)Tx";
+pub const STM32F205ZE = @"STM32F205Z(C-E-F-G)Tx";
 
-const STM32H7A3NI = @"STM32H7A3N(G-I)Hx";
+pub const STM32H7A3NI = @"STM32H7A3N(G-I)Hx";
 
-const STM32H733VG = STM32H733VGHx;
+pub const STM32H733VG = STM32H733VGHx;
 
-const STM32G050C8 = STM32G050C8Tx;
+pub const STM32G050C8 = STM32G050C8Tx;
 
-const STM32L4S9VI = STM32L4S9VITx;
+pub const STM32L4S9VI = STM32L4S9VITx;
 
-const STM32F031E6 = STM32F031E6Yx;
+pub const STM32F031E6 = STM32F031E6Yx;
 
-const STM32L031G4 = @"STM32L031G(4-6)Ux";
+pub const STM32L031G4 = @"STM32L031G(4-6)Ux";
 
-const STM32H742ZG = @"STM32H742Z(G-I)Tx";
+pub const STM32H742ZG = @"STM32H742Z(G-I)Tx";
 
-const STM32H733ZG = STM32H733ZGIx;
+pub const STM32H733ZG = STM32H733ZGIx;
 
-const STM32L422TB = STM32L422TBYx;
+pub const STM32L422TB = STM32L422TBYx;
 
-const STM32C031K6 = @"STM32C031K(4-6)Tx";
+pub const STM32C031K6 = @"STM32C031K(4-6)Tx";
 
-const @"STM32L151C6-A" = @"STM32L151C(6-8-B)TxA";
+pub const @"STM32L151C6-A" = @"STM32L151C(6-8-B)TxA";
 
-const STM32L471RE = @"STM32L471R(E-G)Tx";
+pub const STM32L471RE = @"STM32L471R(E-G)Tx";
 
-const STM32H723ZE = STM32H723ZEIx;
+pub const STM32H723ZE = STM32H723ZEIx;
 
-const @"STM32L162VC-A" = STM32L162VCTxA;
+pub const @"STM32L162VC-A" = STM32L162VCTxA;
 
-const STM32F303VD = @"STM32F303V(D-E)Hx";
+pub const STM32F303VD = @"STM32F303V(D-E)Hx";
 
-const STM32G473MC = @"STM32G473M(B-C-E)Tx";
+pub const STM32G473MC = @"STM32G473M(B-C-E)Tx";
 
-const STM32F303RC = @"STM32F303R(B-C)Tx";
+pub const STM32F303RC = @"STM32F303R(B-C)Tx";
 
-const STM32F437II = @"STM32F437I(G-I)Hx";
+pub const STM32F437II = @"STM32F437I(G-I)Hx";
 
-const STM32H743VI = @"STM32H743V(G-I)Hx";
+pub const STM32H743VI = @"STM32H743V(G-I)Hx";
 
-const STM32F103ZE = @"STM32F103Z(C-D-E)Hx";
+pub const STM32F103ZE = @"STM32F103Z(C-D-E)Hx";
 
-const STM32U535NE = STM32U535NEYxQ;
+pub const STM32U535NE = STM32U535NEYxQ;
 
-const STM32L151R8 = @"STM32L151R(6-8-B)Hx";
+pub const STM32L151R8 = @"STM32L151R(6-8-B)Hx";
 
-const STM32F101ZF = @"STM32F101Z(F-G)Tx";
+pub const STM32F101ZF = @"STM32F101Z(F-G)Tx";
 
-const STM32F407IG = @"STM32F407I(E-G)Hx";
+pub const STM32F407IG = @"STM32F407I(E-G)Hx";
 
-const STM32H523CE = STM32H523CETx;
+pub const STM32H523CE = STM32H523CETx;
 
-const STM32F103T4 = @"STM32F103T(4-6)Ux";
+pub const STM32F103T4 = @"STM32F103T(4-6)Ux";
 
-const STM32F401RE = @"STM32F401R(D-E)Tx";
+pub const STM32F401RE = @"STM32F401R(D-E)Tx";
 
-const STM32F769IG = STM32F769IGTx;
+pub const STM32F769IG = STM32F769IGTx;
 
-const STM32F100R8 = @"STM32F100R(8-B)Hx";
+pub const STM32F100R8 = @"STM32F100R(8-B)Hx";
 
-const STM32G431VB = @"STM32G431V(6-8-B)Tx";
+pub const STM32G431VB = @"STM32G431V(6-8-B)Tx";
 
-const STM32C031C4 = @"STM32C031C(4-6)Tx";
+pub const STM32C031C4 = @"STM32C031C(4-6)Tx";
 
-const STM32U5F7VI = STM32U5F7VITx;
+pub const STM32U5F7VI = STM32U5F7VITx;
 
-const STM32H743ZG = STM32H743ZGTx;
+pub const STM32H743ZG = STM32H743ZGTx;
 
-const STM32F072VB = @"STM32F072V(8-B)Hx";
+pub const STM32F072VB = @"STM32F072V(8-B)Hx";
 
-const STM32F217VG = @"STM32F217V(E-G)Tx";
+pub const STM32F217VG = @"STM32F217V(E-G)Tx";
 
-const STM32F427VG = @"STM32F427V(G-I)Tx";
+pub const STM32F427VG = @"STM32F427V(G-I)Tx";
 
-const STM32F101VF = @"STM32F101V(F-G)Tx";
+pub const STM32F101VF = @"STM32F101V(F-G)Tx";
 
-const STM32F767II = @"STM32F767I(G-I)Kx";
+pub const STM32F767II = @"STM32F767I(G-I)Kx";
 
-const STM32H7S3I8 = STM32H7S3I8Kx;
+pub const STM32H7S3I8 = STM32H7S3I8Kx;
 
-const STM32F732IE = STM32F732IEKx;
+pub const STM32F732IE = STM32F732IEKx;
 
-const STM32L151VD = STM32L151VDTx;
+pub const STM32L151VD = STM32L151VDTx;
 
-const STM32G0B1ME = @"STM32G0B1M(B-C-E)Tx";
+pub const STM32G0B1ME = @"STM32G0B1M(B-C-E)Tx";
 
-const STM32G041F6 = @"STM32G041F(6-8)Px";
+pub const STM32G041F6 = @"STM32G041F(6-8)Px";
 
-const STM32F767VI = STM32F767VIHx;
+pub const STM32F767VI = STM32F767VIHx;
 
-const STM32H7B3LI = STM32H7B3LIHxQ;
+pub const STM32H7B3LI = STM32H7B3LIHxQ;
 
-const STM32F205VB = @"STM32F205V(B-C-E-F-G)Tx";
+pub const STM32F205VB = @"STM32F205V(B-C-E-F-G)Tx";
 
-const STM32L083RB = @"STM32L083R(B-Z)Hx";
+pub const STM32L083RB = @"STM32L083R(B-Z)Hx";
 
-const STM32L496AG = @"STM32L496A(E-G)Ix";
+pub const STM32L496AG = @"STM32L496A(E-G)Ix";
 
-const STM32L162ZD = STM32L162ZDTx;
+pub const STM32L162ZD = STM32L162ZDTx;
 
-const STM32L452RC = @"STM32L452R(C-E)Ix";
+pub const STM32L452RC = @"STM32L452R(C-E)Ix";
 
-const STM32L4R5AG = @"STM32L4R5A(G-I)Ix";
+pub const STM32L4R5AG = @"STM32L4R5A(G-I)Ix";
 
-const STM32G061F8 = @"STM32G061F(6-8)Px";
+pub const STM32G061F8 = @"STM32G061F(6-8)Px";
 
-const STM32F756IG = STM32F756IGKx;
+pub const STM32F756IG = STM32F756IGKx;
 
-const @"STM32L100C6-A" = STM32L100C6UxA;
+pub const @"STM32L100C6-A" = STM32L100C6UxA;
 
-const STM32F427AI = @"STM32F427A(G-I)Hx";
+pub const STM32F427AI = @"STM32F427A(G-I)Hx";
 
-const STM32F217ZG = @"STM32F217Z(E-G)Tx";
+pub const STM32F217ZG = @"STM32F217Z(E-G)Tx";
 
-const STM32L151ZC = STM32L151ZCTx;
+pub const STM32L151ZC = STM32L151ZCTx;
 
-const STM32G471ME = @"STM32G471M(C-E)Tx";
+pub const STM32G471ME = @"STM32G471M(C-E)Tx";
 
-const STM32H7S3R8 = STM32H7S3R8Vx;
+pub const STM32H7S3R8 = STM32H7S3R8Vx;
 
-const STM32U575OI = STM32U575OIYxQ;
+pub const STM32U575OI = STM32U575OIYxQ;
 
-const STM32G0C1NE = STM32G0C1NEYx;
+pub const STM32G0C1NE = STM32G0C1NEYx;
 
-const STM32F746IG = @"STM32F746I(E-G)Kx";
+pub const STM32F746IG = @"STM32F746I(E-G)Kx";
 
-const STM32L072RB = @"STM32L072R(B-Z)Hx";
+pub const STM32L072RB = @"STM32L072R(B-Z)Hx";
 
-const STM32F439BG = @"STM32F439B(G-I)Tx";
+pub const STM32F439BG = @"STM32F439B(G-I)Tx";
 
-const STM32G0C1KE = @"STM32G0C1K(C-E)Tx";
+pub const STM32G0C1KE = @"STM32G0C1K(C-E)Tx";
 
-const STM32L051R8 = @"STM32L051R(6-8)Hx";
+pub const STM32L051R8 = @"STM32L051R(6-8)Hx";
 
-const STM32H745XI = STM32H745XIHx;
+pub const STM32H745XI = STM32H745XIHx;
 
-const STM32F103ZD = @"STM32F103Z(C-D-E)Hx";
+pub const STM32F103ZD = @"STM32F103Z(C-D-E)Hx";
 
-const STM32L021G4 = STM32L021G4Ux;
+pub const STM32L021G4 = STM32L021G4Ux;
 
-const STM32G471CE = @"STM32G471C(C-E)Tx";
+pub const STM32G471CE = @"STM32G471C(C-E)Tx";
 
-const STM32U585QI = STM32U585QIIx;
+pub const STM32U585QI = STM32U585QIIx;
 
-const STM32F779BI = STM32F779BITx;
+pub const STM32F779BI = STM32F779BITx;
 
-const STM32F427ZI = @"STM32F427Z(G-I)Tx";
+pub const STM32F427ZI = @"STM32F427Z(G-I)Tx";
 
-const STM32WL54CC = STM32WL54CCUx;
+pub const STM32WL54CC = STM32WL54CCUx;
 
-const STM32U575CG = STM32U575CGTx;
+pub const STM32U575CG = STM32U575CGTx;
 
-const STM32H563IG = STM32H563IGKx;
+pub const STM32H563IG = STM32H563IGKx;
 
-const STM32F205VG = @"STM32F205V(B-C-E-F-G)Tx";
+pub const STM32F205VG = @"STM32F205V(B-C-E-F-G)Tx";
 
-const STM32F423MH = STM32F423MHYx;
+pub const STM32F423MH = STM32F423MHYx;
 
-const STM32G031J4 = @"STM32G031J(4-6)Mx";
+pub const STM32G031J4 = @"STM32G031J(4-6)Mx";
 
-const STM32L4A6QG = STM32L4A6QGIx;
+pub const STM32L4A6QG = STM32L4A6QGIx;
 
-const STM32F302RC = @"STM32F302R(B-C)Tx";
+pub const STM32F302RC = @"STM32F302R(B-C)Tx";
 
-const STM32F765VG = @"STM32F765V(G-I)Hx";
+pub const STM32F765VG = @"STM32F765V(G-I)Hx";
 
-const STM32L072VZ = @"STM32L072V(B-Z)Ix";
+pub const STM32L072VZ = @"STM32L072V(B-Z)Ix";
 
-const STM32L100R8 = @"STM32L100R(8-B)Tx";
+pub const STM32L100R8 = @"STM32L100R(8-B)Tx";
 
-const STM32F207ZE = @"STM32F207Z(C-E-F-G)Tx";
+pub const STM32F207ZE = @"STM32F207Z(C-E-F-G)Tx";
 
-const STM32F733VE = STM32F733VETx;
+pub const STM32F733VE = STM32F733VETx;
 
-const STM32F302ZD = @"STM32F302Z(D-E)Tx";
+pub const STM32F302ZD = @"STM32F302Z(D-E)Tx";
 
-const STM32F745ZG = @"STM32F745Z(E-G)Tx";
+pub const STM32F745ZG = @"STM32F745Z(E-G)Tx";
 
-const STM32G051K8 = @"STM32G051K(6-8)Tx";
+pub const STM32G051K8 = @"STM32G051K(6-8)Tx";
 
-const STM32G041J6 = STM32G041J6Mx;
+pub const STM32G041J6 = STM32G041J6Mx;
 
-const STM32G4A1VE = STM32G4A1VETx;
+pub const STM32G4A1VE = STM32G4A1VETx;
 
-const STM32G081KB = STM32G081KBTx;
+pub const STM32G081KB = STM32G081KBTx;
 
-const STM32F429BI = @"STM32F429B(E-G-I)Tx";
+pub const STM32F429BI = @"STM32F429B(E-G-I)Tx";
 
-const STM32F070F6 = STM32F070F6Px;
+pub const STM32F070F6 = STM32F070F6Px;
 
-const STM32L021F4 = STM32L021F4Px;
+pub const STM32L021F4 = STM32L021F4Px;
 
-const STM32F769BI = @"STM32F769B(G-I)Tx";
+pub const STM32F769BI = @"STM32F769B(G-I)Tx";
 
-const STM32F437ZG = @"STM32F437Z(G-I)Tx";
+pub const STM32F437ZG = @"STM32F437Z(G-I)Tx";
 
-const STM32H725AG = STM32H725AGIx;
+pub const STM32H725AG = STM32H725AGIx;
 
-const STM32L471ZG = @"STM32L471Z(E-G)Jx";
+pub const STM32L471ZG = @"STM32L471Z(E-G)Jx";
 
-const STM32H743BI = STM32H743BITx;
+pub const STM32H743BI = STM32H743BITx;
 
-const STM32L081CB = @"STM32L081C(B-Z)Tx";
+pub const STM32L081CB = @"STM32L081C(B-Z)Tx";
 
-const STM32H725VE = STM32H725VEHx;
+pub const STM32H725VE = STM32H725VEHx;
 
-const STM32H533VE = STM32H533VEIx;
+pub const STM32H533VE = STM32H533VEIx;
 
-const STM32G061K8 = @"STM32G061K(6-8)Tx";
+pub const STM32G061K8 = @"STM32G061K(6-8)Tx";
 
-const STM32F413CH = @"STM32F413C(G-H)Ux";
+pub const STM32F413CH = @"STM32F413C(G-H)Ux";
 
-const STM32F412CG = @"STM32F412C(E-G)Ux";
+pub const STM32F412CG = @"STM32F412C(E-G)Ux";
 
-const STM32L496QE = @"STM32L496Q(E-G)Ix";
+pub const STM32L496QE = @"STM32L496Q(E-G)Ix";
 
-const STM32L071VB = @"STM32L071V(B-Z)Ix";
+pub const STM32L071VB = @"STM32L071V(B-Z)Ix";
 
-const STM32F103C8 = @"STM32F103C(8-B)Tx";
+pub const STM32F103C8 = @"STM32F103C(8-B)Tx";
 
-const STM32F302VC = @"STM32F302V(B-C)Tx";
+pub const STM32F302VC = @"STM32F302V(B-C)Tx";
 
-const STM32L4R9AG = @"STM32L4R9A(G-I)Ix";
+pub const STM32L4R9AG = @"STM32L4R9A(G-I)Ix";
 
-const STM32G431K6 = @"STM32G431K(6-8-B)Tx";
+pub const STM32G431K6 = @"STM32G431K(6-8-B)Tx";
 
-const STM32U595QJ = STM32U595QJIx;
+pub const STM32U595QJ = STM32U595QJIx;
 
-const STM32L151RD = STM32L151RDTx;
+pub const STM32L151RD = STM32L151RDTx;
 
-const STM32F745VG = @"STM32F745V(E-G)Hx";
+pub const STM32F745VG = @"STM32F745V(E-G)Hx";
 
-const STM32H743XG = STM32H743XGHx;
+pub const STM32H743XG = STM32H743XGHx;
 
-const STM32H742VG = @"STM32H742V(G-I)Hx";
+pub const STM32H742VG = @"STM32H742V(G-I)Hx";
 
-const STM32F103T6 = @"STM32F103T(4-6)Ux";
+pub const STM32F103T6 = @"STM32F103T(4-6)Ux";
 
-const STM32H757II = STM32H757IITx;
+pub const STM32H757II = STM32H757IITx;
 
-const STM32F091RC = @"STM32F091R(B-C)Tx";
+pub const STM32F091RC = @"STM32F091R(B-C)Tx";
 
-const STM32L4R5VI = @"STM32L4R5V(G-I)Tx";
+pub const STM32L4R5VI = @"STM32L4R5V(G-I)Tx";
 
-const STM32G031G4 = @"STM32G031G(4-6-8)Ux";
+pub const STM32G031G4 = @"STM32G031G(4-6-8)Ux";
 
-const STM32WB55RC = STM32WB55RCVx;
+pub const STM32WB55RC = STM32WB55RCVx;
 
-const STM32L451RE = @"STM32L451R(C-E)Ix";
+pub const STM32L451RE = @"STM32L451R(C-E)Ix";
 
-const STM32L152VB = @"STM32L152V(8-B)Hx";
+pub const STM32L152VB = @"STM32L152V(8-B)Hx";
 
-const STM32F407ZE = @"STM32F407Z(E-G)Tx";
+pub const STM32F407ZE = @"STM32F407Z(E-G)Tx";
 
-const STM32F469BI = @"STM32F469B(E-G-I)Tx";
+pub const STM32F469BI = @"STM32F469B(E-G-I)Tx";
 
-const STM32F217IE = @"STM32F217I(E-G)Hx";
+pub const STM32F217IE = @"STM32F217I(E-G)Hx";
 
-const STM32U535CE = STM32U535CETx;
+pub const STM32U535CE = STM32U535CETx;
 
-const STM32H725ZE = STM32H725ZETx;
+pub const STM32H725ZE = STM32H725ZETx;
 
-const STM32F100V8 = @"STM32F100V(8-B)Tx";
+pub const STM32F100V8 = @"STM32F100V(8-B)Tx";
 
-const STM32G070RB = STM32G070RBTx;
+pub const STM32G070RB = STM32G070RBTx;
 
-const STM32F303VC = @"STM32F303V(B-C)Tx";
+pub const STM32F303VC = @"STM32F303V(B-C)Tx";
 
-const STM32F207VE = @"STM32F207V(C-E-F-G)Tx";
+pub const STM32F207VE = @"STM32F207V(C-E-F-G)Tx";
 
-const STM32G431K8 = @"STM32G431K(6-8-B)Tx";
+pub const STM32G431K8 = @"STM32G431K(6-8-B)Tx";
 
-const STM32L151CC = STM32L151CCTx;
+pub const STM32L151CC = STM32L151CCTx;
 
-const STM32U595VI = STM32U595VITx;
+pub const STM32U595VI = STM32U595VITx;
 
-const STM32L412K8 = STM32L412K8Tx;
+pub const STM32L412K8 = STM32L412K8Tx;
 
-const STM32G474VE = @"STM32G474V(B-C-E)Hx";
+pub const STM32G474VE = @"STM32G474V(B-C-E)Hx";
 
-const STM32L011F3 = @"STM32L011F(3-4)Px";
+pub const STM32L011F3 = @"STM32L011F(3-4)Px";
 
-const STM32F756ZG = STM32F756ZGTx;
+pub const STM32F756ZG = STM32F756ZGTx;
 
-const STM32F479IG = @"STM32F479I(G-I)Hx";
+pub const STM32F479IG = @"STM32F479I(G-I)Hx";
 
-const STM32G061C8 = @"STM32G061C(6-8)Tx";
+pub const STM32G061C8 = @"STM32G061C(6-8)Tx";
 
-const STM32L475VE = @"STM32L475V(C-E-G)Tx";
+pub const STM32L475VE = @"STM32L475V(C-E-G)Tx";
 
-const STM32G473PC = @"STM32G473P(B-C-E)Ix";
+pub const STM32G473PC = @"STM32G473P(B-C-E)Ix";
 
-const STM32F417VG = @"STM32F417V(E-G)Tx";
+pub const STM32F417VG = @"STM32F417V(E-G)Tx";
 
-const STM32G473RB = @"STM32G473R(B-C-E)Tx";
+pub const STM32G473RB = @"STM32G473R(B-C-E)Tx";
 
-const STM32G441KB = STM32G441KBTx;
+pub const STM32G441KB = STM32G441KBTx;
 
-const STM32L052K6 = @"STM32L052K(6-8)Tx";
+pub const STM32L052K6 = @"STM32L052K(6-8)Tx";
 
-const STM32L071CB = @"STM32L071C(B-Z)Tx";
+pub const STM32L071CB = @"STM32L071C(B-Z)Tx";
 
-const STM32C031F4 = @"STM32C031F(4-6)Px";
+pub const STM32C031F4 = @"STM32C031F(4-6)Px";
 
-const STM32F767BI = @"STM32F767B(G-I)Tx";
+pub const STM32F767BI = @"STM32F767B(G-I)Tx";
 
-const STM32L162QC = STM32L162QCHx;
+pub const STM32L162QC = STM32L162QCHx;
 
-const STM32F469NG = @"STM32F469N(E-G)Hx";
+pub const STM32F469NG = @"STM32F469N(E-G)Hx";
 
-const STM32U5G7VJ = STM32U5G7VJTx;
+pub const STM32U5G7VJ = STM32U5G7VJTx;
 
-const STM32U585ZI = STM32U585ZITx;
+pub const STM32U585ZI = STM32U585ZITx;
 
-const STM32G483CE = STM32G483CETx;
+pub const STM32G483CE = STM32G483CETx;
 
-const STM32F301R6 = @"STM32F301R(6-8)Tx";
+pub const STM32F301R6 = @"STM32F301R(6-8)Tx";
 
-const STM32L562CE = STM32L562CETx;
+pub const STM32L562CE = STM32L562CETx;
 
-const STM32H7S7Z8 = STM32H7S7Z8Jx;
+pub const STM32H7S7Z8 = STM32H7S7Z8Jx;
 
-const STM32L486VG = STM32L486VGTx;
+pub const STM32L486VG = STM32L486VGTx;
 
-const STM32U073HB = STM32U073HBYx;
+pub const STM32U073HB = STM32U073HBYx;
 
-const STM32L051T8 = @"STM32L051T(6-8)Yx";
+pub const STM32L051T8 = @"STM32L051T(6-8)Yx";
 
-const @"STM32L152R8-A" = @"STM32L152R(6-8-B)HxA";
+pub const @"STM32L152R8-A" = @"STM32L152R(6-8-B)HxA";
 
-const STM32G0B1VE = @"STM32G0B1V(B-C-E)Ix";
+pub const STM32G0B1VE = @"STM32G0B1V(B-C-E)Ix";
 
-const STM32G031Y8 = STM32G031Y8Yx;
+pub const STM32G031Y8 = STM32G031Y8Yx;
 
-const STM32H755XI = STM32H755XIHx;
+pub const STM32H755XI = STM32H755XIHx;
 
-const STM32F101VG = @"STM32F101V(F-G)Tx";
+pub const STM32F101VG = @"STM32F101V(F-G)Tx";
 
-const STM32L475RE = @"STM32L475R(C-E-G)Tx";
+pub const STM32L475RE = @"STM32L475R(C-E-G)Tx";
 
-const STM32G473CB = @"STM32G473C(B-C-E)Tx";
+pub const STM32G473CB = @"STM32G473C(B-C-E)Tx";
 
-const @"STM32L162VD-X" = STM32L162VDYxX;
+pub const @"STM32L162VD-X" = STM32L162VDYxX;
 
-const STM32F103TB = @"STM32F103T(8-B)Ux";
+pub const STM32F103TB = @"STM32F103T(8-B)Ux";
 
-const STM32L010K8 = STM32L010K8Tx;
+pub const STM32L010K8 = STM32L010K8Tx;
 
-const STM32L011K3 = @"STM32L011K(3-4)Tx";
+pub const STM32L011K3 = @"STM32L011K(3-4)Tx";
 
-const STM32F479BG = @"STM32F479B(G-I)Tx";
+pub const STM32F479BG = @"STM32F479B(G-I)Tx";
 
-const STM32G0C1CC = @"STM32G0C1C(C-E)Tx";
+pub const STM32G0C1CC = @"STM32G0C1C(C-E)Tx";
 
-const STM32F105R8 = @"STM32F105R(8-B-C)Tx";
+pub const STM32F105R8 = @"STM32F105R(8-B-C)Tx";
 
-const STM32F412ZE = @"STM32F412Z(E-G)Jx";
+pub const STM32F412ZE = @"STM32F412Z(E-G)Jx";
 
-const STM32F303VE = @"STM32F303V(D-E)Hx";
+pub const STM32F303VE = @"STM32F303V(D-E)Hx";
 
-const STM32F410R8 = @"STM32F410R(8-B)Ix";
+pub const STM32F410R8 = @"STM32F410R(8-B)Ix";
 
-const STM32H742XI = @"STM32H742X(G-I)Hx";
+pub const STM32H742XI = @"STM32H742X(G-I)Hx";
 
-const STM32H730ZB = STM32H730ZBIx;
+pub const STM32H730ZB = STM32H730ZBIx;
 
-const STM32L552RC = @"STM32L552R(C-E)Tx";
+pub const STM32L552RC = @"STM32L552R(C-E)Tx";
 
-const STM32U073H8 = STM32U073H8Yx;
+pub const STM32U073H8 = STM32U073H8Yx;
 
-const STM32G061C6 = @"STM32G061C(6-8)Tx";
+pub const STM32G061C6 = @"STM32G061C(6-8)Tx";
 
-const STM32G491RC = @"STM32G491R(C-E)Ix";
+pub const STM32G491RC = @"STM32G491R(C-E)Ix";
 
-const STM32L496RE = @"STM32L496R(E-G)Tx";
+pub const STM32L496RE = @"STM32L496R(E-G)Tx";
 
-const STM32L451CE = @"STM32L451C(C-E)Ux";
+pub const STM32L451CE = @"STM32L451C(C-E)Ux";
 
-const STM32U575RI = STM32U575RITx;
+pub const STM32U575RI = STM32U575RITx;
 
-const STM32F411CC = @"STM32F411C(C-E)Ux";
+pub const STM32F411CC = @"STM32F411C(C-E)Ux";
 
-const STM32F103RC = @"STM32F103R(C-D-E)Tx";
+pub const STM32F103RC = @"STM32F103R(C-D-E)Tx";
 
-const STM32F777BI = STM32F777BITx;
+pub const STM32F777BI = STM32F777BITx;
 
-const STM32U073K8 = STM32U073K8Ux;
+pub const STM32U073K8 = STM32U073K8Ux;
 
-const STM32H725VG = STM32H725VGHx;
+pub const STM32H725VG = STM32H725VGHx;
 
-const STM32L051K8 = @"STM32L051K(6-8)Tx";
+pub const STM32L051K8 = @"STM32L051K(6-8)Tx";
 
-const STM32F101RG = @"STM32F101R(F-G)Tx";
+pub const STM32F101RG = @"STM32F101R(F-G)Tx";
 
-const STM32F103RG = @"STM32F103R(F-G)Tx";
+pub const STM32F103RG = @"STM32F103R(F-G)Tx";
 
-const STM32F051K6 = STM32F051K6Tx;
+pub const STM32F051K6 = STM32F051K6Tx;
 
-const STM32F405OG = @"STM32F405O(E-G)Yx";
+pub const STM32F405OG = @"STM32F405O(E-G)Yx";
 
-const STM32F072CB = @"STM32F072C(8-B)Tx";
+pub const STM32F072CB = @"STM32F072C(8-B)Tx";
 
-const STM32L4R5VG = @"STM32L4R5V(G-I)Tx";
+pub const STM32L4R5VG = @"STM32L4R5V(G-I)Tx";
 
-const STM32F413MH = @"STM32F413M(G-H)Yx";
+pub const STM32F413MH = @"STM32F413M(G-H)Yx";
 
-const STM32H533HE = STM32H533HEYx;
+pub const STM32H533HE = STM32H533HEYx;
 
-const STM32F042K4 = @"STM32F042K(4-6)Tx";
+pub const STM32F042K4 = @"STM32F042K(4-6)Tx";
 
-const STM32F072RB = @"STM32F072R(8-B)Tx";
+pub const STM32F072RB = @"STM32F072R(8-B)Tx";
 
-const STM32L052T6 = @"STM32L052T(6-8)Yx";
+pub const STM32L052T6 = @"STM32L052T(6-8)Yx";
 
-const STM32G0B1KE = @"STM32G0B1K(B-C-E)Tx";
+pub const STM32G0B1KE = @"STM32G0B1K(B-C-E)Tx";
 
-const STM32WB55VY = STM32WB55VYYx;
+pub const STM32WB55VY = STM32WB55VYYx;
 
-const STM32F303RD = @"STM32F303R(D-E)Tx";
+pub const STM32F303RD = @"STM32F303R(D-E)Tx";
 
-const STM32G431M6 = @"STM32G431M(6-8-B)Tx";
+pub const STM32G431M6 = @"STM32G431M(6-8-B)Tx";
 
-const STM32U031C8 = STM32U031C8Tx;
+pub const STM32U031C8 = STM32U031C8Tx;
 
-const STM32G0B0RE = STM32G0B0RETx;
+pub const STM32G0B0RE = STM32G0B0RETx;
 
-const STM32L475VC = @"STM32L475V(C-E-G)Tx";
+pub const STM32L475VC = @"STM32L475V(C-E-G)Tx";
 
-const STM32F765NI = @"STM32F765N(G-I)Hx";
+pub const STM32F765NI = @"STM32F765N(G-I)Hx";
 
-const STM32U535RE = STM32U535REIx;
+pub const STM32U535RE = STM32U535REIx;
 
-const STM32F779AI = STM32F779AIYx;
+pub const STM32F779AI = STM32F779AIYx;
 
-const STM32F102C4 = @"STM32F102C(4-6)Tx";
+pub const STM32F102C4 = @"STM32F102C(4-6)Tx";
 
-const STM32L100RC = STM32L100RCTx;
+pub const STM32L100RC = STM32L100RCTx;
 
-const STM32G474MB = @"STM32G474M(B-C-E)Tx";
+pub const STM32G474MB = @"STM32G474M(B-C-E)Tx";
 
-const STM32U5G9VJ = STM32U5G9VJTxQ;
+pub const STM32U5G9VJ = STM32U5G9VJTxQ;
 
-const STM32H523VC = STM32H523VCIx;
+pub const STM32H523VC = STM32H523VCIx;
 
-const STM32L053C6 = @"STM32L053C(6-8)Tx";
+pub const STM32L053C6 = @"STM32L053C(6-8)Tx";
 
-const STM32F730I8 = STM32F730I8Kx;
+pub const STM32F730I8 = STM32F730I8Kx;
 
-const STM32L052C6 = @"STM32L052C(6-8)Tx";
+pub const STM32L052C6 = @"STM32L052C(6-8)Tx";
 
-const STM32L433VC = STM32L433VCIx;
+pub const STM32L433VC = STM32L433VCIx;
 
-const STM32U545RE = STM32U545REIx;
+pub const STM32U545RE = STM32U545REIx;
 
-const STM32WLE4CB = STM32WLE4CBUx;
+pub const STM32WLE4CB = STM32WLE4CBUx;
 
-const STM32F767VG = STM32F767VGHx;
+pub const STM32F767VG = STM32F767VGHx;
 
-const STM32U595RJ = STM32U595RJTx;
+pub const STM32U595RJ = STM32U595RJTx;
 
-const STM32L4P5CG = @"STM32L4P5C(G-E)Tx";
+pub const STM32L4P5CG = @"STM32L4P5C(G-E)Tx";
 
-const STM32F401RD = @"STM32F401R(D-E)Tx";
+pub const STM32F401RD = @"STM32F401R(D-E)Tx";
 
-const STM32F302C6 = @"STM32F302C(6-8)Tx";
+pub const STM32F302C6 = @"STM32F302C(6-8)Tx";
 
-const STM32L412R8 = STM32L412R8Ix;
+pub const STM32L412R8 = STM32L412R8Ix;
 
-const STM32H563ZG = STM32H563ZGTx;
+pub const STM32H563ZG = STM32H563ZGTx;
 
-const STM32L072V8 = STM32L072V8Ix;
+pub const STM32L072V8 = STM32L072V8Ix;
 
-const STM32L486ZG = STM32L486ZGTx;
+pub const STM32L486ZG = STM32L486ZGTx;
 
-const STM32F412CE = @"STM32F412C(E-G)Ux";
+pub const STM32F412CE = @"STM32F412C(E-G)Ux";
 
-const STM32F098VC = STM32F098VCHx;
+pub const STM32F098VC = STM32F098VCHx;
 
-const STM32H7S3Z8 = STM32H7S3Z8Jx;
+pub const STM32H7S3Z8 = STM32H7S3Z8Jx;
 
-const STM32G0C1CE = @"STM32G0C1C(C-E)Tx";
+pub const STM32G0C1CE = @"STM32G0C1C(C-E)Tx";
 
-const STM32F401RC = @"STM32F401R(B-C)Tx";
+pub const STM32F401RC = @"STM32F401R(B-C)Tx";
 
-const STM32F038G6 = STM32F038G6Ux;
+pub const STM32F038G6 = STM32F038G6Ux;
 
-const STM32G484RE = STM32G484RETx;
+pub const STM32G484RE = STM32G484RETx;
 
-const STM32L4Q5ZG = STM32L4Q5ZGTx;
+pub const STM32L4Q5ZG = STM32L4Q5ZGTx;
 
-const STM32U585RI = STM32U585RITx;
+pub const STM32U585RI = STM32U585RITx;
 
-const STM32F373VB = @"STM32F373V(8-B-C)Hx";
+pub const STM32F373VB = @"STM32F373V(8-B-C)Hx";
 
-const STM32L151V8 = @"STM32L151V(8-B)Hx";
+pub const STM32L151V8 = @"STM32L151V(8-B)Hx";
 
-const STM32L476ME = @"STM32L476M(E-G)Yx";
+pub const STM32L476ME = @"STM32L476M(E-G)Yx";
 
-const STM32H503KB = STM32H503KBUx;
+pub const STM32H503KB = STM32H503KBUx;
 
-const STM32F100ZD = @"STM32F100Z(C-D-E)Tx";
+pub const STM32F100ZD = @"STM32F100Z(C-D-E)Tx";
 
-const STM32F439II = @"STM32F439I(G-I)Hx";
+pub const STM32F439II = @"STM32F439I(G-I)Hx";
 
-const STM32F207IE = @"STM32F207I(C-E-F-G)Hx";
+pub const STM32F207IE = @"STM32F207I(C-E-F-G)Hx";
 
-const STM32L083VB = @"STM32L083V(B-Z)Ix";
+pub const STM32L083VB = @"STM32L083V(B-Z)Ix";
 
-const STM32U5A9BJ = STM32U5A9BJYxQ;
+pub const STM32U5A9BJ = STM32U5A9BJYxQ;
 
-const STM32G0C1KC = @"STM32G0C1K(C-E)Tx";
+pub const STM32G0C1KC = @"STM32G0C1K(C-E)Tx";
 
-const STM32F469BE = @"STM32F469B(E-G-I)Tx";
+pub const STM32F469BE = @"STM32F469B(E-G-I)Tx";
 
-const STM32G491MC = @"STM32G491M(C-E)Sx";
+pub const STM32G491MC = @"STM32G491M(C-E)Sx";
 
-const STM32G474ME = @"STM32G474M(B-C-E)Tx";
+pub const STM32G474ME = @"STM32G474M(B-C-E)Tx";
 
-const STM32L011E4 = @"STM32L011E(3-4)Yx";
+pub const STM32L011E4 = @"STM32L011E(3-4)Yx";
 
-const STM32U5A5VJ = STM32U5A5VJTx;
+pub const STM32U5A5VJ = STM32U5A5VJTx;
 
-const @"STM32L151C8-A" = @"STM32L151C(6-8-B)TxA";
+pub const @"STM32L151C8-A" = @"STM32L151C(6-8-B)TxA";
 
-const STM32F469IE = @"STM32F469I(E-G)Tx";
+pub const STM32F469IE = @"STM32F469I(E-G)Tx";
 
-const STM32F732VE = STM32F732VETx;
+pub const STM32F732VE = STM32F732VETx;
 
-const STM32L476RC = @"STM32L476R(C-E-G)Tx";
+pub const STM32L476RC = @"STM32L476R(C-E-G)Tx";
 
-const STM32WLE5C8 = STM32WLE5C8Ux;
+pub const STM32WLE5C8 = STM32WLE5C8Ux;
 
-const STM32L4S7VI = STM32L4S7VITx;
+pub const STM32L4S7VI = STM32L4S7VITx;
 
-const STM32L496WG = STM32L496WGYxP;
+pub const STM32L496WG = STM32L496WGYxP;
 
-const STM32H725AE = STM32H725AEIx;
+pub const STM32H725AE = STM32H725AEIx;
 
-const STM32F207IF = @"STM32F207I(C-E-F-G)Hx";
+pub const STM32F207IF = @"STM32F207I(C-E-F-G)Hx";
 
-const STM32G431C6 = @"STM32G431C(6-8-B)Tx";
+pub const STM32G431C6 = @"STM32G431C(6-8-B)Tx";
 
-const @"STM32L151VB-A" = @"STM32L151V(8-B)HxA";
+pub const @"STM32L151VB-A" = @"STM32L151V(8-B)HxA";
 
-const STM32F030RC = STM32F030RCTx;
+pub const STM32F030RC = STM32F030RCTx;
 
-const STM32H7A3AG = @"STM32H7A3A(G-I)IxQ";
+pub const STM32H7A3AG = @"STM32H7A3A(G-I)IxQ";
 
-const STM32F105RC = @"STM32F105R(8-B-C)Tx";
+pub const STM32F105RC = @"STM32F105R(8-B-C)Tx";
 
-const STM32L052R8 = @"STM32L052R(6-8)Hx";
+pub const STM32L052R8 = @"STM32L052R(6-8)Hx";
 
-const STM32F765ZI = @"STM32F765Z(G-I)Tx";
+pub const STM32F765ZI = @"STM32F765Z(G-I)Tx";
 
-const STM32L011K4 = @"STM32L011K(3-4)Tx";
+pub const STM32L011K4 = @"STM32L011K(3-4)Tx";
 
-const STM32H503RB = STM32H503RBTx;
+pub const STM32H503RB = STM32H503RBTx;
 
-const STM32F469ZI = STM32F469ZITx;
+pub const STM32F469ZI = STM32F469ZITx;
 
-const STM32C031G6 = @"STM32C031G(4-6)Ux";
+pub const STM32C031G6 = @"STM32C031G(4-6)Ux";
 
-const STM32L552CE = @"STM32L552C(C-E)Tx";
+pub const STM32L552CE = @"STM32L552C(C-E)Tx";
 
-const STM32L151CB = @"STM32L151C(6-8-B)Tx";
+pub const STM32L151CB = @"STM32L151C(6-8-B)Tx";
 
-const STM32G051G8 = @"STM32G051G(6-8)Ux";
+pub const STM32G051G8 = @"STM32G051G(6-8)Ux";
 
-const STM32H563VG = STM32H563VGTx;
+pub const STM32H563VG = STM32H563VGTx;
 
-const STM32F100C4 = @"STM32F100C(4-6)Tx";
+pub const STM32F100C4 = @"STM32F100C(4-6)Tx";
 
-const STM32F746NE = STM32F746NEHx;
+pub const STM32F746NE = STM32F746NEHx;
 
-const STM32H7B3QI = STM32H7B3QIYxQ;
+pub const STM32H7B3QI = STM32H7B3QIYxQ;
 
-const STM32H725IG = STM32H725IGKx;
+pub const STM32H725IG = STM32H725IGKx;
 
-const STM32H757XI = STM32H757XIHx;
+pub const STM32H757XI = STM32H757XIHx;
 
-const STM32U031R6 = STM32U031R6Ix;
+pub const STM32U031R6 = STM32U031R6Ix;
 
-const STM32H742AI = @"STM32H742A(G-I)Ix";
+pub const STM32H742AI = @"STM32H742A(G-I)Ix";
 
-const STM32F207IC = @"STM32F207I(C-E-F-G)Hx";
+pub const STM32F207IC = @"STM32F207I(C-E-F-G)Hx";
 
-const STM32H7R3I8 = STM32H7R3I8Kx;
+pub const STM32H7R3I8 = STM32H7R3I8Kx;
 
-const STM32L083RZ = @"STM32L083R(B-Z)Hx";
+pub const STM32L083RZ = @"STM32L083R(B-Z)Hx";
 
-const STM32F446RC = @"STM32F446R(C-E)Tx";
+pub const STM32F446RC = @"STM32F446R(C-E)Tx";
 
-const STM32H747IG = STM32H747IGTx;
+pub const STM32H747IG = STM32H747IGTx;
 
-const STM32H7R3R8 = STM32H7R3R8Vx;
+pub const STM32H7R3R8 = STM32H7R3R8Vx;
 
-const STM32F071RB = STM32F071RBTx;
+pub const STM32F071RB = STM32F071RBTx;
 
-const STM32F745IG = @"STM32F745I(E-G)Kx";
+pub const STM32F745IG = @"STM32F745I(E-G)Kx";
 
-const STM32L552CC = @"STM32L552C(C-E)Tx";
+pub const STM32L552CC = @"STM32L552C(C-E)Tx";
 
-const STM32G071KB = @"STM32G071K(6-8-B)Tx";
+pub const STM32G071KB = @"STM32G071K(6-8-B)Tx";
 
-const STM32G0C1ME = @"STM32G0C1M(C-E)Tx";
+pub const STM32G0C1ME = @"STM32G0C1M(C-E)Tx";
 
-const STM32G0C1RC = @"STM32G0C1R(C-E)IxN";
+pub const STM32G0C1RC = @"STM32G0C1R(C-E)IxN";
 
-const STM32H753AI = STM32H753AIIx;
+pub const STM32H753AI = STM32H753AIIx;
 
-const STM32U5F9ZI = STM32U5F9ZIJxQ;
+pub const STM32U5F9ZI = STM32U5F9ZIJxQ;
 
-const STM32L010F4 = STM32L010F4Px;
+pub const STM32L010F4 = STM32L010F4Px;
 
-const STM32F479NI = @"STM32F479N(G-I)Hx";
+pub const STM32F479NI = @"STM32F479N(G-I)Hx";
 
-const STM32L041G6 = STM32L041G6Ux;
+pub const STM32L041G6 = STM32L041G6Ux;
 
-const STM32G431M8 = @"STM32G431M(6-8-B)Tx";
+pub const STM32G431M8 = @"STM32G431M(6-8-B)Tx";
 
-const STM32L471RG = @"STM32L471R(E-G)Tx";
+pub const STM32L471RG = @"STM32L471R(E-G)Tx";
 
-const STM32L081CZ = @"STM32L081C(B-Z)Tx";
+pub const STM32L081CZ = @"STM32L081C(B-Z)Tx";
 
-const STM32F078RB = STM32F078RBHx;
+pub const STM32F078RB = STM32F078RBHx;
 
-const STM32WBA52KG = STM32WBA52KGUx;
+pub const STM32WBA52KG = STM32WBA52KGUx;
 
-const STM32L051C6 = @"STM32L051C(6-8)Tx";
+pub const STM32L051C6 = @"STM32L051C(6-8)Tx";
 
-const STM32G071K8 = @"STM32G071K(6-8-B)Tx";
+pub const STM32G071K8 = @"STM32G071K(6-8-B)Tx";
 
-const STM32G031K8 = @"STM32G031K(4-6-8)Tx";
+pub const STM32G031K8 = @"STM32G031K(4-6-8)Tx";
 
-const STM32F042F6 = STM32F042F6Px;
+pub const STM32F042F6 = STM32F042F6Px;
 
-const STM32H7S3A8 = STM32H7S3A8Ix;
+pub const STM32H7S3A8 = STM32H7S3A8Ix;
 
-const STM32G050K6 = STM32G050K6Tx;
+pub const STM32G050K6 = STM32G050K6Tx;
 
-const STM32F105RB = @"STM32F105R(8-B-C)Tx";
+pub const STM32F105RB = @"STM32F105R(8-B-C)Tx";
 
-const STM32F767BG = @"STM32F767B(G-I)Tx";
+pub const STM32F767BG = @"STM32F767B(G-I)Tx";
 
-const STM32L4A6VG = STM32L4A6VGTx;
+pub const STM32L4A6VG = STM32L4A6VGTx;
 
-const STM32F446VE = @"STM32F446V(C-E)Tx";
+pub const STM32F446VE = @"STM32F446V(C-E)Tx";
 
-const STM32H735ZG = STM32H735ZGTx;
+pub const STM32H735ZG = STM32H735ZGTx;
 
-const STM32F769NI = STM32F769NIHx;
+pub const STM32F769NI = STM32F769NIHx;
 
-const STM32F102C6 = @"STM32F102C(4-6)Tx";
+pub const STM32F102C6 = @"STM32F102C(4-6)Tx";
 
-const STM32F301K8 = @"STM32F301K(6-8)Tx";
+pub const STM32F301K8 = @"STM32F301K(6-8)Tx";
 
-const STM32F373RB = @"STM32F373R(8-B-C)Tx";
+pub const STM32F373RB = @"STM32F373R(8-B-C)Tx";
 
-const STM32F101RC = @"STM32F101R(C-D-E)Tx";
+pub const STM32F101RC = @"STM32F101R(C-D-E)Tx";
 
-const STM32L475RC = @"STM32L475R(C-E-G)Tx";
+pub const STM32L475RC = @"STM32L475R(C-E-G)Tx";
 
-const STM32H7A3VI = @"STM32H7A3V(G-I)Hx";
+pub const STM32H7A3VI = @"STM32H7A3V(G-I)Hx";
 
-const STM32F100R6 = @"STM32F100R(4-6)Hx";
+pub const STM32F100R6 = @"STM32F100R(4-6)Hx";
 
-const STM32F318C8 = STM32F318C8Tx;
+pub const STM32F318C8 = STM32F318C8Tx;
 
-const STM32F217IG = @"STM32F217I(E-G)Hx";
+pub const STM32F217IG = @"STM32F217I(E-G)Hx";
 
-const STM32L4P5AG = @"STM32L4P5A(G-E)Ix";
+pub const STM32L4P5AG = @"STM32L4P5A(G-E)Ix";
 
-const STM32G484QE = STM32G484QETx;
+pub const STM32G484QE = STM32G484QETx;
 
-const STM32H7R7A8 = STM32H7R7A8Ix;
+pub const STM32H7R7A8 = STM32H7R7A8Ix;
 
-const STM32L443RC = STM32L443RCIx;
+pub const STM32L443RC = STM32L443RCIx;
 
-const STM32H7S7I8 = STM32H7S7I8Kx;
+pub const STM32H7S7I8 = STM32H7S7I8Kx;
 
-const STM32F405VG = STM32F405VGTx;
+pub const STM32F405VG = STM32F405VGTx;
 
-const STM32U5A5RJ = STM32U5A5RJTx;
+pub const STM32U5A5RJ = STM32U5A5RJTx;
 
-const STM32F100RD = @"STM32F100R(C-D-E)Tx";
+pub const STM32F100RD = @"STM32F100R(C-D-E)Tx";
 
-const STM32L011G3 = @"STM32L011G(3-4)Ux";
+pub const STM32L011G3 = @"STM32L011G(3-4)Ux";
 
-const STM32F479II = @"STM32F479I(G-I)Hx";
+pub const STM32F479II = @"STM32F479I(G-I)Hx";
 
-const STM32WBA55HE = STM32WBA55HEFx;
+pub const STM32WBA55HE = STM32WBA55HEFx;
 
-const STM32U5F9VI = STM32U5F9VITxQ;
+pub const STM32U5F9VI = STM32U5F9VITxQ;
 
-const STM32G030F6 = STM32G030F6Px;
+pub const STM32G030F6 = STM32G030F6Px;
 
-const STM32C031G4 = @"STM32C031G(4-6)Ux";
+pub const STM32C031G4 = @"STM32C031G(4-6)Ux";
 
-const STM32G431RB = @"STM32G431R(6-8-B)Ix";
+pub const STM32G431RB = @"STM32G431R(6-8-B)Ix";
 
-const STM32L552RE = @"STM32L552R(C-E)Tx";
+pub const STM32L552RE = @"STM32L552R(C-E)Tx";
 
-const STM32G441MB = STM32G441MBTx;
+pub const STM32G441MB = STM32G441MBTx;
 
-const STM32L073CB = @"STM32L073C(B-Z)Tx";
+pub const STM32L073CB = @"STM32L073C(B-Z)Tx";
 
-const @"STM32L151R8-A" = @"STM32L151R(6-8-B)HxA";
+pub const @"STM32L151R8-A" = @"STM32L151R(6-8-B)HxA";
 
-const STM32H745XG = STM32H745XGHx;
+pub const STM32H745XG = STM32H745XGHx;
 
-const STM32G061F6 = @"STM32G061F(6-8)Px";
+pub const STM32G061F6 = @"STM32G061F(6-8)Px";
 
-const STM32H725RG = STM32H725RGVx;
+pub const STM32H725RG = STM32H725RGVx;
 
-const STM32F071V8 = @"STM32F071V(8-B)Hx";
+pub const STM32F071V8 = @"STM32F071V(8-B)Hx";
 
-const STM32L073VB = @"STM32L073V(B-Z)Ix";
+pub const STM32L073VB = @"STM32L073V(B-Z)Ix";
 
-const STM32H753ZI = STM32H753ZITx;
+pub const STM32H753ZI = STM32H753ZITx;
 
-const STM32L476QE = @"STM32L476Q(E-G)Ix";
+pub const STM32L476QE = @"STM32L476Q(E-G)Ix";
 
-const STM32F479ZI = @"STM32F479Z(G-I)Tx";
+pub const STM32F479ZI = @"STM32F479Z(G-I)Tx";
 
-const STM32H735AG = STM32H735AGIx;
+pub const STM32H735AG = STM32H735AGIx;
 
-const STM32F446VC = @"STM32F446V(C-E)Tx";
+pub const STM32F446VC = @"STM32F446V(C-E)Tx";
 
-const STM32F411RE = @"STM32F411R(C-E)Tx";
+pub const STM32F411RE = @"STM32F411R(C-E)Tx";
 
-const STM32H747ZI = STM32H747ZIYx;
+pub const STM32H747ZI = STM32H747ZIYx;
 
-const STM32L4P5RG = @"STM32L4P5R(G-E)Tx";
+pub const STM32L4P5RG = @"STM32L4P5R(G-E)Tx";
 
-const STM32H743IG = STM32H743IGKx;
+pub const STM32H743IG = STM32H743IGKx;
 
-const STM32F373CB = @"STM32F373C(8-B-C)Tx";
+pub const STM32F373CB = @"STM32F373C(8-B-C)Tx";
 
-const STM32U595RI = STM32U595RITx;
+pub const STM32U595RI = STM32U595RITx;
 
-const STM32H743AG = @"STM32H743A(G-I)Ix";
+pub const STM32H743AG = @"STM32H743A(G-I)Ix";
 
-const STM32U073RC = STM32U073RCIx;
+pub const STM32U073RC = STM32U073RCIx;
 
-const STM32L476MG = @"STM32L476M(E-G)Yx";
+pub const STM32L476MG = @"STM32L476M(E-G)Yx";
 
-const STM32L151RC = STM32L151RCTx;
+pub const STM32L151RC = STM32L151RCTx;
 
-const STM32F479ZG = @"STM32F479Z(G-I)Tx";
+pub const STM32F479ZG = @"STM32F479Z(G-I)Tx";
 
-const STM32F733ZE = STM32F733ZEIx;
+pub const STM32F733ZE = STM32F733ZEIx;
 
-const STM32F103RF = @"STM32F103R(F-G)Tx";
+pub const STM32F103RF = @"STM32F103R(F-G)Tx";
 
-const STM32F103V8 = @"STM32F103V(8-B)Hx";
+pub const STM32F103V8 = @"STM32F103V(8-B)Hx";
 
-const STM32G041C8 = @"STM32G041C(6-8)Tx";
+pub const STM32G041C8 = @"STM32G041C(6-8)Tx";
 
-const STM32G0B1VC = @"STM32G0B1V(B-C-E)Ix";
+pub const STM32G0B1VC = @"STM32G0B1V(B-C-E)Ix";
 
-const STM32L4P5ZG = @"STM32L4P5Z(G-E)Tx";
+pub const STM32L4P5ZG = @"STM32L4P5Z(G-E)Tx";
 
-const STM32H7A3IG = @"STM32H7A3I(G-I)Kx";
+pub const STM32H7A3IG = @"STM32H7A3I(G-I)Kx";
 
-const STM32WB55CC = STM32WB55CCUx;
+pub const STM32WB55CC = STM32WB55CCUx;
 
-const STM32F767ZG = STM32F767ZGTx;
+pub const STM32F767ZG = STM32F767ZGTx;
 
-const STM32F334R8 = @"STM32F334R(6-8)Tx";
+pub const STM32F334R8 = @"STM32F334R(6-8)Tx";
 
-const STM32F303CC = @"STM32F303C(B-C)Tx";
+pub const STM32F303CC = @"STM32F303C(B-C)Tx";
 
-const STM32L010C6 = STM32L010C6Tx;
+pub const STM32L010C6 = STM32L010C6Tx;
 
-const STM32L462VE = STM32L462VEIx;
+pub const STM32L462VE = STM32L462VEIx;
 
-const STM32L162RE = STM32L162RETx;
+pub const STM32L162RE = STM32L162RETx;
 
-const STM32G051C6 = @"STM32G051C(6-8)Tx";
+pub const STM32G051C6 = @"STM32G051C(6-8)Tx";
 
-const STM32L083VZ = @"STM32L083V(B-Z)Ix";
+pub const STM32L083VZ = @"STM32L083V(B-Z)Ix";
 
-const STM32F102R4 = @"STM32F102R(4-6)Tx";
+pub const STM32F102R4 = @"STM32F102R(4-6)Tx";
 
-const STM32H730VB = STM32H730VBHx;
+pub const STM32H730VB = STM32H730VBHx;
 
-const STM32WLE4J8 = STM32WLE4J8Ix;
+pub const STM32WLE4J8 = STM32WLE4J8Ix;
 
-const STM32L4P5QG = @"STM32L4P5Q(G-E)Ix";
+pub const STM32L4P5QG = @"STM32L4P5Q(G-E)Ix";
 
-const STM32F051C6 = STM32F051C6Tx;
+pub const STM32F051C6 = STM32F051C6Tx;
 
-const STM32H563AI = STM32H563AIIx;
+pub const STM32H563AI = STM32H563AIIx;
 
-const STM32U575QG = STM32U575QGIx;
+pub const STM32U575QG = STM32U575QGIx;
 
-const STM32L412CB = STM32L412CBTx;
+pub const STM32L412CB = STM32L412CBTx;
 
-const STM32H523ZC = STM32H523ZCJx;
+pub const STM32H523ZC = STM32H523ZCJx;
 
-const STM32F215ZE = @"STM32F215Z(E-G)Tx";
+pub const STM32F215ZE = @"STM32F215Z(E-G)Tx";
 
-const STM32F051R6 = STM32F051R6Tx;
+pub const STM32F051R6 = STM32F051R6Tx;
 
-const STM32G491ME = @"STM32G491M(C-E)Sx";
+pub const STM32G491ME = @"STM32G491M(C-E)Sx";
 
-const STM32F373VC = @"STM32F373V(8-B-C)Hx";
+pub const STM32F373VC = @"STM32F373V(8-B-C)Hx";
 
-const STM32L562RE = STM32L562RETx;
+pub const STM32L562RE = STM32L562RETx;
 
-const STM32H745BG = STM32H745BGTx;
+pub const STM32H745BG = STM32H745BGTx;
 
-const @"STM32L152RB-A" = @"STM32L152R(6-8-B)HxA";
+pub const @"STM32L152RB-A" = @"STM32L152R(6-8-B)HxA";
 
-const STM32F412RG = @"STM32F412R(E-G)Tx";
+pub const STM32F412RG = @"STM32F412R(E-G)Tx";
 
-const STM32H747II = STM32H747IITx;
+pub const STM32H747II = STM32H747IITx;
 
-const STM32F103VF = @"STM32F103V(F-G)Tx";
+pub const STM32F103VF = @"STM32F103V(F-G)Tx";
 
-const STM32G483ME = STM32G483METx;
+pub const STM32G483ME = STM32G483METx;
 
-const STM32L552VC = @"STM32L552V(C-E)TxQ";
+pub const STM32L552VC = @"STM32L552V(C-E)TxQ";
 
-const STM32F373V8 = @"STM32F373V(8-B-C)Hx";
+pub const STM32F373V8 = @"STM32F373V(8-B-C)Hx";
 
-const STM32F423ZH = STM32F423ZHJx;
+pub const STM32F423ZH = STM32F423ZHJx;
 
-const STM32F102C8 = @"STM32F102C(8-B)Tx";
+pub const STM32F102C8 = @"STM32F102C(8-B)Tx";
 
-const STM32F723VE = @"STM32F723V(C-E)Tx";
+pub const STM32F723VE = @"STM32F723V(C-E)Tx";
 
-const STM32F058R8 = STM32F058R8Hx;
+pub const STM32F058R8 = STM32F058R8Hx;
 
-const STM32F207ZC = @"STM32F207Z(C-E-F-G)Tx";
+pub const STM32F207ZC = @"STM32F207Z(C-E-F-G)Tx";
 
-const STM32F413ZH = @"STM32F413Z(G-H)Jx";
+pub const STM32F413ZH = @"STM32F413Z(G-H)Jx";
 
-const STM32F072R8 = @"STM32F072R(8-B)Tx";
+pub const STM32F072R8 = @"STM32F072R(8-B)Tx";
 
-const STM32F732RE = STM32F732RETx;
+pub const STM32F732RE = STM32F732RETx;
 
-const STM32L063C8 = STM32L063C8Tx;
+pub const STM32L063C8 = STM32L063C8Tx;
 
-const STM32L011D4 = @"STM32L011D(3-4)Px";
+pub const STM32L011D4 = @"STM32L011D(3-4)Px";
 
-const STM32H573RI = STM32H573RITx;
+pub const STM32H573RI = STM32H573RITx;
 
-const STM32G474RE = @"STM32G474R(B-C-E)Tx";
+pub const STM32G474RE = @"STM32G474R(B-C-E)Tx";
 
-const STM32L552ZE = @"STM32L552Z(C-E)TxQ";
+pub const STM32L552ZE = @"STM32L552Z(C-E)TxQ";
 
-const STM32L152ZC = STM32L152ZCTx;
+pub const STM32L152ZC = STM32L152ZCTx;
 
-const STM32G031C4 = @"STM32G031C(4-6-8)Tx";
+pub const STM32G031C4 = @"STM32G031C(4-6-8)Tx";
 
-const STM32L152CC = STM32L152CCTx;
+pub const STM32L152CC = STM32L152CCTx;
 
-const STM32F301C6 = @"STM32F301C(6-8)Tx";
+pub const STM32F301C6 = @"STM32F301C(6-8)Tx";
 
-const STM32F100RC = @"STM32F100R(C-D-E)Tx";
+pub const STM32F100RC = @"STM32F100R(C-D-E)Tx";
 
-const STM32WBA55CE = STM32WBA55CEUx;
+pub const STM32WBA55CE = STM32WBA55CEUx;
 
-const STM32L412RB = STM32L412RBIx;
+pub const STM32L412RB = STM32L412RBIx;
 
-const STM32WB55RE = STM32WB55REVx;
+pub const STM32WB55RE = STM32WB55REVx;
 
-const STM32U5A9NJ = STM32U5A9NJHxQ;
+pub const STM32U5A9NJ = STM32U5A9NJHxQ;
 
-const STM32F401CD = @"STM32F401C(D-E)Ux";
+pub const STM32F401CD = @"STM32F401C(D-E)Ux";
 
-const STM32F777NI = STM32F777NIHx;
+pub const STM32F777NI = STM32F777NIHx;
 
-const STM32H742VI = @"STM32H742V(G-I)Hx";
+pub const STM32H742VI = @"STM32H742V(G-I)Hx";
 
-const STM32F777VI = STM32F777VIHx;
+pub const STM32F777VI = STM32F777VIHx;
 
-const STM32G474PE = @"STM32G474P(B-C-E)Ix";
+pub const STM32G474PE = @"STM32G474P(B-C-E)Ix";
 
-const STM32F302K8 = @"STM32F302K(6-8)Ux";
+pub const STM32F302K8 = @"STM32F302K(6-8)Ux";
 
-const STM32F334K4 = @"STM32F334K(4-6-8)Tx";
+pub const STM32F334K4 = @"STM32F334K(4-6-8)Tx";
 
-const STM32G051K6 = @"STM32G051K(6-8)Tx";
+pub const STM32G051K6 = @"STM32G051K(6-8)Tx";
 
-const STM32L4P5RE = @"STM32L4P5R(G-E)Tx";
+pub const STM32L4P5RE = @"STM32L4P5R(G-E)Tx";
 
-const STM32F756VG = STM32F756VGHx;
+pub const STM32F756VG = STM32F756VGHx;
 
-const STM32U599ZI = STM32U599ZITxQ;
+pub const STM32U599ZI = STM32U599ZITxQ;
 
-const STM32G071R8 = @"STM32G071R(6-8-B)Tx";
+pub const STM32G071R8 = @"STM32G071R(6-8-B)Tx";
 
-const STM32H533CE = STM32H533CETx;
+pub const STM32H533CE = STM32H533CETx;
 
-const STM32F378VC = STM32F378VCHx;
+pub const STM32F378VC = STM32F378VCHx;
 
-const STM32F101CB = @"STM32F101C(8-B)Tx";
+pub const STM32F101CB = @"STM32F101C(8-B)Tx";
 
-const STM32U5G9ZJ = STM32U5G9ZJJxQ;
+pub const STM32U5G9ZJ = STM32U5G9ZJJxQ;
 
-const STM32L476ZG = @"STM32L476Z(E-G)Tx";
+pub const STM32L476ZG = @"STM32L476Z(E-G)Tx";
 
-const STM32L071RZ = @"STM32L071R(B-Z)Hx";
+pub const STM32L071RZ = @"STM32L071R(B-Z)Hx";
 
-const STM32H523CC = STM32H523CCTx;
+pub const STM32H523CC = STM32H523CCTx;
 
-const STM32H753BI = STM32H753BITx;
+pub const STM32H753BI = STM32H753BITx;
 
-const STM32L432KC = @"STM32L432K(B-C)Ux";
+pub const STM32L432KC = @"STM32L432K(B-C)Ux";
 
-const STM32L4P5VE = @"STM32L4P5V(G-E)Tx";
+pub const STM32L4P5VE = @"STM32L4P5V(G-E)Tx";
 
-const STM32F205VF = @"STM32F205V(B-C-E-F-G)Tx";
+pub const STM32F205VF = @"STM32F205V(B-C-E-F-G)Tx";
 
-const STM32F411VC = @"STM32F411V(C-E)Hx";
+pub const STM32F411VC = @"STM32F411V(C-E)Hx";
 
-const STM32H563RI = STM32H563RITx;
+pub const STM32H563RI = STM32H563RITx;
 
-const STM32L051K6 = @"STM32L051K(6-8)Tx";
+pub const STM32L051K6 = @"STM32L051K(6-8)Tx";
 
-const STM32G471VE = @"STM32G471V(C-E)Hx";
+pub const STM32G471VE = @"STM32G471V(C-E)Hx";
 
-const STM32C011D6 = STM32C011D6Yx;
+pub const STM32C011D6 = STM32C011D6Yx;
 
-const STM32L010R8 = STM32L010R8Tx;
+pub const STM32L010R8 = STM32L010R8Tx;
 
-const STM32H7A3ZG = @"STM32H7A3Z(G-I)Tx";
+pub const STM32H7A3ZG = @"STM32H7A3Z(G-I)Tx";
 
-const STM32F437VI = @"STM32F437V(G-I)Tx";
+pub const STM32F437VI = @"STM32F437V(G-I)Tx";
 
-const STM32G474VC = @"STM32G474V(B-C-E)Hx";
+pub const STM32G474VC = @"STM32G474V(B-C-E)Hx";
 
-const STM32F038E6 = STM32F038E6Yx;
+pub const STM32F038E6 = STM32F038E6Yx;
 
-const STM32F427IG = @"STM32F427I(G-I)Hx";
+pub const STM32F427IG = @"STM32F427I(G-I)Hx";
 
-const STM32H745II = STM32H745IIKx;
+pub const STM32H745II = STM32H745IIKx;
 
-const STM32G491KC = @"STM32G491K(C-E)Ux";
+pub const STM32G491KC = @"STM32G491K(C-E)Ux";
 
-const STM32L496RG = @"STM32L496R(E-G)Tx";
+pub const STM32L496RG = @"STM32L496R(E-G)Tx";
 
-const STM32L151QD = STM32L151QDHx;
+pub const STM32L151QD = STM32L151QDHx;
 
-const STM32U073MB = STM32U073MBIx;
+pub const STM32U073MB = STM32U073MBIx;
 
-const STM32F373R8 = @"STM32F373R(8-B-C)Tx";
+pub const STM32F373R8 = @"STM32F373R(8-B-C)Tx";
 
-const STM32U5F9BJ = STM32U5F9BJYxQ;
+pub const STM32U5F9BJ = STM32U5F9BJYxQ;
 
-const STM32H7A3VG = @"STM32H7A3V(G-I)Hx";
+pub const STM32H7A3VG = @"STM32H7A3V(G-I)Hx";
 
-const STM32F334R6 = @"STM32F334R(6-8)Tx";
+pub const STM32F334R6 = @"STM32F334R(6-8)Tx";
 
-const STM32H573MI = STM32H573MIYxQ;
+pub const STM32H573MI = STM32H573MIYxQ;
 
-const STM32F101T8 = @"STM32F101T(8-B)Ux";
+pub const STM32F101T8 = @"STM32F101T(8-B)Ux";
 
-const STM32F103VD = @"STM32F103V(C-D-E)Hx";
+pub const STM32F103VD = @"STM32F103V(C-D-E)Hx";
 
-const @"STM32L151CB-A" = @"STM32L151C(6-8-B)TxA";
+pub const @"STM32L151CB-A" = @"STM32L151C(6-8-B)TxA";
 
-const STM32H563II = STM32H563IIKx;
+pub const STM32H563II = STM32H563IIKx;
 
-const STM32L021D4 = STM32L021D4Px;
+pub const STM32L021D4 = STM32L021D4Px;
 
-const STM32U575AI = STM32U575AIIx;
+pub const STM32U575AI = STM32U575AIIx;
 
-const STM32H7B0RB = STM32H7B0RBTx;
+pub const STM32H7B0RB = STM32H7B0RBTx;
 
-const STM32G041K8 = @"STM32G041K(6-8)Tx";
+pub const STM32G041K8 = @"STM32G041K(6-8)Tx";
 
-const STM32F302ZE = @"STM32F302Z(D-E)Tx";
+pub const STM32F302ZE = @"STM32F302Z(D-E)Tx";
 
-const STM32H735VG = STM32H735VGHx;
+pub const STM32H735VG = STM32H735VGHx;
 
-const STM32F479NG = @"STM32F479N(G-I)Hx";
+pub const STM32F479NG = @"STM32F479N(G-I)Hx";
 
-const STM32WLE4CC = STM32WLE4CCUx;
+pub const STM32WLE4CC = STM32WLE4CCUx;
 
-const STM32F302VD = @"STM32F302V(D-E)Hx";
+pub const STM32F302VD = @"STM32F302V(D-E)Hx";
 
-const STM32F412VE = @"STM32F412V(E-G)Hx";
+pub const STM32F412VE = @"STM32F412V(E-G)Hx";
 
-const STM32F103VC = @"STM32F103V(C-D-E)Hx";
+pub const STM32F103VC = @"STM32F103V(C-D-E)Hx";
 
-const STM32U595VJ = STM32U595VJTx;
+pub const STM32U595VJ = STM32U595VJTx;
 
-const STM32H562ZI = STM32H562ZITx;
+pub const STM32H562ZI = STM32H562ZITx;
 
-const STM32U031K4 = STM32U031K4Ux;
+pub const STM32U031K4 = STM32U031K4Ux;
 
-const STM32WLE4JC = STM32WLE4JCIx;
+pub const STM32WLE4JC = STM32WLE4JCIx;
 
-const STM32F051R4 = STM32F051R4Tx;
+pub const STM32F051R4 = STM32F051R4Tx;
 
-const STM32F103R8 = @"STM32F103R(8-B)Hx";
+pub const STM32F103R8 = @"STM32F103R(8-B)Hx";
 
-const STM32G031K4 = @"STM32G031K(4-6-8)Tx";
+pub const STM32G031K4 = @"STM32G031K(4-6-8)Tx";
 
-const STM32F303C6 = @"STM32F303C(6-8)Tx";
+pub const STM32F303C6 = @"STM32F303C(6-8)Tx";
 
-const STM32G474VB = @"STM32G474V(B-C-E)Hx";
+pub const STM32G474VB = @"STM32G474V(B-C-E)Hx";
 
-const STM32F765IG = @"STM32F765I(G-I)Kx";
+pub const STM32F765IG = @"STM32F765I(G-I)Kx";
 
-const STM32WBA55UE = STM32WBA55UEIx;
+pub const STM32WBA55UE = STM32WBA55UEIx;
 
-const STM32G081EB = STM32G081EBYx;
+pub const STM32G081EB = STM32G081EBYx;
 
-const STM32U083RC = STM32U083RCIx;
+pub const STM32U083RC = STM32U083RCIx;
 
-const STM32U599ZJ = STM32U599ZJTxQ;
+pub const STM32U599ZJ = STM32U599ZJTxQ;
 
-const STM32F103RB = @"STM32F103R(8-B)Hx";
+pub const STM32F103RB = @"STM32F103R(8-B)Hx";
 
-const STM32F100ZC = @"STM32F100Z(C-D-E)Tx";
+pub const STM32F100ZC = @"STM32F100Z(C-D-E)Tx";
 
-const @"STM32L152VD-X" = STM32L152VDTxX;
+pub const @"STM32L152VD-X" = STM32L152VDTxX;
 
-const STM32U545NE = STM32U545NEYxQ;
+pub const STM32U545NE = STM32U545NEYxQ;
 
-const STM32L4R5ZG = @"STM32L4R5Z(G-I)Tx";
+pub const STM32L4R5ZG = @"STM32L4R5Z(G-I)Tx";
 
-const STM32F051C4 = STM32F051C4Tx;
+pub const STM32F051C4 = STM32F051C4Tx;
 
-const STM32U575VI = STM32U575VITx;
+pub const STM32U575VI = STM32U575VITx;
 
-const STM32F302R6 = @"STM32F302R(6-8)Tx";
+pub const STM32F302R6 = @"STM32F302R(6-8)Tx";
 
-const STM32U073RB = STM32U073RBIx;
+pub const STM32U073RB = STM32U073RBIx;
 
-const STM32H742AG = @"STM32H742A(G-I)Ix";
+pub const STM32H742AG = @"STM32H742A(G-I)Ix";
 
-const STM32U575AG = STM32U575AGIx;
+pub const STM32U575AG = STM32U575AGIx;
 
-const STM32L496ZG = @"STM32L496Z(E-G)Tx";
+pub const STM32L496ZG = @"STM32L496Z(E-G)Tx";
 
-const STM32F412VG = @"STM32F412V(E-G)Hx";
+pub const STM32F412VG = @"STM32F412V(E-G)Hx";
 
-const STM32F469AI = @"STM32F469A(E-G-I)Hx";
+pub const STM32F469AI = @"STM32F469A(E-G-I)Hx";
 
-const STM32G031F8 = @"STM32G031F(4-6-8)Px";
+pub const STM32G031F8 = @"STM32G031F(4-6-8)Px";
 
-const @"STM32L152RC-A" = STM32L152RCTxA;
+pub const @"STM32L152RC-A" = STM32L152RCTxA;
 
-const STM32L162ZC = STM32L162ZCTx;
+pub const STM32L162ZC = STM32L162ZCTx;
 
-const STM32G0B0VE = STM32G0B0VETx;
+pub const STM32G0B0VE = STM32G0B0VETx;
 
-const STM32L4R7AI = STM32L4R7AIIx;
+pub const STM32L4R7AI = STM32L4R7AIIx;
 
-const STM32H750ZB = STM32H750ZBTx;
+pub const STM32H750ZB = STM32H750ZBTx;
 
-const STM32H735RG = STM32H735RGVx;
+pub const STM32H735RG = STM32H735RGVx;
 
-const STM32L4Q5CG = STM32L4Q5CGTx;
+pub const STM32L4Q5CG = STM32L4Q5CGTx;
 
-const STM32F723IE = @"STM32F723I(C-E)Kx";
+pub const STM32F723IE = @"STM32F723I(C-E)Kx";
 
-const STM32G491RE = @"STM32G491R(C-E)Ix";
+pub const STM32G491RE = @"STM32G491R(C-E)Ix";
 
-const STM32H7R7L8 = STM32H7R7L8Hx;
+pub const STM32H7R7L8 = STM32H7R7L8Hx;
 
-const STM32F101C8 = @"STM32F101C(8-B)Tx";
+pub const STM32F101C8 = @"STM32F101C(8-B)Tx";
 
-const STM32F777II = STM32F777IIKx;
+pub const STM32F777II = STM32F777IIKx;
 
-const STM32L476VG = @"STM32L476V(C-E-G)Tx";
+pub const STM32L476VG = @"STM32L476V(C-E-G)Tx";
 
-const STM32F042G4 = @"STM32F042G(4-6)Ux";
+pub const STM32F042G4 = @"STM32F042G(4-6)Ux";
 
-const STM32L031C6 = @"STM32L031C(4-6)Tx";
+pub const STM32L031C6 = @"STM32L031C(4-6)Tx";
 
-const STM32F101VC = @"STM32F101V(C-D-E)Tx";
+pub const STM32F101VC = @"STM32F101V(C-D-E)Tx";
 
-const STM32G0B1CB = @"STM32G0B1C(B-C-E)Tx";
+pub const STM32G0B1CB = @"STM32G0B1C(B-C-E)Tx";
 
-const STM32L452VE = @"STM32L452V(C-E)Ix";
+pub const STM32L452VE = @"STM32L452V(C-E)Ix";
 
-const STM32G061G6 = @"STM32G061G(6-8)Ux";
+pub const STM32G061G6 = @"STM32G061G(6-8)Ux";
 
-const STM32F410TB = @"STM32F410T(8-B)Yx";
+pub const STM32F410TB = @"STM32F410T(8-B)Yx";
 
-const STM32WL55CC = STM32WL55CCUx;
+pub const STM32WL55CC = STM32WL55CCUx;
 
-const STM32L462RE = STM32L462REIx;
+pub const STM32L462RE = STM32L462REIx;
 
-const STM32U545JE = STM32U545JEYxQ;
+pub const STM32U545JE = STM32U545JEYxQ;
 
-const STM32F412ZG = @"STM32F412Z(E-G)Jx";
+pub const STM32F412ZG = @"STM32F412Z(E-G)Jx";
 
-const STM32H7R7I8 = STM32H7R7I8Kx;
+pub const STM32H7R7I8 = STM32H7R7I8Kx;
 
-const STM32H7A3AI = @"STM32H7A3A(G-I)IxQ";
+pub const STM32H7A3AI = @"STM32H7A3A(G-I)IxQ";
 
-const STM32U073C8 = STM32U073C8Tx;
+pub const STM32U073C8 = STM32U073C8Tx;
 
-const STM32G0B0CE = STM32G0B0CETx;
+pub const STM32G0B0CE = STM32G0B0CETx;
 
-const STM32F101RE = @"STM32F101R(C-D-E)Tx";
+pub const STM32F101RE = @"STM32F101R(C-D-E)Tx";
 
-const STM32G474PB = @"STM32G474P(B-C-E)Ix";
+pub const STM32G474PB = @"STM32G474P(B-C-E)Ix";
 
-const STM32F030R8 = STM32F030R8Tx;
+pub const STM32F030R8 = STM32F030R8Tx;
 
-const STM32WBA50KG = STM32WBA50KGUx;
+pub const STM32WBA50KG = STM32WBA50KGUx;
 
-const STM32L562ZE = STM32L562ZETx;
+pub const STM32L562ZE = STM32L562ZETx;
 
-const STM32F410C8 = @"STM32F410C(8-B)Tx";
+pub const STM32F410C8 = @"STM32F410C(8-B)Tx";
 
-const STM32U535VE = STM32U535VEIx;
+pub const STM32U535VE = STM32U535VEIx;
 
-const STM32U083KC = STM32U083KCUx;
+pub const STM32U083KC = STM32U083KCUx;
 
-const STM32H562RI = STM32H562RITx;
+pub const STM32H562RI = STM32H562RITx;
 
-const STM32L4P5QE = @"STM32L4P5Q(G-E)Ix";
+pub const STM32L4P5QE = @"STM32L4P5Q(G-E)Ix";
 
-const STM32G081RB = STM32G081RBIx;
+pub const STM32G081RB = STM32G081RBIx;
 
-const STM32F446MC = @"STM32F446M(C-E)Yx";
+pub const STM32F446MC = @"STM32F446M(C-E)Yx";
 
-const STM32G050K8 = STM32G050K8Tx;
+pub const STM32G050K8 = STM32G050K8Tx;
 
-const STM32L052C8 = @"STM32L052C(6-8)Tx";
+pub const STM32L052C8 = @"STM32L052C(6-8)Tx";
 
-const STM32L162RC = STM32L162RCTx;
+pub const STM32L162RC = STM32L162RCTx;
 
-const STM32U073CC = STM32U073CCTx;
+pub const STM32U073CC = STM32U073CCTx;
 
-const STM32G474CE = @"STM32G474C(B-C-E)Tx";
+pub const STM32G474CE = @"STM32G474C(B-C-E)Tx";
 
-const STM32L4R9ZI = @"STM32L4R9Z(G-I)Jx";
+pub const STM32L4R9ZI = @"STM32L4R9Z(G-I)Jx";
 
-const STM32L486QG = STM32L486QGIx;
+pub const STM32L486QG = STM32L486QGIx;
 
-const STM32F746ZE = @"STM32F746Z(E-G)Yx";
+pub const STM32F746ZE = @"STM32F746Z(E-G)Yx";
 
-const STM32H750IB = STM32H750IBKx;
+pub const STM32H750IB = STM32H750IBKx;
 
-const STM32F765BG = @"STM32F765B(G-I)Tx";
+pub const STM32F765BG = @"STM32F765B(G-I)Tx";
 
-const STM32WLE5JB = STM32WLE5JBIx;
+pub const STM32WLE5JB = STM32WLE5JBIx;
 
-const STM32F427II = @"STM32F427I(G-I)Hx";
+pub const STM32F427II = @"STM32F427I(G-I)Hx";
 
-const STM32U535RB = STM32U535RBIx;
+pub const STM32U535RB = STM32U535RBIx;
 
-const STM32L151RE = STM32L151RETx;
+pub const STM32L151RE = STM32L151RETx;
 
-const STM32G471VC = @"STM32G471V(C-E)Hx";
+pub const STM32G471VC = @"STM32G471V(C-E)Hx";
 
-const STM32L442KC = STM32L442KCUx;
+pub const STM32L442KC = STM32L442KCUx;
 
-const STM32H7S7A8 = STM32H7S7A8Ix;
+pub const STM32H7S7A8 = STM32H7S7A8Ix;
 
-const STM32U599VJ = STM32U599VJTx;
+pub const STM32U599VJ = STM32U599VJTx;
 
-const STM32G0C1MC = @"STM32G0C1M(C-E)Tx";
+pub const STM32G0C1MC = @"STM32G0C1M(C-E)Tx";
 
-const STM32F413CG = @"STM32F413C(G-H)Ux";
+pub const STM32F413CG = @"STM32F413C(G-H)Ux";
 
-const STM32H562II = STM32H562IIKx;
+pub const STM32H562II = STM32H562IIKx;
 
-const STM32F101ZD = @"STM32F101Z(C-D-E)Tx";
+pub const STM32F101ZD = @"STM32F101Z(C-D-E)Tx";
 
-const STM32L4R5QG = @"STM32L4R5Q(G-I)Ix";
+pub const STM32L4R5QG = @"STM32L4R5Q(G-I)Ix";
 
-const STM32F302VE = @"STM32F302V(D-E)Hx";
+pub const STM32F302VE = @"STM32F302V(D-E)Hx";
 
-const STM32U073M8 = STM32U073M8Ix;
+pub const STM32U073M8 = STM32U073M8Ix;
 
-const STM32F746BE = @"STM32F746B(E-G)Tx";
+pub const STM32F746BE = @"STM32F746B(E-G)Tx";
 
-const STM32H7A3RI = @"STM32H7A3R(G-I)Tx";
+pub const STM32H7A3RI = @"STM32H7A3R(G-I)Tx";
 
-const STM32F732ZE = STM32F732ZETx;
+pub const STM32F732ZE = STM32F732ZETx;
 
-const STM32L4R7ZI = STM32L4R7ZITx;
+pub const STM32L4R7ZI = STM32L4R7ZITx;
 
-const STM32L152R8 = @"STM32L152R(6-8-B)Hx";
+pub const STM32L152R8 = @"STM32L152R(6-8-B)Hx";
 
-const STM32G0B1KC = @"STM32G0B1K(B-C-E)Tx";
+pub const STM32G0B1KC = @"STM32G0B1K(B-C-E)Tx";
 
-const STM32F102CB = @"STM32F102C(8-B)Tx";
+pub const STM32F102CB = @"STM32F102C(8-B)Tx";
 
-const STM32H743II = STM32H743IIKx;
+pub const STM32H743II = STM32H743IIKx;
 
-const STM32F100ZE = @"STM32F100Z(C-D-E)Tx";
+pub const STM32F100ZE = @"STM32F100Z(C-D-E)Tx";
 
-const STM32H743BG = STM32H743BGTx;
+pub const STM32H743BG = STM32H743BGTx;
 
-const STM32H742BI = @"STM32H742B(G-I)Tx";
+pub const STM32H742BI = @"STM32H742B(G-I)Tx";
 
-const STM32F101R6 = @"STM32F101R(4-6)Tx";
+pub const STM32F101R6 = @"STM32F101R(4-6)Tx";
 
-const STM32F205ZF = @"STM32F205Z(C-E-F-G)Tx";
+pub const STM32F205ZF = @"STM32F205Z(C-E-F-G)Tx";
 
-const STM32L476JG = @"STM32L476J(E-G)Yx";
+pub const STM32L476JG = @"STM32L476J(E-G)Yx";
 
-const STM32F722VE = @"STM32F722V(C-E)Tx";
+pub const STM32F722VE = @"STM32F722V(C-E)Tx";
 
-const STM32F101RB = @"STM32F101R(8-B)Tx";
+pub const STM32F101RB = @"STM32F101R(8-B)Tx";
 
-const STM32U073KB = STM32U073KBUx;
+pub const STM32U073KB = STM32U073KBUx;
 
-const STM32H523RE = STM32H523RETx;
+pub const STM32H523RE = STM32H523RETx;
 
-const STM32F101TB = @"STM32F101T(8-B)Ux";
+pub const STM32F101TB = @"STM32F101T(8-B)Ux";
 
-const STM32F722ZE = @"STM32F722Z(C-E)Tx";
+pub const STM32F722ZE = @"STM32F722Z(C-E)Tx";
 
-const STM32G030C6 = @"STM32G030C(6-8)Tx";
+pub const STM32G030C6 = @"STM32G030C(6-8)Tx";
 
-const STM32L071K8 = STM32L071K8Ux;
+pub const STM32L071K8 = STM32L071K8Ux;
 
-const STM32G473RE = @"STM32G473R(B-C-E)Tx";
+pub const STM32G473RE = @"STM32G473R(B-C-E)Tx";
 
-const STM32F411CE = @"STM32F411C(C-E)Ux";
+pub const STM32F411CE = @"STM32F411C(C-E)Ux";
 
-const STM32H747BG = STM32H747BGTx;
+pub const STM32H747BG = STM32H747BGTx;
 
-const STM32L062K8 = STM32L062K8Tx;
+pub const STM32L062K8 = STM32L062K8Tx;
 
-const STM32F427AG = @"STM32F427A(G-I)Hx";
+pub const STM32F427AG = @"STM32F427A(G-I)Hx";
 
-const STM32L4S5QI = STM32L4S5QIIx;
+pub const STM32L4S5QI = STM32L4S5QIIx;
 
-const STM32L4P5ZE = @"STM32L4P5Z(G-E)Tx";
+pub const STM32L4P5ZE = @"STM32L4P5Z(G-E)Tx";
 
-const STM32F101V8 = @"STM32F101V(8-B)Tx";
+pub const STM32F101V8 = @"STM32F101V(8-B)Tx";
 
-const STM32G473PB = @"STM32G473P(B-C-E)Ix";
+pub const STM32G473PB = @"STM32G473P(B-C-E)Ix";
 
-const STM32G0B1RC = @"STM32G0B1R(B-C-E)IxN";
+pub const STM32G0B1RC = @"STM32G0B1R(B-C-E)IxN";
 
-const STM32L151RB = @"STM32L151R(6-8-B)Hx";
+pub const STM32L151RB = @"STM32L151R(6-8-B)Hx";
 
-const STM32F031C6 = @"STM32F031C(4-6)Tx";
+pub const STM32F031C6 = @"STM32F031C(4-6)Tx";
 
-const STM32G431MB = @"STM32G431M(6-8-B)Tx";
+pub const STM32G431MB = @"STM32G431M(6-8-B)Tx";
 
-const STM32F417IE = @"STM32F417I(E-G)Hx";
+pub const STM32F417IE = @"STM32F417I(E-G)Hx";
 
-const STM32F373C8 = @"STM32F373C(8-B-C)Tx";
+pub const STM32F373C8 = @"STM32F373C(8-B-C)Tx";
 
-const STM32G471RE = @"STM32G471R(C-E)Tx";
+pub const STM32G471RE = @"STM32G471R(C-E)Tx";
 
-const STM32L433CB = @"STM32L433C(B-C)Tx";
+pub const STM32L433CB = @"STM32L433C(B-C)Tx";
 
-const STM32F042G6 = @"STM32F042G(4-6)Ux";
+pub const STM32F042G6 = @"STM32F042G(4-6)Ux";
 
-const STM32H562IG = STM32H562IGKx;
+pub const STM32H562IG = STM32H562IGKx;
 
-const STM32G041C6 = @"STM32G041C(6-8)Tx";
+pub const STM32G041C6 = @"STM32G041C(6-8)Tx";
 
-const STM32F410CB = @"STM32F410C(8-B)Tx";
+pub const STM32F410CB = @"STM32F410C(8-B)Tx";
 
-const STM32F205VC = @"STM32F205V(B-C-E-F-G)Tx";
+pub const STM32F205VC = @"STM32F205V(B-C-E-F-G)Tx";
 
-const STM32F103ZG = @"STM32F103Z(F-G)Hx";
+pub const STM32F103ZG = @"STM32F103Z(F-G)Hx";
 
-const STM32L151VB = @"STM32L151V(8-B)Hx";
+pub const STM32L151VB = @"STM32L151V(8-B)Hx";
 
-const STM32L431VC = STM32L431VCIx;
+pub const STM32L431VC = STM32L431VCIx;
 
-const STM32H7R3Z8 = STM32H7R3Z8Jx;
+pub const STM32H7R3Z8 = STM32H7R3Z8Jx;
 
-const STM32WB30CE = STM32WB30CEUxA;
+pub const STM32WB30CE = STM32WB30CEUxA;
 
-const STM32L552QC = @"STM32L552Q(C-E)IxQ";
+pub const STM32L552QC = @"STM32L552Q(C-E)IxQ";
 
-const STM32F746ZG = @"STM32F746Z(E-G)Yx";
+pub const STM32F746ZG = @"STM32F746Z(E-G)Yx";
 
-const STM32F334C6 = @"STM32F334C(4-6-8)Tx";
+pub const STM32F334C6 = @"STM32F334C(4-6-8)Tx";
 
-const STM32L053C8 = @"STM32L053C(6-8)Tx";
+pub const STM32L053C8 = @"STM32L053C(6-8)Tx";
 
-const STM32L433CC = @"STM32L433C(B-C)Tx";
+pub const STM32L433CC = @"STM32L433C(B-C)Tx";
 
-const STM32G0B1NE = STM32G0B1NEYx;
+pub const STM32G0B1NE = STM32G0B1NEYx;
 
-const STM32L151UC = STM32L151UCYx;
+pub const STM32L151UC = STM32L151UCYx;
 
-const STM32H745IG = STM32H745IGKx;
+pub const STM32H745IG = STM32H745IGKx;
 
-const STM32F031C4 = @"STM32F031C(4-6)Tx";
+pub const STM32F031C4 = @"STM32F031C(4-6)Tx";
 
-const STM32F072C8 = @"STM32F072C(8-B)Tx";
+pub const STM32F072C8 = @"STM32F072C(8-B)Tx";
 
-const STM32F101T4 = @"STM32F101T(4-6)Ux";
+pub const STM32F101T4 = @"STM32F101T(4-6)Ux";
 
-const STM32F439AI = STM32F439AIHx;
+pub const STM32F439AI = STM32F439AIHx;
 
-const STM32WLE5JC = STM32WLE5JCIx;
+pub const STM32WLE5JC = STM32WLE5JCIx;
 
-const STM32U535CC = STM32U535CCTx;
+pub const STM32U535CC = STM32U535CCTx;
 
-const STM32H562AG = STM32H562AGIx;
+pub const STM32H562AG = STM32H562AGIx;
 
-const STM32G484ME = STM32G484METx;
+pub const STM32G484ME = STM32G484METx;
 
-const STM32L4R9VG = @"STM32L4R9V(G-I)Tx";
+pub const STM32L4R9VG = @"STM32L4R9V(G-I)Tx";
 
-const STM32F479AG = @"STM32F479A(G-I)Hx";
+pub const STM32F479AG = @"STM32F479A(G-I)Hx";
 
-const STM32H7B3VI = STM32H7B3VIHx;
+pub const STM32H7B3VI = STM32H7B3VIHx;
 
-const STM32U083MC = STM32U083MCIx;
+pub const STM32U083MC = STM32U083MCIx;
 
-const STM32L471VG = @"STM32L471V(E-G)Tx";
+pub const STM32L471VG = @"STM32L471V(E-G)Tx";
 
-const STM32H573ZI = STM32H573ZITx;
+pub const STM32H573ZI = STM32H573ZITx;
 
-const STM32L562QE = STM32L562QEIx;
+pub const STM32L562QE = STM32L562QEIx;
 
-const STM32F415ZG = STM32F415ZGTx;
+pub const STM32F415ZG = STM32F415ZGTx;
 
-const STM32F415VG = STM32F415VGTx;
+pub const STM32F415VG = STM32F415VGTx;
 
-const STM32U5A5QI = STM32U5A5QIIxQ;
+pub const STM32U5A5QI = STM32U5A5QIIxQ;
 
-const STM32F100R4 = @"STM32F100R(4-6)Hx";
+pub const STM32F100R4 = @"STM32F100R(4-6)Hx";
 
-const STM32L072CZ = @"STM32L072C(B-Z)Tx";
+pub const STM32L072CZ = @"STM32L072C(B-Z)Tx";
 
-const STM32H573II = STM32H573IIKx;
+pub const STM32H573II = STM32H573IIKx;
 
-const STM32G0B1RE = @"STM32G0B1R(B-C-E)IxN";
+pub const STM32G0B1RE = @"STM32G0B1R(B-C-E)IxN";
 
-const @"STM32L162RC-A" = STM32L162RCTxA;
+pub const @"STM32L162RC-A" = STM32L162RCTxA;
 
-const STM32H7A3NG = @"STM32H7A3N(G-I)Hx";
+pub const STM32H7A3NG = @"STM32H7A3N(G-I)Hx";
 
-const STM32L4R9AI = @"STM32L4R9A(G-I)Ix";
+pub const STM32L4R9AI = @"STM32L4R9A(G-I)Ix";
 
-const STM32F101VB = @"STM32F101V(8-B)Tx";
+pub const STM32F101VB = @"STM32F101V(8-B)Tx";
 
-const STM32H730IB = STM32H730IBKxQ;
+pub const STM32H730IB = STM32H730IBKxQ;
 
-const STM32F410RB = @"STM32F410R(8-B)Ix";
+pub const STM32F410RB = @"STM32F410R(8-B)Ix";
 
-const STM32F303ZD = @"STM32F303Z(D-E)Tx";
+pub const STM32F303ZD = @"STM32F303Z(D-E)Tx";
 
-const STM32G473VB = @"STM32G473V(B-C-E)Hx";
+pub const STM32G473VB = @"STM32G473V(B-C-E)Hx";
 
-const STM32F411RC = @"STM32F411R(C-E)Tx";
+pub const STM32F411RC = @"STM32F411R(C-E)Tx";
 
-const STM32G473QE = @"STM32G473Q(B-C-E)Tx";
+pub const STM32G473QE = @"STM32G473Q(B-C-E)Tx";
 
-const STM32F413RH = @"STM32F413R(G-H)Tx";
+pub const STM32F413RH = @"STM32F413R(G-H)Tx";
 
-const STM32G491VE = @"STM32G491V(C-E)Tx";
+pub const STM32G491VE = @"STM32G491V(C-E)Tx";
 
-const STM32F746NG = STM32F746NGHx;
+pub const STM32F746NG = STM32F746NGHx;
 
-const STM32F401VC = @"STM32F401V(B-C)Hx";
+pub const STM32F401VC = @"STM32F401V(B-C)Hx";
 
-const STM32F091VC = @"STM32F091V(B-C)Tx";
+pub const STM32F091VC = @"STM32F091V(B-C)Tx";
 
-const STM32F405RG = STM32F405RGTx;
+pub const STM32F405RG = STM32F405RGTx;
 
-const STM32H757ZI = STM32H757ZIYx;
+pub const STM32H757ZI = STM32H757ZIYx;
 
-const @"STM32L152CB-A" = @"STM32L152C(6-8-B)TxA";
+pub const @"STM32L152CB-A" = @"STM32L152C(6-8-B)TxA";
 
-const STM32L083CB = @"STM32L083C(B-Z)Tx";
+pub const STM32L083CB = @"STM32L083C(B-Z)Tx";
 
-const STM32H747AI = @"STM32H747A(G-I)Ix";
+pub const STM32H747AI = @"STM32H747A(G-I)Ix";
 
-const STM32L4R9ZG = @"STM32L4R9Z(G-I)Jx";
+pub const STM32L4R9ZG = @"STM32L4R9Z(G-I)Jx";
 
-const STM32U5F9VJ = STM32U5F9VJTxQ;
+pub const STM32U5F9VJ = STM32U5F9VJTxQ;
 
-const STM32F479VI = @"STM32F479V(G-I)Tx";
+pub const STM32F479VI = @"STM32F479V(G-I)Tx";
 
-const STM32F030CC = STM32F030CCTx;
+pub const STM32F030CC = STM32F030CCTx;
 
-const STM32F723ZE = @"STM32F723Z(C-E)Ix";
+pub const STM32F723ZE = @"STM32F723Z(C-E)Ix";
 
-const STM32F105VC = @"STM32F105V(8-B-C)Tx";
+pub const STM32F105VC = @"STM32F105V(8-B-C)Tx";
 
-const STM32G081GB = STM32G081GBUx;
+pub const STM32G081GB = STM32G081GBUx;
 
-const STM32G483VE = STM32G483VEHx;
+pub const STM32G483VE = STM32G483VEHx;
 
-const STM32H562AI = STM32H562AIIx;
+pub const STM32H562AI = STM32H562AIIx;
 
-const STM32F091CC = @"STM32F091C(B-C)Tx";
+pub const STM32F091CC = @"STM32F091C(B-C)Tx";
 
-const STM32G081CB = STM32G081CBTx;
+pub const STM32G081CB = STM32G081CBTx;
 
-const STM32L562VE = STM32L562VETx;
+pub const STM32L562VE = STM32L562VETx;
 
-const STM32G471QC = @"STM32G471Q(C-E)Tx";
+pub const STM32G471QC = @"STM32G471Q(C-E)Tx";
 
-const STM32L4A6ZG = STM32L4A6ZGTx;
+pub const STM32L4A6ZG = STM32L4A6ZGTx;
 
-const STM32H745ZI = STM32H745ZITx;
+pub const STM32H745ZI = STM32H745ZITx;
 
-const STM32G474CC = @"STM32G474C(B-C-E)Tx";
+pub const STM32G474CC = @"STM32G474C(B-C-E)Tx";
 
-const STM32F746VE = @"STM32F746V(E-G)Hx";
+pub const STM32F746VE = @"STM32F746V(E-G)Hx";
 
-const STM32WLE5CC = STM32WLE5CCUx;
+pub const STM32WLE5CC = STM32WLE5CCUx;
 
-const STM32F429BG = @"STM32F429B(E-G-I)Tx";
+pub const STM32F429BG = @"STM32F429B(E-G-I)Tx";
 
-const STM32F378RC = STM32F378RCTx;
+pub const STM32F378RC = STM32F378RCTx;
 
-const STM32L152C6 = @"STM32L152C(6-8-B)Tx";
+pub const STM32L152C6 = @"STM32L152C(6-8-B)Tx";
 
-const STM32U031G8 = STM32U031G8Yx;
+pub const STM32U031G8 = STM32U031G8Yx;
 
-const STM32L422RB = STM32L422RBIx;
+pub const STM32L422RB = STM32L422RBIx;
 
-const STM32G030C8 = @"STM32G030C(6-8)Tx";
+pub const STM32G030C8 = @"STM32G030C(6-8)Tx";
 
-const STM32G070KB = STM32G070KBTx;
+pub const STM32G070KB = STM32G070KBTx;
 
-const STM32F413MG = @"STM32F413M(G-H)Yx";
+pub const STM32F413MG = @"STM32F413M(G-H)Yx";
 
-const STM32L152VD = STM32L152VDTx;
+pub const STM32L152VD = STM32L152VDTx;
 
-const STM32U5G9BJ = STM32U5G9BJYxQ;
+pub const STM32U5G9BJ = STM32U5G9BJYxQ;
 
-const STM32F101C6 = @"STM32F101C(4-6)Tx";
+pub const STM32F101C6 = @"STM32F101C(4-6)Tx";
 
-const STM32F303VB = @"STM32F303V(B-C)Tx";
+pub const STM32F303VB = @"STM32F303V(B-C)Tx";
 
-const STM32F207VF = @"STM32F207V(C-E-F-G)Tx";
+pub const STM32F207VF = @"STM32F207V(C-E-F-G)Tx";
 
-const STM32H7S3V8 = STM32H7S3V8Hx;
+pub const STM32H7S3V8 = STM32H7S3V8Hx;
 
-const STM32F103C6 = @"STM32F103C(4-6)Tx";
+pub const STM32F103C6 = @"STM32F103C(4-6)Tx";
 
-const STM32H7B0AB = STM32H7B0ABIxQ;
+pub const STM32H7B0AB = STM32H7B0ABIxQ;
 
-const @"STM32L151V8-A" = @"STM32L151V(8-B)HxA";
+pub const @"STM32L151V8-A" = @"STM32L151V(8-B)HxA";
 
-const STM32F765BI = @"STM32F765B(G-I)Tx";
+pub const STM32F765BI = @"STM32F765B(G-I)Tx";
 
-const STM32F078CB = STM32F078CBTx;
+pub const STM32F078CB = STM32F078CBTx;
 
-const @"STM32L152VC-A" = STM32L152VCTxA;
+pub const @"STM32L152VC-A" = STM32L152VCTxA;
 
-const STM32U585AI = STM32U585AIIx;
+pub const STM32U585AI = STM32U585AIIx;
 
-const STM32H743AI = @"STM32H743A(G-I)Ix";
+pub const STM32H743AI = @"STM32H743A(G-I)Ix";
 
-const STM32L496VE = @"STM32L496V(E-G)Tx";
+pub const STM32L496VE = @"STM32L496V(E-G)Tx";
 
-const STM32F429NE = @"STM32F429N(E-G)Hx";
+pub const STM32F429NE = @"STM32F429N(E-G)Hx";
 
-const STM32F072V8 = @"STM32F072V(8-B)Hx";
+pub const STM32F072V8 = @"STM32F072V(8-B)Hx";
 
-const STM32G483QE = STM32G483QETx;
+pub const STM32G483QE = STM32G483QETx;
 
-const STM32F101R8 = @"STM32F101R(8-B)Tx";
+pub const STM32F101R8 = @"STM32F101R(8-B)Tx";
 
-const STM32L152ZE = STM32L152ZETx;
+pub const STM32L152ZE = STM32L152ZETx;
 
-const STM32L151VC = STM32L151VCHx;
+pub const STM32L151VC = STM32L151VCHx;
 
-const STM32G491VC = @"STM32G491V(C-E)Tx";
+pub const STM32G491VC = @"STM32G491V(C-E)Tx";
 
-const STM32F303RE = @"STM32F303R(D-E)Tx";
+pub const STM32F303RE = @"STM32F303R(D-E)Tx";
 
-const STM32L451VE = @"STM32L451V(C-E)Ix";
+pub const STM32L451VE = @"STM32L451V(C-E)Ix";
 
-const STM32L041C6 = @"STM32L041C(4-6)Tx";
+pub const STM32L041C6 = @"STM32L041C(4-6)Tx";
 
-const STM32G473VC = @"STM32G473V(B-C-E)Hx";
+pub const STM32G473VC = @"STM32G473V(B-C-E)Hx";
 
-const STM32F042C6 = @"STM32F042C(4-6)Tx";
+pub const STM32F042C6 = @"STM32F042C(4-6)Tx";
 
-const STM32WB15CC = STM32WB15CCUx;
+pub const STM32WB15CC = STM32WB15CCUx;
 
-const STM32H7A3LI = @"STM32H7A3L(G-I)HxQ";
+pub const STM32H7A3LI = @"STM32H7A3L(G-I)HxQ";
 
-const STM32F100C6 = @"STM32F100C(4-6)Tx";
+pub const STM32F100C6 = @"STM32F100C(4-6)Tx";
 
-const STM32G030K6 = @"STM32G030K(6-8)Tx";
+pub const STM32G030K6 = @"STM32G030K(6-8)Tx";
 
-const STM32F429ZE = @"STM32F429Z(E-G)Tx";
+pub const STM32F429ZE = @"STM32F429Z(E-G)Tx";
 
-const STM32H7A3II = @"STM32H7A3I(G-I)Kx";
+pub const STM32H7A3II = @"STM32H7A3I(G-I)Kx";
 
-const STM32F405ZG = STM32F405ZGTx;
+pub const STM32F405ZG = STM32F405ZGTx;
 
-const STM32F439ZG = @"STM32F439Z(G-I)Tx";
+pub const STM32F439ZG = @"STM32F439Z(G-I)Tx";
 
-const STM32L4P5CE = @"STM32L4P5C(G-E)Tx";
+pub const STM32L4P5CE = @"STM32L4P5C(G-E)Tx";
 
-const STM32L4S7AI = STM32L4S7AIIx;
+pub const STM32L4S7AI = STM32L4S7AIIx;
 
-const STM32F439VI = @"STM32F439V(G-I)Tx";
+pub const STM32F439VI = @"STM32F439V(G-I)Tx";
 
-const STM32F334C8 = @"STM32F334C(4-6-8)Tx";
+pub const STM32F334C8 = @"STM32F334C(4-6-8)Tx";
 
-const STM32G050F6 = STM32G050F6Px;
+pub const STM32G050F6 = STM32G050F6Px;
 
-const @"STM32L152C8-A" = @"STM32L152C(6-8-B)TxA";
+pub const @"STM32L152C8-A" = @"STM32L152C(6-8-B)TxA";
 
-const STM32H7R3V8 = STM32H7R3V8Hx;
+pub const STM32H7R3V8 = STM32H7R3V8Hx;
 
-const STM32F051R8 = STM32F051R8Hx;
+pub const STM32F051R8 = STM32F051R8Hx;
 
-const STM32G431R6 = @"STM32G431R(6-8-B)Ix";
+pub const STM32G431R6 = @"STM32G431R(6-8-B)Ix";
 
-const STM32F100VC = @"STM32F100V(C-D-E)Tx";
+pub const STM32F100VC = @"STM32F100V(C-D-E)Tx";
 
-const STM32H723VG = STM32H723VGHx;
+pub const STM32H723VG = STM32H723VGHx;
 
-const STM32G051C8 = @"STM32G051C(6-8)Tx";
+pub const STM32G051C8 = @"STM32G051C(6-8)Tx";
 
-const STM32U595AI = STM32U595AIHx;
+pub const STM32U595AI = STM32U595AIHx;
 
-const STM32L422CB = STM32L422CBTx;
+pub const STM32L422CB = STM32L422CBTx;
 
-const STM32F100CB = @"STM32F100C(8-B)Tx";
+pub const STM32F100CB = @"STM32F100C(8-B)Tx";
 
-const STM32L552ZC = @"STM32L552Z(C-E)TxQ";
+pub const STM32L552ZC = @"STM32L552Z(C-E)TxQ";
 
-const STM32F733IE = STM32F733IEKx;
+pub const STM32F733IE = STM32F733IEKx;
 
-const STM32L4R9VI = @"STM32L4R9V(G-I)Tx";
+pub const STM32L4R9VI = @"STM32L4R9V(G-I)Tx";
 
-const STM32L031K4 = @"STM32L031K(4-6)Tx";
+pub const STM32L031K4 = @"STM32L031K(4-6)Tx";
 
-const STM32F407ZG = @"STM32F407Z(E-G)Tx";
+pub const STM32F407ZG = @"STM32F407Z(E-G)Tx";
 
-const STM32U5F9ZJ = STM32U5F9ZJJxQ;
+pub const STM32U5F9ZJ = STM32U5F9ZJJxQ;
 
-const STM32U5G9NJ = STM32U5G9NJHxQ;
+pub const STM32U5G9NJ = STM32U5G9NJHxQ;
 
-const STM32L072RZ = @"STM32L072R(B-Z)Hx";
+pub const STM32L072RZ = @"STM32L072R(B-Z)Hx";
 
-const STM32H562RG = STM32H562RGTx;
+pub const STM32H562RG = STM32H562RGTx;
 
-const STM32F103ZF = @"STM32F103Z(F-G)Hx";
+pub const STM32F103ZF = @"STM32F103Z(F-G)Hx";
 
-const STM32F030F4 = STM32F030F4Px;
+pub const STM32F030F4 = STM32F030F4Px;
 
-const STM32G071C8 = @"STM32G071C(6-8-B)Tx";
+pub const STM32G071C8 = @"STM32G071C(6-8-B)Tx";
 
-const STM32F101VE = @"STM32F101V(C-D-E)Tx";
+pub const STM32F101VE = @"STM32F101V(C-D-E)Tx";
 
-const STM32L476VE = @"STM32L476V(C-E-G)Tx";
+pub const STM32L476VE = @"STM32L476V(C-E-G)Tx";
 
-const STM32F103R4 = @"STM32F103R(4-6)Hx";
+pub const STM32F103R4 = @"STM32F103R(4-6)Hx";
 
-const STM32F071C8 = @"STM32F071C(8-B)Tx";
+pub const STM32F071C8 = @"STM32F071C(8-B)Tx";
 
-const STM32L151C6 = @"STM32L151C(6-8-B)Tx";
+pub const STM32L151C6 = @"STM32L151C(6-8-B)Tx";
 
-const STM32L082KB = @"STM32L082K(B-Z)Tx";
+pub const STM32L082KB = @"STM32L082K(B-Z)Tx";
 
-const STM32G473QB = @"STM32G473Q(B-C-E)Tx";
+pub const STM32G473QB = @"STM32G473Q(B-C-E)Tx";
 
-const STM32L083V8 = STM32L083V8Ix;
+pub const STM32L083V8 = STM32L083V8Ix;
 
-const STM32F767ZI = STM32F767ZITx;
+pub const STM32F767ZI = STM32F767ZITx;
 
-const STM32H533RE = STM32H533RETx;
+pub const STM32H533RE = STM32H533RETx;
 
-const STM32L431CB = @"STM32L431C(B-C)Tx";
+pub const STM32L431CB = @"STM32L431C(B-C)Tx";
 
-const STM32WLE4C8 = STM32WLE4C8Ux;
+pub const STM32WLE4C8 = STM32WLE4C8Ux;
 
-const STM32L4S5AI = STM32L4S5AIIx;
+pub const STM32L4S5AI = STM32L4S5AIIx;
 
-const STM32H7A3LG = @"STM32H7A3L(G-I)HxQ";
+pub const STM32H7A3LG = @"STM32H7A3L(G-I)HxQ";
 
-const @"STM32L100R8-A" = @"STM32L100R(8-B)TxA";
+pub const @"STM32L100R8-A" = @"STM32L100R(8-B)TxA";
 
-const STM32H742BG = @"STM32H742B(G-I)Tx";
+pub const STM32H742BG = @"STM32H742B(G-I)Tx";
 
-const STM32G473CE = @"STM32G473C(B-C-E)Tx";
+pub const STM32G473CE = @"STM32G473C(B-C-E)Tx";
 
-const STM32L552VE = @"STM32L552V(C-E)TxQ";
+pub const STM32L552VE = @"STM32L552V(C-E)TxQ";
 
-const STM32F407VE = @"STM32F407V(E-G)Tx";
+pub const STM32F407VE = @"STM32F407V(E-G)Tx";
 
-const STM32G041G8 = @"STM32G041G(6-8)Ux";
+pub const STM32G041G8 = @"STM32G041G(6-8)Ux";
 
-const STM32G431R8 = @"STM32G431R(6-8-B)Ix";
+pub const STM32G431R8 = @"STM32G431R(6-8-B)Ix";
 
-const STM32F745ZE = @"STM32F745Z(E-G)Tx";
+pub const STM32F745ZE = @"STM32F745Z(E-G)Tx";
 
-const STM32F051K8 = STM32F051K8Tx;
+pub const STM32F051K8 = STM32F051K8Tx;
 
-const STM32F765II = @"STM32F765I(G-I)Kx";
+pub const STM32F765II = @"STM32F765I(G-I)Kx";
 
-const STM32U575OG = STM32U575OGYxQ;
+pub const STM32U575OG = STM32U575OGYxQ;
 
-const STM32F469AE = @"STM32F469A(E-G-I)Hx";
+pub const STM32F469AE = @"STM32F469A(E-G-I)Hx";
 
-const STM32G474PC = @"STM32G474P(B-C-E)Ix";
+pub const STM32G474PC = @"STM32G474P(B-C-E)Ix";
 
-const STM32F091RB = @"STM32F091R(B-C)Tx";
+pub const STM32F091RB = @"STM32F091R(B-C)Tx";
 
-const STM32WLE5J8 = STM32WLE5J8Ix;
+pub const STM32WLE5J8 = STM32WLE5J8Ix;
 
-const STM32L083CZ = @"STM32L083C(B-Z)Tx";
+pub const STM32L083CZ = @"STM32L083C(B-Z)Tx";
 
-const STM32U535NC = STM32U535NCYxQ;
+pub const STM32U535NC = STM32U535NCYxQ;
 
-const STM32L443CC = STM32L443CCFx;
+pub const STM32L443CC = STM32L443CCFx;
 
-const STM32F730V8 = STM32F730V8Tx;
+pub const STM32F730V8 = STM32F730V8Tx;
 
-const STM32L475RG = @"STM32L475R(C-E-G)Tx";
+pub const STM32L475RG = @"STM32L475R(C-E-G)Tx";
 
-const STM32L422KB = STM32L422KBTx;
+pub const STM32L422KB = STM32L422KBTx;
 
-const STM32F429AI = @"STM32F429A(G-I)Hx";
+pub const STM32F429AI = @"STM32F429A(G-I)Hx";
 
-const STM32F429IG = @"STM32F429I(E-G)Tx";
+pub const STM32F429IG = @"STM32F429I(E-G)Tx";
 
-const STM32F302RE = @"STM32F302R(D-E)Tx";
+pub const STM32F302RE = @"STM32F302R(D-E)Tx";
 
-const STM32F750Z8 = STM32F750Z8Tx;
+pub const STM32F750Z8 = STM32F750Z8Tx;
 
-const STM32F446ME = @"STM32F446M(C-E)Yx";
+pub const STM32F446ME = @"STM32F446M(C-E)Yx";
 
-const STM32G071RB = @"STM32G071R(6-8-B)Tx";
+pub const STM32G071RB = @"STM32G071R(6-8-B)Tx";
 
-const STM32L071KZ = @"STM32L071K(B-Z)Tx";
+pub const STM32L071KZ = @"STM32L071K(B-Z)Tx";
 
-const STM32WBA55CG = STM32WBA55CGUx;
+pub const STM32WBA55CG = STM32WBA55CGUx;
 
-const STM32U575RG = STM32U575RGTx;
+pub const STM32U575RG = STM32U575RGTx;
 
-const STM32G050C6 = STM32G050C6Tx;
+pub const STM32G050C6 = STM32G050C6Tx;
 
-const STM32F101ZC = @"STM32F101Z(C-D-E)Tx";
+pub const STM32F101ZC = @"STM32F101Z(C-D-E)Tx";
 
-const STM32L162RD = STM32L162RDTx;
+pub const STM32L162RD = STM32L162RDTx;
 
-const STM32WB55VG = STM32WB55VGQx;
+pub const STM32WB55VG = STM32WB55VGQx;
 
-const STM32H523RC = STM32H523RCTx;
+pub const STM32H523RC = STM32H523RCTx;
 
-const STM32H563MI = STM32H563MIYxQ;
+pub const STM32H563MI = STM32H563MIYxQ;
 
-const STM32L4R5QI = @"STM32L4R5Q(G-I)Ix";
+pub const STM32L4R5QI = @"STM32L4R5Q(G-I)Ix";
 
-const STM32F107RC = @"STM32F107R(B-C)Tx";
+pub const STM32F107RC = @"STM32F107R(B-C)Tx";
 
-const STM32L451CC = @"STM32L451C(C-E)Ux";
+pub const STM32L451CC = @"STM32L451C(C-E)Ux";
 
-const STM32U585OI = STM32U585OIYxQ;
+pub const STM32U585OI = STM32U585OIYxQ;
 
-const STM32F301K6 = @"STM32F301K(6-8)Tx";
+pub const STM32F301K6 = @"STM32F301K(6-8)Tx";
 
-const STM32F334K8 = @"STM32F334K(4-6-8)Tx";
+pub const STM32F334K8 = @"STM32F334K(4-6-8)Tx";
 
-const STM32L4P5VG = @"STM32L4P5V(G-E)Tx";
+pub const STM32L4P5VG = @"STM32L4P5V(G-E)Tx";
 
-const STM32WBA52CG = STM32WBA52CGUx;
+pub const STM32WBA52CG = STM32WBA52CGUx;
 
-const @"STM32L151RB-A" = @"STM32L151R(6-8-B)HxA";
+pub const @"STM32L151RB-A" = @"STM32L151R(6-8-B)HxA";
 
-const STM32F091VB = @"STM32F091V(B-C)Tx";
+pub const STM32F091VB = @"STM32F091V(B-C)Tx";
 
-const STM32U031G6 = STM32U031G6Yx;
+pub const STM32U031G6 = STM32U031G6Yx;
 
-const STM32F730Z8 = STM32F730Z8Tx;
+pub const STM32F730Z8 = STM32F730Z8Tx;
 
-const STM32H7B0VB = STM32H7B0VBTx;
+pub const STM32H7B0VB = STM32H7B0VBTx;
 
-const STM32F334C4 = @"STM32F334C(4-6-8)Tx";
+pub const STM32F334C4 = @"STM32F334C(4-6-8)Tx";
 
-const STM32L151QE = STM32L151QEHx;
+pub const STM32L151QE = STM32L151QEHx;
 
-const STM32F427VI = @"STM32F427V(G-I)Tx";
+pub const STM32F427VI = @"STM32F427V(G-I)Tx";
 
-const STM32H7R7Z8 = STM32H7R7Z8Jx;
+pub const STM32H7R7Z8 = STM32H7R7Z8Jx;
 
-const STM32G471RC = @"STM32G471R(C-E)Tx";
+pub const STM32G471RC = @"STM32G471R(C-E)Tx";
 
-const STM32U031F4 = STM32U031F4Px;
+pub const STM32U031F4 = STM32U031F4Px;
 
-const STM32F746BG = @"STM32F746B(E-G)Tx";
+pub const STM32F746BG = @"STM32F746B(E-G)Tx";
 
-const STM32F205ZC = @"STM32F205Z(C-E-F-G)Tx";
+pub const STM32F205ZC = @"STM32F205Z(C-E-F-G)Tx";
 
-const STM32WBA54KE = STM32WBA54KEUx;
+pub const STM32WBA54KE = STM32WBA54KEUx;
 
-const STM32G474QE = @"STM32G474Q(B-C-E)Tx";
+pub const STM32G474QE = @"STM32G474Q(B-C-E)Tx";
 
-const STM32F407VG = @"STM32F407V(E-G)Tx";
+pub const STM32F407VG = @"STM32F407V(E-G)Tx";
 
-const STM32G030J6 = STM32G030J6Mx;
+pub const STM32G030J6 = STM32G030J6Mx;
 
-const STM32F302VB = @"STM32F302V(B-C)Tx";
+pub const STM32F302VB = @"STM32F302V(B-C)Tx";
 
-const STM32WLE5CB = STM32WLE5CBUx;
+pub const STM32WLE5CB = STM32WLE5CBUx;
 
-const STM32L151QC = STM32L151QCHx;
+pub const STM32L151QC = STM32L151QCHx;
 
-const STM32F446RE = @"STM32F446R(C-E)Tx";
+pub const STM32F446RE = @"STM32F446R(C-E)Tx";
 
-const STM32L562ME = STM32L562MEYxP;
+pub const STM32L562ME = STM32L562MEYxP;
 
-const STM32F038K6 = STM32F038K6Ux;
+pub const STM32F038K6 = STM32F038K6Ux;
 
-const STM32G441RB = STM32G441RBIx;
+pub const STM32G441RB = STM32G441RBIx;
 
-const STM32L151VE = STM32L151VETx;
+pub const STM32L151VE = STM32L151VETx;
 
-const STM32G0B1MC = @"STM32G0B1M(B-C-E)Tx";
+pub const STM32G0B1MC = @"STM32G0B1M(B-C-E)Tx";
 
-const STM32U073KC = STM32U073KCUx;
+pub const STM32U073KC = STM32U073KCUx;
 
-const STM32U031C6 = STM32U031C6Tx;
+pub const STM32U031C6 = STM32U031C6Tx;
 
-const STM32G051F8 = @"STM32G051F(6-8)Px";
+pub const STM32G051F8 = @"STM32G051F(6-8)Px";
 
-const STM32L162ZE = STM32L162ZETx;
+pub const STM32L162ZE = STM32L162ZETx;
 
-const STM32G474RC = @"STM32G474R(B-C-E)Tx";
+pub const STM32G474RC = @"STM32G474R(B-C-E)Tx";
 
-const STM32L052R6 = @"STM32L052R(6-8)Hx";
+pub const STM32L052R6 = @"STM32L052R(6-8)Hx";
 
-const STM32F479AI = @"STM32F479A(G-I)Hx";
+pub const STM32F479AI = @"STM32F479A(G-I)Hx";
 
-const STM32L451VC = @"STM32L451V(C-E)Ix";
+pub const STM32L451VC = @"STM32L451V(C-E)Ix";
 
-const STM32WB50CG = STM32WB50CGUx;
+pub const STM32WB50CG = STM32WB50CGUx;
 
-const STM32H7R3A8 = STM32H7R3A8Ix;
+pub const STM32H7R3A8 = STM32H7R3A8Ix;
 
-const STM32F777ZI = STM32F777ZITx;
+pub const STM32F777ZI = STM32F777ZITx;
 
-const STM32F217VE = @"STM32F217V(E-G)Tx";
+pub const STM32F217VE = @"STM32F217V(E-G)Tx";
 
-const STM32U535CB = STM32U535CBTx;
+pub const STM32U535CB = STM32U535CBTx;
 
-const STM32F750V8 = STM32F750V8Tx;
+pub const STM32F750V8 = STM32F750V8Tx;
 
-const STM32F358RC = STM32F358RCTx;
+pub const STM32F358RC = STM32F358RCTx;
 
-const STM32U599NJ = STM32U599NJHxQ;
+pub const STM32U599NJ = STM32U599NJHxQ;
 
-const STM32F429VG = @"STM32F429V(E-G)Tx";
+pub const STM32F429VG = @"STM32F429V(E-G)Tx";
 
-const STM32G041F8 = @"STM32G041F(6-8)Px";
+pub const STM32G041F8 = @"STM32G041F(6-8)Px";
 
-const STM32H730AB = STM32H730ABIxQ;
+pub const STM32H730AB = STM32H730ABIxQ;
 
-const STM32F038F6 = STM32F038F6Px;
+pub const STM32F038F6 = STM32F038F6Px;
 
-const STM32H7A3RG = @"STM32H7A3R(G-I)Tx";
+pub const STM32H7A3RG = @"STM32H7A3R(G-I)Tx";
 
-const STM32U031K6 = STM32U031K6Ux;
+pub const STM32U031K6 = STM32U031K6Ux;
 
-const STM32L052K8 = @"STM32L052K(6-8)Tx";
+pub const STM32L052K8 = @"STM32L052K(6-8)Tx";
 
-const STM32F042F4 = STM32F042F4Px;
+pub const STM32F042F4 = STM32F042F4Px;
 
-const STM32F722IE = @"STM32F722I(C-E)Kx";
+pub const STM32F722IE = @"STM32F722I(C-E)Kx";
 
-const STM32L431KC = @"STM32L431K(B-C)Ux";
+pub const STM32L431KC = @"STM32L431K(B-C)Ux";
 
-const STM32F303C8 = @"STM32F303C(6-8)Tx";
+pub const STM32F303C8 = @"STM32F303C(6-8)Tx";
 
-const STM32U599NI = STM32U599NIHxQ;
+pub const STM32U599NI = STM32U599NIHxQ;
 
-const STM32F302CB = @"STM32F302C(B-C)Tx";
+pub const STM32F302CB = @"STM32F302C(B-C)Tx";
 
-const STM32F769BG = @"STM32F769B(G-I)Tx";
+pub const STM32F769BG = @"STM32F769B(G-I)Tx";
 
-const STM32L471QG = @"STM32L471Q(E-G)Ix";
+pub const STM32L471QG = @"STM32L471Q(E-G)Ix";
 
-const STM32G0B1CC = @"STM32G0B1C(B-C-E)Tx";
+pub const STM32G0B1CC = @"STM32G0B1C(B-C-E)Tx";
 
-const STM32H7B3ZI = STM32H7B3ZITx;
+pub const STM32H7B3ZI = STM32H7B3ZITx;
 
-const STM32G484CE = STM32G484CETx;
+pub const STM32G484CE = STM32G484CETx;
 
-const STM32L151R6 = @"STM32L151R(6-8-B)Hx";
+pub const STM32L151R6 = @"STM32L151R(6-8-B)Hx";
 
-const STM32F303K8 = @"STM32F303K(6-8)Tx";
+pub const STM32F303K8 = @"STM32F303K(6-8)Tx";
 
-const STM32F031F4 = @"STM32F031F(4-6)Px";
+pub const STM32F031F4 = @"STM32F031F(4-6)Px";
 
-const STM32L412C8 = STM32L412C8Tx;
+pub const STM32L412C8 = STM32L412C8Tx;
 
-const STM32L4A6RG = STM32L4A6RGTx;
+pub const STM32L4A6RG = STM32L4A6RGTx;
 
-const STM32F469VG = @"STM32F469V(E-G)Tx";
+pub const STM32F469VG = @"STM32F469V(E-G)Tx";
 
-const STM32F417ZG = @"STM32F417Z(E-G)Tx";
+pub const STM32F417ZG = @"STM32F417Z(E-G)Tx";
 
-const STM32F479VG = @"STM32F479V(G-I)Tx";
+pub const STM32F479VG = @"STM32F479V(G-I)Tx";
 
-const STM32L162VE = STM32L162VETx;
+pub const STM32L162VE = STM32L162VETx;
 
-const STM32U031K8 = STM32U031K8Ux;
+pub const STM32U031K8 = STM32U031K8Ux;
 
-const STM32F427ZG = @"STM32F427Z(G-I)Tx";
+pub const STM32F427ZG = @"STM32F427Z(G-I)Tx";
 
-const STM32F103T8 = @"STM32F103T(8-B)Ux";
+pub const STM32F103T8 = @"STM32F103T(8-B)Ux";
 
-const STM32F765VI = @"STM32F765V(G-I)Hx";
+pub const STM32F765VI = @"STM32F765V(G-I)Hx";
 
-const STM32L4Q5VG = STM32L4Q5VGTx;
+pub const STM32L4Q5VG = STM32L4Q5VGTx;
 
-const STM32H747BI = STM32H747BITx;
+pub const STM32H747BI = STM32H747BITx;
 
-const STM32L152VE = STM32L152VETx;
+pub const STM32L152VE = STM32L152VETx;
 
-const STM32H725RE = STM32H725REVx;
+pub const STM32H725RE = STM32H725REVx;
 
-const STM32H563ZI = STM32H563ZITx;
+pub const STM32H563ZI = STM32H563ZITx;
 
-const STM32G474QC = @"STM32G474Q(B-C-E)Tx";
+pub const STM32G474QC = @"STM32G474Q(B-C-E)Tx";
 
-const STM32F302C8 = @"STM32F302C(6-8)Tx";
+pub const STM32F302C8 = @"STM32F302C(6-8)Tx";
 
-const STM32G473MB = @"STM32G473M(B-C-E)Tx";
+pub const STM32G473MB = @"STM32G473M(B-C-E)Tx";
 
-const STM32L152VC = STM32L152VCHx;
+pub const STM32L152VC = STM32L152VCHx;
 
-const STM32WBA54KG = STM32WBA54KGUx;
+pub const STM32WBA54KG = STM32WBA54KGUx;
 
-const STM32C011F6 = @"STM32C011F(4-6)Px";
+pub const STM32C011F6 = @"STM32C011F(4-6)Px";
 
-const STM32U073CB = STM32U073CBTx;
+pub const STM32U073CB = STM32U073CBTx;
 
-const STM32F098RC = STM32F098RCHx;
+pub const STM32F098RC = STM32F098RCHx;
 
-const STM32L073CZ = @"STM32L073C(B-Z)Tx";
+pub const STM32L073CZ = @"STM32L073C(B-Z)Tx";
 
-const STM32L072KZ = @"STM32L072K(B-Z)Tx";
+pub const STM32L072KZ = @"STM32L072K(B-Z)Tx";
 
-const STM32F723IC = @"STM32F723I(C-E)Kx";
+pub const STM32F723IC = @"STM32F723I(C-E)Kx";
 
-const STM32F100VE = @"STM32F100V(C-D-E)Tx";
+pub const STM32F100VE = @"STM32F100V(C-D-E)Tx";
 
-const STM32G491CE = @"STM32G491C(C-E)Tx";
+pub const STM32G491CE = @"STM32G491C(C-E)Tx";
 
-const STM32L476RG = @"STM32L476R(C-E-G)Tx";
+pub const STM32L476RG = @"STM32L476R(C-E-G)Tx";
 
-const STM32L072KB = @"STM32L072K(B-Z)Tx";
+pub const STM32L072KB = @"STM32L072K(B-Z)Tx";
 
-const STM32L152QC = STM32L152QCHx;
+pub const STM32L152QC = STM32L152QCHx;
 
-const STM32F207VG = @"STM32F207V(C-E-F-G)Tx";
+pub const STM32F207VG = @"STM32F207V(C-E-F-G)Tx";
 
-const STM32L462CE = STM32L462CETx;
+pub const STM32L462CE = STM32L462CETx;
 
-const @"STM32L152V8-A" = @"STM32L152V(8-B)HxA";
+pub const @"STM32L152V8-A" = @"STM32L152V(8-B)HxA";
 
-const STM32G474RB = @"STM32G474R(B-C-E)Tx";
+pub const STM32G474RB = @"STM32G474R(B-C-E)Tx";
 
-const STM32F765ZG = @"STM32F765Z(G-I)Tx";
+pub const STM32F765ZG = @"STM32F765Z(G-I)Tx";
 
-const STM32L452CC = @"STM32L452C(C-E)Ux";
+pub const STM32L452CC = @"STM32L452C(C-E)Ux";
 
-const STM32F101ZE = @"STM32F101Z(C-D-E)Tx";
+pub const STM32F101ZE = @"STM32F101Z(C-D-E)Tx";
 
-const STM32U575VG = STM32U575VGTx;
+pub const STM32U575VG = STM32U575VGTx;
 
-const STM32L072VB = @"STM32L072V(B-Z)Ix";
+pub const STM32L072VB = @"STM32L072V(B-Z)Ix";
 
-const STM32F100VD = @"STM32F100V(C-D-E)Tx";
+pub const STM32F100VD = @"STM32F100V(C-D-E)Tx";
 
-const STM32H7B3II = STM32H7B3IIKx;
+pub const STM32H7B3II = STM32H7B3IIKx;
 
-const STM32L431RC = @"STM32L431R(B-C)Ix";
+pub const STM32L431RC = @"STM32L431R(B-C)Ix";
 
-const STM32L476JE = @"STM32L476J(E-G)Yx";
+pub const STM32L476JE = @"STM32L476J(E-G)Yx";
 
-const STM32F205RG = @"STM32F205R(B-C-E-F-G)Tx";
+pub const STM32F205RG = @"STM32F205R(B-C-E-F-G)Tx";
 
-const STM32H747AG = @"STM32H747A(G-I)Ix";
+pub const STM32H747AG = @"STM32H747A(G-I)Ix";
 
-const STM32L452CE = @"STM32L452C(C-E)Ux";
+pub const STM32L452CE = @"STM32L452C(C-E)Ux";
 
-const STM32L041E6 = STM32L041E6Yx;
+pub const STM32L041E6 = STM32L041E6Yx;
 
-const STM32H7S7L8 = STM32H7S7L8Hx;
+pub const STM32H7S7L8 = STM32H7S7L8Hx;
 
-const STM32L152RE = STM32L152RETx;
+pub const STM32L152RE = STM32L152RETx;
 
-const STM32F469NE = @"STM32F469N(E-G)Hx";
+pub const STM32F469NE = @"STM32F469N(E-G)Hx";
 
-const STM32U031F8 = STM32U031F8Px;
+pub const STM32U031F8 = STM32U031F8Px;
 
-const STM32F215ZG = @"STM32F215Z(E-G)Tx";
+pub const STM32F215ZG = @"STM32F215Z(E-G)Tx";
 
-const STM32G031F4 = @"STM32G031F(4-6-8)Px";
+pub const STM32G031F4 = @"STM32G031F(4-6-8)Px";
 
-const STM32G431CB = @"STM32G431C(6-8-B)Tx";
+pub const STM32G431CB = @"STM32G431C(6-8-B)Tx";
 
-const STM32F100C8 = @"STM32F100C(8-B)Tx";
+pub const STM32F100C8 = @"STM32F100C(8-B)Tx";
 
-const STM32H7B3RI = STM32H7B3RITx;
+pub const STM32H7B3RI = STM32H7B3RITx;
 
-const STM32H742IG = @"STM32H742I(G-I)Kx";
+pub const STM32H742IG = @"STM32H742I(G-I)Kx";
 
-const STM32F107RB = @"STM32F107R(B-C)Tx";
+pub const STM32F107RB = @"STM32F107R(B-C)Tx";
 
-const STM32L496ZE = @"STM32L496Z(E-G)Tx";
+pub const STM32L496ZE = @"STM32L496Z(E-G)Tx";
 
-const STM32L412TB = STM32L412TBYx;
+pub const STM32L412TB = STM32L412TBYx;
 
-const STM32F469ZE = @"STM32F469Z(E-G)Tx";
+pub const STM32F469ZE = @"STM32F469Z(E-G)Tx";
 
-const STM32F401CC = @"STM32F401C(B-C)Ux";
+pub const STM32F401CC = @"STM32F401C(B-C)Ux";
 
-const STM32L071CZ = @"STM32L071C(B-Z)Tx";
+pub const STM32L071CZ = @"STM32L071C(B-Z)Tx";
 
-const STM32L433RC = @"STM32L433R(B-C)Ix";
+pub const STM32L433RC = @"STM32L433R(B-C)Ix";
 
-const STM32F429VE = @"STM32F429V(E-G)Tx";
+pub const STM32F429VE = @"STM32F429V(E-G)Tx";
 
-const STM32F070CB = STM32F070CBTx;
+pub const STM32F070CB = STM32F070CBTx;
 
-const STM32L011E3 = @"STM32L011E(3-4)Yx";
+pub const STM32L011E3 = @"STM32L011E(3-4)Yx";
 
-const STM32F413ZG = @"STM32F413Z(G-H)Jx";
+pub const STM32F413ZG = @"STM32F413Z(G-H)Jx";
 
-const STM32U545CE = STM32U545CETx;
+pub const STM32U545CE = STM32U545CETx;
 
-const STM32WB55VE = STM32WB55VEQx;
+pub const STM32WB55VE = STM32WB55VEQx;
 
-const STM32G484PE = STM32G484PEIx;
+pub const STM32G484PE = STM32G484PEIx;
 
-const STM32L051R6 = @"STM32L051R(6-8)Hx";
+pub const STM32L051R6 = @"STM32L051R(6-8)Hx";
 
-const STM32L432KB = @"STM32L432K(B-C)Ux";
+pub const STM32L432KB = @"STM32L432K(B-C)Ux";
 
-const STM32F101RD = @"STM32F101R(C-D-E)Tx";
+pub const STM32F101RD = @"STM32F101R(C-D-E)Tx";
 
-const STM32F439NG = @"STM32F439N(G-I)Hx";
+pub const STM32F439NG = @"STM32F439N(G-I)Hx";
 
-const STM32H747XG = STM32H747XGHx;
+pub const STM32H747XG = STM32H747XGHx;
 
-const STM32H743ZI = STM32H743ZITx;
+pub const STM32H743ZI = STM32H743ZITx;
 
-const STM32WBA55HG = STM32WBA55HGFx;
+pub const STM32WBA55HG = STM32WBA55HGFx;
 
-const STM32F765NG = @"STM32F765N(G-I)Hx";
+pub const STM32F765NG = @"STM32F765N(G-I)Hx";
 
-const STM32F102R8 = @"STM32F102R(8-B)Tx";
+pub const STM32F102R8 = @"STM32F102R(8-B)Tx";
 
-const STM32U575ZG = STM32U575ZGTx;
+pub const STM32U575ZG = STM32U575ZGTx;
 
-const STM32G431KB = @"STM32G431K(6-8-B)Tx";
+pub const STM32G431KB = @"STM32G431K(6-8-B)Tx";
 
-const STM32WB55RG = STM32WB55RGVx;
+pub const STM32WB55RG = STM32WB55RGVx;
 
-const STM32U5A9VJ = STM32U5A9VJTxQ;
+pub const STM32U5A9VJ = STM32U5A9VJTxQ;
 
-const STM32G0C1VE = @"STM32G0C1V(C-E)Ix";
+pub const STM32G0C1VE = @"STM32G0C1V(C-E)Ix";
 
-const STM32G483RE = STM32G483RETx;
+pub const STM32G483RE = STM32G483RETx;
 
-const STM32L475VG = @"STM32L475V(C-E-G)Tx";
+pub const STM32L475VG = @"STM32L475V(C-E-G)Tx";
 
-const STM32F303ZE = @"STM32F303Z(D-E)Tx";
+pub const STM32F303ZE = @"STM32F303Z(D-E)Tx";
 
-const STM32L152UC = STM32L152UCYx;
+pub const STM32L152UC = STM32L152UCYx;
 
-const @"STM32L151VC-A" = STM32L151VCTxA;
+pub const @"STM32L151VC-A" = STM32L151VCTxA;
 
-const STM32F030C8 = STM32F030C8Tx;
+pub const STM32F030C8 = STM32F030C8Tx;
 
-const STM32F058C8 = STM32F058C8Ux;
+pub const STM32F058C8 = STM32F058C8Ux;
 
-const STM32G071CB = @"STM32G071C(6-8-B)Tx";
+pub const STM32G071CB = @"STM32G071C(6-8-B)Tx";
 
-const STM32F439VG = @"STM32F439V(G-I)Tx";
+pub const STM32F439VG = @"STM32F439V(G-I)Tx";
 
-const STM32G474CB = @"STM32G474C(B-C-E)Tx";
+pub const STM32G474CB = @"STM32G474C(B-C-E)Tx";
 
-const STM32U5A9ZJ = STM32U5A9ZJTxQ;
+pub const STM32U5A9ZJ = STM32U5A9ZJTxQ;
 
-const STM32L052T8 = @"STM32L052T(6-8)Yx";
+pub const STM32L052T8 = @"STM32L052T(6-8)Yx";
 
-const @"STM32L152VB-A" = @"STM32L152V(8-B)HxA";
+pub const @"STM32L152VB-A" = @"STM32L152V(8-B)HxA";
 
-const STM32L152RB = @"STM32L152R(6-8-B)Hx";
+pub const STM32L152RB = @"STM32L152R(6-8-B)Hx";
 
-const STM32L071RB = @"STM32L071R(B-Z)Hx";
+pub const STM32L071RB = @"STM32L071R(B-Z)Hx";
 
-const STM32F412RE = @"STM32F412R(E-G)Tx";
+pub const STM32F412RE = @"STM32F412R(E-G)Tx";
 
-const STM32G071R6 = @"STM32G071R(6-8-B)Tx";
+pub const STM32G071R6 = @"STM32G071R(6-8-B)Tx";
 
-const STM32WL54JC = STM32WL54JCIx;
+pub const STM32WL54JC = STM32WL54JCIx;
 
-const STM32G071G6 = @"STM32G071G(6-8-B)Ux";
+pub const STM32G071G6 = @"STM32G071G(6-8-B)Ux";
 
-const STM32F103C4 = @"STM32F103C(4-6)Tx";
+pub const STM32F103C4 = @"STM32F103C(4-6)Tx";
 
-const STM32F031F6 = @"STM32F031F(4-6)Px";
+pub const STM32F031F6 = @"STM32F031F(4-6)Px";
 
-const STM32F031K6 = @"STM32F031K(4-6)Ux";
+pub const STM32F031K6 = @"STM32F031K(4-6)Ux";
 
-const STM32G071GB = @"STM32G071G(6-8-B)Ux";
+pub const STM32G071GB = @"STM32G071G(6-8-B)Ux";
 
-const STM32L476RE = @"STM32L476R(C-E-G)Tx";
+pub const STM32L476RE = @"STM32L476R(C-E-G)Tx";
 
-const STM32F302R8 = @"STM32F302R(6-8)Tx";
+pub const STM32F302R8 = @"STM32F302R(6-8)Tx";
 
-const STM32L041F6 = STM32L041F6Px;
+pub const STM32L041F6 = STM32L041F6Px;
 
-const STM32F756BG = STM32F756BGTx;
+pub const STM32F756BG = STM32F756BGTx;
 
-const STM32F302RD = @"STM32F302R(D-E)Tx";
+pub const STM32F302RD = @"STM32F302R(D-E)Tx";
 
-const STM32G473ME = @"STM32G473M(B-C-E)Tx";
+pub const STM32G473ME = @"STM32G473M(B-C-E)Tx";
 
-const STM32H573AI = STM32H573AIIx;
+pub const STM32H573AI = STM32H573AIIx;
 
-const STM32F401VB = @"STM32F401V(B-C)Hx";
+pub const STM32F401VB = @"STM32F401V(B-C)Hx";
 
-const STM32F401VE = @"STM32F401V(D-E)Hx";
+pub const STM32F401VE = @"STM32F401V(D-E)Hx";
 
-const STM32F417ZE = @"STM32F417Z(E-G)Tx";
+pub const STM32F417ZE = @"STM32F417Z(E-G)Tx";
 
-const STM32U545VE = STM32U545VEIx;
+pub const STM32U545VE = STM32U545VEIx;
 
-const STM32G030K8 = @"STM32G030K(6-8)Tx";
+pub const STM32G030K8 = @"STM32G030K(6-8)Tx";
 
-const STM32L151C8 = @"STM32L151C(6-8-B)Tx";
+pub const STM32L151C8 = @"STM32L151C(6-8-B)Tx";
 
-const STM32F437ZI = @"STM32F437Z(G-I)Tx";
+pub const STM32F437ZI = @"STM32F437Z(G-I)Tx";
 
-const STM32G0B0KE = STM32G0B0KETx;
+pub const STM32G0B0KE = STM32G0B0KETx;
 
-const STM32F429IE = @"STM32F429I(E-G)Tx";
+pub const STM32F429IE = @"STM32F429I(E-G)Tx";
 
-const STM32H563AG = STM32H563AGIx;
+pub const STM32H563AG = STM32H563AGIx;
 
-const STM32F215RG = @"STM32F215R(E-G)Tx";
+pub const STM32F215RG = @"STM32F215R(E-G)Tx";
 
-const STM32H755ZI = STM32H755ZITx;
+pub const STM32H755ZI = STM32H755ZITx;
 
-const STM32L431CC = @"STM32L431C(B-C)Tx";
+pub const STM32L431CC = @"STM32L431C(B-C)Tx";
 
-const STM32WL55JC = STM32WL55JCIx;
+pub const STM32WL55JC = STM32WL55JCIx;
 
-const STM32G031J6 = @"STM32G031J(4-6)Mx";
+pub const STM32G031J6 = @"STM32G031J(4-6)Mx";
 
-const STM32G0B1RB = @"STM32G0B1R(B-C-E)IxN";
+pub const STM32G0B1RB = @"STM32G0B1R(B-C-E)IxN";
 
-const STM32H742ZI = @"STM32H742Z(G-I)Tx";
+pub const STM32H742ZI = @"STM32H742Z(G-I)Tx";
 
-const STM32U585VI = STM32U585VITx;
+pub const STM32U585VI = STM32U585VITx;
 
-const STM32U535RC = STM32U535RCIx;
+pub const STM32U535RC = STM32U535RCIx;
 
-const STM32G4A1KE = STM32G4A1KEUx;
+pub const STM32G4A1KE = STM32G4A1KEUx;
 
-const STM32F358VC = STM32F358VCTx;
+pub const STM32F358VC = STM32F358VCTx;
 
-const STM32F378CC = STM32F378CCTx;
+pub const STM32F378CC = STM32F378CCTx;
 
-const STM32F415OG = STM32F415OGYx;
+pub const STM32F415OG = STM32F415OGYx;
 
-const STM32F100RE = @"STM32F100R(C-D-E)Tx";
+pub const STM32F100RE = @"STM32F100R(C-D-E)Tx";
 
-const STM32C031C6 = @"STM32C031C(4-6)Tx";
+pub const STM32C031C6 = @"STM32C031C(4-6)Tx";
 
-const STM32WB35CC = @"STM32WB35C(C-E)UxA";
+pub const STM32WB35CC = @"STM32WB35C(C-E)UxA";
 
-const STM32U595ZJ = STM32U595ZJTx;
+pub const STM32U595ZJ = STM32U595ZJTx;
 
-const STM32L552ME = STM32L552MEYxP;
+pub const STM32L552ME = STM32L552MEYxP;
 
-const STM32H562ZG = STM32H562ZGTx;
+pub const STM32H562ZG = STM32H562ZGTx;
 
-const STM32L496QG = @"STM32L496Q(E-G)Ix";
+pub const STM32L496QG = @"STM32L496Q(E-G)Ix";
 
-const STM32U031R8 = STM32U031R8Ix;
+pub const STM32U031R8 = STM32U031R8Ix;
 
-const STM32F469AG = @"STM32F469A(E-G-I)Hx";
+pub const STM32F469AG = @"STM32F469A(E-G-I)Hx";
 
-const STM32F103ZC = @"STM32F103Z(C-D-E)Hx";
+pub const STM32F103ZC = @"STM32F103Z(C-D-E)Hx";
 
-const STM32H742II = @"STM32H742I(G-I)Kx";
+pub const STM32H742II = @"STM32H742I(G-I)Kx";
 
-const STM32U575ZI = STM32U575ZITx;
+pub const STM32U575ZI = STM32U575ZITx;
 
-const STM32F768AI = STM32F768AIYx;
+pub const STM32F768AI = STM32F768AIYx;
 
-const STM32G473RC = @"STM32G473R(B-C-E)Tx";
+pub const STM32G473RC = @"STM32G473R(B-C-E)Tx";
 
-const @"STM32L151R6-A" = @"STM32L151R(6-8-B)HxA";
+pub const @"STM32L151R6-A" = @"STM32L151R(6-8-B)HxA";
 
-const STM32F042K6 = @"STM32F042K(4-6)Tx";
+pub const STM32F042K6 = @"STM32F042K(4-6)Tx";
 
-const STM32G473PE = @"STM32G473P(B-C-E)Ix";
+pub const STM32G473PE = @"STM32G473P(B-C-E)Ix";
 
-const STM32H743VG = @"STM32H743V(G-I)Hx";
+pub const STM32H743VG = @"STM32H743V(G-I)Hx";
 
-const STM32H562VG = STM32H562VGTx;
+pub const STM32H562VG = STM32H562VGTx;
 
-const STM32WBA54CE = STM32WBA54CEUx;
+pub const STM32WBA54CE = STM32WBA54CEUx;
 
-const STM32F205VE = @"STM32F205V(B-C-E-F-G)Tx";
+pub const STM32F205VE = @"STM32F205V(B-C-E-F-G)Tx";
 
-const STM32F469II = @"STM32F469I(E-G-I)Hx";
+pub const STM32F469II = @"STM32F469I(E-G-I)Hx";
 
-const STM32L476QG = @"STM32L476Q(E-G)Ix";
+pub const STM32L476QG = @"STM32L476Q(E-G)Ix";
 
-const STM32F101C4 = @"STM32F101C(4-6)Tx";
+pub const STM32F101C4 = @"STM32F101C(4-6)Tx";
 
-const STM32F207IG = @"STM32F207I(C-E-F-G)Hx";
+pub const STM32F207IG = @"STM32F207I(C-E-F-G)Hx";
 
-const STM32F303CB = @"STM32F303C(B-C)Tx";
+pub const STM32F303CB = @"STM32F303C(B-C)Tx";
 
-const STM32C011J6 = @"STM32C011J(4-6)Mx";
+pub const STM32C011J6 = @"STM32C011J(4-6)Mx";
 
-const STM32L073RB = @"STM32L073R(B-Z)Hx";
+pub const STM32L073RB = @"STM32L073R(B-Z)Hx";
 
-const STM32F769AI = @"STM32F769A(G-I)Yx";
+pub const STM32F769AI = @"STM32F769A(G-I)Yx";
 
-const STM32L100RB = @"STM32L100R(8-B)Tx";
+pub const STM32L100RB = @"STM32L100R(8-B)Tx";
 
-const STM32G071G8 = @"STM32G071G(6-8-B)Ux";
+pub const STM32G071G8 = @"STM32G071G(6-8-B)Ux";
 
-const STM32F423RH = STM32F423RHTx;
+pub const STM32F423RH = STM32F423RHTx;
 
-const STM32G0B1VB = @"STM32G0B1V(B-C-E)Ix";
+pub const STM32G0B1VB = @"STM32G0B1V(B-C-E)Ix";
 
-const STM32F071VB = @"STM32F071V(8-B)Hx";
+pub const STM32F071VB = @"STM32F071V(8-B)Hx";
 
-const STM32F303R8 = @"STM32F303R(6-8)Tx";
+pub const STM32F303R8 = @"STM32F303R(6-8)Tx";
 
-const STM32F303R6 = @"STM32F303R(6-8)Tx";
+pub const STM32F303R6 = @"STM32F303R(6-8)Tx";
 
-const STM32F358CC = STM32F358CCTx;
+pub const STM32F358CC = STM32F358CCTx;
 
-const STM32G441CB = STM32G441CBTx;
+pub const STM32G441CB = STM32G441CBTx;
 
-const STM32F042C4 = @"STM32F042C(4-6)Tx";
+pub const STM32F042C4 = @"STM32F042C(4-6)Tx";
 
-const STM32H563VI = STM32H563VITx;
+pub const STM32H563VI = STM32H563VITx;
 
-const STM32G0B1CE = @"STM32G0B1C(B-C-E)Tx";
+pub const STM32G0B1CE = @"STM32G0B1C(B-C-E)Tx";
 
-const STM32L063R8 = STM32L063R8Tx;
+pub const STM32L063R8 = STM32L063R8Tx;
 
-const STM32F469NI = STM32F469NIHx;
+pub const STM32F469NI = STM32F469NIHx;
 
-const STM32WBA52CE = STM32WBA52CEUx;
+pub const STM32WBA52CE = STM32WBA52CEUx;
 
-const STM32G031C6 = @"STM32G031C(4-6-8)Tx";
+pub const STM32G031C6 = @"STM32G031C(4-6-8)Tx";
 
-const STM32F301C8 = @"STM32F301C(6-8)Tx";
+pub const STM32F301C8 = @"STM32F301C(6-8)Tx";
 
-const STM32U5A5ZJ = STM32U5A5ZJTx;
+pub const STM32U5A5ZJ = STM32U5A5ZJTx;
 
-const STM32H735IG = STM32H735IGKx;
+pub const STM32H735IG = STM32H735IGKx;
 
-const STM32G431V8 = @"STM32G431V(6-8-B)Tx";
+pub const STM32G431V8 = @"STM32G431V(6-8-B)Tx";
 
-const STM32F413VG = @"STM32F413V(G-H)Hx";
+pub const STM32F413VG = @"STM32F413V(G-H)Hx";
 
-const STM32F446ZC = @"STM32F446Z(C-E)Hx";
+pub const STM32F446ZC = @"STM32F446Z(C-E)Hx";
 
-const STM32F215RE = @"STM32F215R(E-G)Tx";
+pub const STM32F215RE = @"STM32F215R(E-G)Tx";
 
-const STM32F746IE = @"STM32F746I(E-G)Kx";
+pub const STM32F746IE = @"STM32F746I(E-G)Kx";
 
-const STM32F767NI = @"STM32F767N(G-I)Hx";
+pub const STM32F767NI = @"STM32F767N(G-I)Hx";
 
-const STM32F429NG = @"STM32F429N(E-G)Hx";
+pub const STM32F429NG = @"STM32F429N(E-G)Hx";
 
-const STM32H745ZG = STM32H745ZGTx;
+pub const STM32H745ZG = STM32H745ZGTx;
 
-const STM32L4R7VI = STM32L4R7VITx;
+pub const STM32L4R7VI = STM32L4R7VITx;
 
-const STM32F439IG = @"STM32F439I(G-I)Hx";
+pub const STM32F439IG = @"STM32F439I(G-I)Hx";
 
-const STM32WBA55UG = STM32WBA55UGIx;
+pub const STM32WBA55UG = STM32WBA55UGIx;
 
-const STM32G0C1VC = @"STM32G0C1V(C-E)Ix";
+pub const STM32G0C1VC = @"STM32G0C1V(C-E)Ix";
 
-const STM32G031G6 = @"STM32G031G(4-6-8)Ux";
+pub const STM32G031G6 = @"STM32G031G(4-6-8)Ux";
 
-const STM32F413VH = @"STM32F413V(G-H)Hx";
+pub const STM32F413VH = @"STM32F413V(G-H)Hx";
 
-const STM32F745VE = @"STM32F745V(E-G)Hx";
+pub const STM32F745VE = @"STM32F745V(E-G)Hx";
 
-const STM32F101R4 = @"STM32F101R(4-6)Tx";
+pub const STM32F101R4 = @"STM32F101R(4-6)Tx";
 
-const STM32F103VE = @"STM32F103V(C-D-E)Hx";
+pub const STM32F103VE = @"STM32F103V(C-D-E)Hx";
 
-const STM32F767IG = @"STM32F767I(G-I)Kx";
+pub const STM32F767IG = @"STM32F767I(G-I)Kx";
 
-const STM32L152RD = STM32L152RDTx;
+pub const STM32L152RD = STM32L152RDTx;
 
-const STM32L4S7ZI = STM32L4S7ZITx;
+pub const STM32L4S7ZI = STM32L4S7ZITx;
 
-const STM32L082CZ = STM32L082CZUx;
+pub const STM32L082CZ = STM32L082CZUx;
 
-const STM32F401RB = @"STM32F401R(B-C)Tx";
+pub const STM32F401RB = @"STM32F401R(B-C)Tx";
 
-const STM32L4R5AI = @"STM32L4R5A(G-I)Ix";
+pub const STM32L4R5AI = @"STM32L4R5A(G-I)Ix";
 
-const STM32H745BI = STM32H745BITx;
+pub const STM32H745BI = STM32H745BITx;
 
-const STM32L041C4 = @"STM32L041C(4-6)Tx";
+pub const STM32L041C4 = @"STM32L041C(4-6)Tx";
 
-const STM32WBA52KE = STM32WBA52KEUx;
+pub const STM32WBA52KE = STM32WBA52KEUx;
 
-const STM32L471VE = @"STM32L471V(E-G)Tx";
+pub const STM32L471VE = @"STM32L471V(E-G)Tx";
 
-const STM32F437VG = @"STM32F437V(G-I)Tx";
+pub const STM32F437VG = @"STM32F437V(G-I)Tx";
 
-const STM32WB35CE = @"STM32WB35C(C-E)UxA";
+pub const STM32WB35CE = @"STM32WB35C(C-E)UxA";
 
-const STM32H533ZE = STM32H533ZEJx;
+pub const STM32H533ZE = STM32H533ZEJx;
 
-const STM32F107VC = @"STM32F107V(B-C)Tx";
+pub const STM32F107VC = @"STM32F107V(B-C)Tx";
 
-const STM32F328C8 = STM32F328C8Tx;
+pub const STM32F328C8 = STM32F328C8Tx;
 
-const STM32F469ZG = @"STM32F469Z(E-G)Tx";
+pub const STM32F469ZG = @"STM32F469Z(E-G)Tx";
 
-const STM32F722RC = @"STM32F722R(C-E)Tx";
+pub const STM32F722RC = @"STM32F722R(C-E)Tx";
 
-const STM32F417VE = @"STM32F417V(E-G)Tx";
+pub const STM32F417VE = @"STM32F417V(E-G)Tx";
 
-const STM32F070C6 = STM32F070C6Tx;
+pub const STM32F070C6 = STM32F070C6Tx;
 
-const STM32H725ZG = STM32H725ZGTx;
+pub const STM32H725ZG = STM32H725ZGTx;
 
-const STM32F429ZG = @"STM32F429Z(E-G)Tx";
+pub const STM32F429ZG = @"STM32F429Z(E-G)Tx";
 
-const STM32F098CC = STM32F098CCTx;
+pub const STM32F098CC = STM32F098CCTx;
 
-const STM32G031K6 = @"STM32G031K(4-6-8)Tx";
+pub const STM32G031K6 = @"STM32G031K(4-6-8)Tx";
 
-const STM32U595QI = STM32U595QIIx;
+pub const STM32U595QI = STM32U595QIIx;
 
-const STM32L496VG = @"STM32L496V(E-G)Tx";
+pub const STM32L496VG = @"STM32L496V(E-G)Tx";
 
-const STM32F334K6 = @"STM32F334K(4-6-8)Tx";
+pub const STM32F334K6 = @"STM32F334K(4-6-8)Tx";
 
-const STM32L031E4 = @"STM32L031E(4-6)Yx";
+pub const STM32L031E4 = @"STM32L031E(4-6)Yx";
 
-const STM32F302K6 = @"STM32F302K(6-8)Ux";
+pub const STM32F302K6 = @"STM32F302K(6-8)Ux";
 
-const STM32G491CC = @"STM32G491C(C-E)Tx";
+pub const STM32G491CC = @"STM32G491C(C-E)Tx";
 
-const STM32L011D3 = @"STM32L011D(3-4)Px";
+pub const STM32L011D3 = @"STM32L011D(3-4)Px";
 
-const STM32F302CC = @"STM32F302C(B-C)Tx";
+pub const STM32F302CC = @"STM32F302C(B-C)Tx";
 
-const STM32F102R6 = @"STM32F102R(4-6)Tx";
+pub const STM32F102R6 = @"STM32F102R(4-6)Tx";
 
-const STM32F101ZG = @"STM32F101Z(F-G)Tx";
+pub const STM32F101ZG = @"STM32F101Z(F-G)Tx";
 
-const STM32L021K4 = STM32L021K4Tx;
+pub const STM32L021K4 = STM32L021K4Tx;
 
-const STM32H750VB = STM32H750VBTx;
+pub const STM32H750VB = STM32H750VBTx;
 
-const STM32F401CB = @"STM32F401C(B-C)Ux";
+pub const STM32F401CB = @"STM32F401C(B-C)Ux";
 
-const STM32G041Y8 = STM32G041Y8Yx;
+pub const STM32G041Y8 = STM32G041Y8Yx;
 
-const STM32H757BI = STM32H757BITx;
+pub const STM32H757BI = STM32H757BITx;
 
-const STM32L152C8 = @"STM32L152C(6-8-B)Tx";
+pub const STM32L152C8 = @"STM32L152C(6-8-B)Tx";
 
-const STM32L031E6 = @"STM32L031E(4-6)Yx";
+pub const STM32L031E6 = @"STM32L031E(4-6)Yx";
 
-const STM32L4P5AE = @"STM32L4P5A(G-E)Ix";
+pub const STM32L4P5AE = @"STM32L4P5A(G-E)Ix";
 
-const STM32L162QD = STM32L162QDHx;
+pub const STM32L162QD = STM32L162QDHx;
 
-const STM32G474QB = @"STM32G474Q(B-C-E)Tx";
+pub const STM32G474QB = @"STM32G474Q(B-C-E)Tx";
 
-const STM32F778AI = STM32F778AIYx;
+pub const STM32F778AI = STM32F778AIYx;
 
-const STM32H757AI = STM32H757AIIx;
+pub const STM32H757AI = STM32H757AIIx;
 
-const STM32F051K4 = STM32F051K4Tx;
+pub const STM32F051K4 = STM32F051K4Tx;
 
-const STM32F103RD = @"STM32F103R(C-D-E)Tx";
+pub const STM32F103RD = @"STM32F103R(C-D-E)Tx";
 
-const @"STM32L100RB-A" = @"STM32L100R(8-B)TxA";
+pub const @"STM32L100RB-A" = @"STM32L100R(8-B)TxA";
 
-const STM32F401VD = @"STM32F401V(D-E)Hx";
+pub const STM32F401VD = @"STM32F401V(D-E)Hx";
 
-const STM32U595ZI = STM32U595ZITx;
+pub const STM32U595ZI = STM32U595ZITx;
 
-const STM32G0C1RE = @"STM32G0C1R(C-E)IxN";
+pub const STM32G0C1RE = @"STM32G0C1R(C-E)IxN";
 
-const STM32L071KB = @"STM32L071K(B-Z)Tx";
+pub const STM32L071KB = @"STM32L071K(B-Z)Tx";
 
-const STM32H573VI = STM32H573VITx;
+pub const STM32H573VI = STM32H573VITx;
 
-const STM32U073MC = STM32U073MCIx;
+pub const STM32U073MC = STM32U073MCIx;
 
-const STM32G031C8 = @"STM32G031C(4-6-8)Tx";
+pub const STM32G031C8 = @"STM32G031C(4-6-8)Tx";
 
-const STM32G070CB = STM32G070CBTx;
+pub const STM32G070CB = STM32G070CBTx;
 
-const STM32L4S9AI = STM32L4S9AIIx;
+pub const STM32L4S9AI = STM32L4S9AIIx;
 
-const STM32H755BI = STM32H755BITx;
+pub const STM32H755BI = STM32H755BITx;
 
-const STM32L152ZD = STM32L152ZDTx;
+pub const STM32L152ZD = STM32L152ZDTx;
 
-const STM32F722IC = @"STM32F722I(C-E)Kx";
+pub const STM32F722IC = @"STM32F722I(C-E)Kx";
 
-const STM32U031F6 = STM32U031F6Px;
+pub const STM32U031F6 = STM32U031F6Px;
 
-const STM32WB55VC = STM32WB55VCQx;
+pub const STM32WB55VC = STM32WB55VCQx;
 
-const STM32F429ZI = STM32F429ZITx;
+pub const STM32F429ZI = STM32F429ZITx;
 
-const STM32L433RB = @"STM32L433R(B-C)Ix";
+pub const STM32L433RB = @"STM32L433R(B-C)Ix";
 
-const STM32L152QE = STM32L152QEHx;
+pub const STM32L152QE = STM32L152QEHx;
 
-const STM32L471ZE = @"STM32L471Z(E-G)Jx";
+pub const STM32L471ZE = @"STM32L471Z(E-G)Jx";
 
-const STM32L062C8 = STM32L062C8Ux;
+pub const STM32L062C8 = STM32L062C8Ux;
 
-const @"STM32L151VD-X" = STM32L151VDTxX;
+pub const @"STM32L151VD-X" = STM32L151VDTxX;
 
-const STM32L031G6 = @"STM32L031G(4-6)Ux";
+pub const STM32L031G6 = @"STM32L031G(4-6)Ux";
 
-const STM32H755II = STM32H755IIKx;
+pub const STM32H755II = STM32H755IIKx;
 
-const STM32G471QE = @"STM32G471Q(C-E)Tx";
+pub const STM32G471QE = @"STM32G471Q(C-E)Tx";
 
-const STM32F102RB = @"STM32F102R(8-B)Tx";
+pub const STM32F102RB = @"STM32F102R(8-B)Tx";
 
-const STM32G061G8 = @"STM32G061G(6-8)Ux";
+pub const STM32G061G8 = @"STM32G061G(6-8)Ux";
 
-const STM32G473VE = @"STM32G473V(B-C-E)Hx";
+pub const STM32G473VE = @"STM32G473V(B-C-E)Hx";
 
-const STM32F423CH = STM32F423CHUx;
+pub const STM32F423CH = STM32F423CHUx;
 
-const STM32F103R6 = @"STM32F103R(4-6)Hx";
+pub const STM32F103R6 = @"STM32F103R(4-6)Hx";
 
-const STM32H523HE = STM32H523HEYx;
+pub const STM32H523HE = STM32H523HEYx;
 
-const STM32L031K6 = @"STM32L031K(4-6)Tx";
+pub const STM32L031K6 = @"STM32L031K(4-6)Tx";
 
-const STM32L412KB = STM32L412KBTx;
+pub const STM32L412KB = STM32L412KBTx;
 
-const STM32L443VC = STM32L443VCIx;
+pub const STM32L443VC = STM32L443VCIx;
 
-const STM32L4S9ZI = STM32L4S9ZIJx;
+pub const STM32L4S9ZI = STM32L4S9ZIJx;
 
-const STM32F030C6 = STM32F030C6Tx;
+pub const STM32F030C6 = STM32F030C6Tx;
 
-const STM32F407IE = @"STM32F407I(E-G)Hx";
+pub const STM32F407IE = @"STM32F407I(E-G)Hx";
 
-const STM32U083HC = STM32U083HCYx;
+pub const STM32U083HC = STM32U083HCYx;
 
-const STM32F301R8 = @"STM32F301R(6-8)Tx";
+pub const STM32F301R8 = @"STM32F301R(6-8)Tx";
 
-const STM32F303RB = @"STM32F303R(B-C)Tx";
+pub const STM32F303RB = @"STM32F303R(B-C)Tx";
 
-const STM32F745IE = @"STM32F745I(E-G)Kx";
+pub const STM32F745IE = @"STM32F745I(E-G)Kx";
 
-const STM32L431RB = @"STM32L431R(B-C)Ix";
+pub const STM32L431RB = @"STM32L431R(B-C)Ix";
 
-const STM32F437AI = STM32F437AIHx;
+pub const STM32F437AI = STM32F437AIHx;
 
-const STM32U599BJ = STM32U599BJYxQ;
+pub const STM32U599BJ = STM32U599BJYxQ;
 
-const STM32F215VE = @"STM32F215V(E-G)Tx";
+pub const STM32F215VE = @"STM32F215V(E-G)Tx";
 
-const STM32L071VZ = @"STM32L071V(B-Z)Ix";
+pub const STM32L071VZ = @"STM32L071V(B-Z)Ix";
 
-const STM32F071CB = @"STM32F071C(8-B)Tx";
+pub const STM32F071CB = @"STM32F071C(8-B)Tx";
 
-const STM32F105VB = @"STM32F105V(8-B)Hx";
+pub const STM32F105VB = @"STM32F105V(8-B)Hx";
 
-const STM32G0B1MB = @"STM32G0B1M(B-C-E)Tx";
+pub const STM32G0B1MB = @"STM32G0B1M(B-C-E)Tx";
 
-const STM32F723ZC = @"STM32F723Z(C-E)Ix";
+pub const STM32F723ZC = @"STM32F723Z(C-E)Ix";
 
-const STM32L4Q5RG = STM32L4Q5RGTx;
+pub const STM32L4Q5RG = STM32L4Q5RGTx;
 
-const STM32F469VE = @"STM32F469V(E-G)Tx";
+pub const STM32F469VE = @"STM32F469V(E-G)Tx";
 
-const STM32F205ZG = @"STM32F205Z(C-E-F-G)Tx";
+pub const STM32F205ZG = @"STM32F205Z(C-E-F-G)Tx";
 
-const STM32H7A3QI = STM32H7A3QIYxQ;
+pub const STM32H7A3QI = STM32H7A3QIYxQ;
 
-const STM32L073VZ = @"STM32L073V(B-Z)Ix";
+pub const STM32L073VZ = @"STM32L073V(B-Z)Ix";
 
-const STM32U5A5AJ = STM32U5A5AJHx;
+pub const STM32U5A5AJ = STM32U5A5AJHx;
 
-const STM32F207ZG = @"STM32F207Z(C-E-F-G)Tx";
+pub const STM32F207ZG = @"STM32F207Z(C-E-F-G)Tx";
 
-const STM32L053R6 = @"STM32L053R(6-8)Hx";
+pub const STM32L053R6 = @"STM32L053R(6-8)Hx";
 
-const STM32F042T6 = STM32F042T6Yx;
+pub const STM32F042T6 = STM32F042T6Yx;
 
-const STM32WBA54CG = STM32WBA54CGUx;
+pub const STM32WBA54CG = STM32WBA54CGUx;
 
-const STM32F302RB = @"STM32F302R(B-C)Tx";
+pub const STM32F302RB = @"STM32F302R(B-C)Tx";
 
-const STM32F439ZI = @"STM32F439Z(G-I)Tx";
+pub const STM32F439ZI = @"STM32F439Z(G-I)Tx";
 
-const STM32C031F6 = @"STM32C031F(4-6)Px";
+pub const STM32C031F6 = @"STM32C031F(4-6)Px";
 
-const STM32F769AG = @"STM32F769A(G-I)Yx";
+pub const STM32F769AG = @"STM32F769A(G-I)Yx";
 
-const STM32F048T6 = STM32F048T6Yx;
+pub const STM32F048T6 = STM32F048T6Yx;
 
-const STM32G471MC = @"STM32G471M(C-E)Tx";
+pub const STM32G471MC = @"STM32G471M(C-E)Tx";
 
-const STM32H563RG = STM32H563RGTx;
+pub const STM32H563RG = STM32H563RGTx;
 
-const STM32F103VB = @"STM32F103V(8-B)Hx";
+pub const STM32F103VB = @"STM32F103V(8-B)Hx";
 
-const STM32H753XI = STM32H753XIHx;
+pub const STM32H753XI = STM32H753XIHx;
 
-const STM32F107VB = @"STM32F107V(B-C)Tx";
+pub const STM32F107VB = @"STM32F107V(B-C)Tx";
 
-const STM32G431C8 = @"STM32G431C(6-8-B)Tx";
+pub const STM32G431C8 = @"STM32G431C(6-8-B)Tx";
 
-const STM32G071C6 = @"STM32G071C(6-8-B)Tx";
+pub const STM32G071C6 = @"STM32G071C(6-8-B)Tx";
 
-const STM32G474MC = @"STM32G474M(B-C-E)Tx";
+pub const STM32G474MC = @"STM32G474M(B-C-E)Tx";
 
-const STM32G0B1KB = @"STM32G0B1K(B-C-E)Tx";
+pub const STM32G0B1KB = @"STM32G0B1K(B-C-E)Tx";
 
-const STM32F769II = STM32F769IITx;
+pub const STM32F769II = STM32F769IITx;
 
-const STM32H503CB = STM32H503CBTx;
+pub const STM32H503CB = STM32H503CBTx;
 
-const STM32L011F4 = @"STM32L011F(3-4)Px";
+pub const STM32L011F4 = @"STM32L011F(3-4)Px";
 
-const STM32H7B0ZB = STM32H7B0ZBTx;
+pub const STM32H7B0ZB = STM32H7B0ZBTx;
 
-const STM32G051F6 = @"STM32G051F(6-8)Px";
+pub const STM32G051F6 = @"STM32G051F(6-8)Px";
 
-const STM32U595AJ = STM32U595AJHx;
+pub const STM32U595AJ = STM32U595AJHx;
 
-const STM32F469VI = STM32F469VITx;
+pub const STM32F469VI = STM32F469VITx;
 
-const STM32H750XB = STM32H750XBHx;
+pub const STM32H750XB = STM32H750XBHx;
 
-const STM32F469IG = @"STM32F469I(E-G)Tx";
+pub const STM32F469IG = @"STM32F469I(E-G)Tx";
 
-const STM32U073R8 = STM32U073R8Ix;
+pub const STM32U073R8 = STM32U073R8Ix;
 
-const STM32F405OE = @"STM32F405O(E-G)Yx";
+pub const STM32F405OE = @"STM32F405O(E-G)Yx";
 
-const STM32G473QC = @"STM32G473Q(B-C-E)Tx";
+pub const STM32G473QC = @"STM32G473Q(B-C-E)Tx";
 
-const STM32F401CE = @"STM32F401C(D-E)Ux";
+pub const STM32F401CE = @"STM32F401C(D-E)Ux";
 
-const STM32WB55CE = STM32WB55CEUx;
+pub const STM32WB55CE = STM32WB55CEUx;
 
-const STM32H7B0IB = STM32H7B0IBKxQ;
+pub const STM32H7B0IB = STM32H7B0IBKxQ;
 
-const STM32F207VC = @"STM32F207V(C-E-F-G)Tx";
+pub const STM32F207VC = @"STM32F207V(C-E-F-G)Tx";
 
-const STM32H7S3L8 = STM32H7S3L8Hx;
+pub const STM32H7S3L8 = STM32H7S3L8Hx;
 
-const STM32C011J4 = @"STM32C011J(4-6)Mx";
+pub const STM32C011J4 = @"STM32C011J(4-6)Mx";
 
-const STM32H725IE = STM32H725IEKx;
+pub const STM32H725IE = STM32H725IEKx;
 
-const STM32G473CC = @"STM32G473C(B-C-E)Tx";
+pub const STM32G473CC = @"STM32G473C(B-C-E)Tx";
 
-const STM32F051T8 = STM32F051T8Yx;
+pub const STM32F051T8 = STM32F051T8Yx;
 
-const STM32F038C6 = STM32F038C6Tx;
+pub const STM32F038C6 = STM32F038C6Tx;
 
-const STM32F429VI = STM32F429VITx;
+pub const STM32F429VI = STM32F429VITx;
 
-const STM32L4A6AG = STM32L4A6AGIx;
+pub const STM32L4A6AG = STM32L4A6AGIx;
 
-const STM32F411VE = @"STM32F411V(C-E)Hx";
+pub const STM32F411VE = @"STM32F411V(C-E)Hx";
 
-const STM32F100VB = @"STM32F100V(8-B)Tx";
+pub const STM32F100VB = @"STM32F100V(8-B)Tx";
 
-const STM32L4Q5QG = STM32L4Q5QGIx;
+pub const STM32L4Q5QG = STM32L4Q5QGIx;
 
-const STM32H747XI = STM32H747XIHx;
+pub const STM32H747XI = STM32H747XIHx;
 
-const STM32L152CB = @"STM32L152C(6-8-B)Tx";
+pub const STM32L152CB = @"STM32L152C(6-8-B)Tx";
 
-const STM32WB10CC = STM32WB10CCUx;
+pub const STM32WB10CC = STM32WB10CCUx;
 
-const STM32F417IG = @"STM32F417I(E-G)Hx";
+pub const STM32F417IG = @"STM32F417I(E-G)Hx";
 
-const STM32U585CI = STM32U585CITx;
+pub const STM32U585CI = STM32U585CITx;
 
-const STM32F205RC = @"STM32F205R(B-C-E-F-G)Tx";
+pub const STM32F205RC = @"STM32F205R(B-C-E-F-G)Tx";
 
-const STM32F756NG = STM32F756NGHx;
+pub const STM32F756NG = STM32F756NGHx;
 
-const STM32G441VB = STM32G441VBTx;
+pub const STM32G441VB = STM32G441VBTx;
 
-const STM32L552QE = @"STM32L552Q(C-E)IxQ";
+pub const STM32L552QE = @"STM32L552Q(C-E)IxQ";
 
-const STM32F031G4 = @"STM32F031G(4-6)Ux";
+pub const STM32F031G4 = @"STM32F031G(4-6)Ux";
 
-const STM32F205RE = @"STM32F205R(B-C-E-F-G)Tx";
+pub const STM32F205RE = @"STM32F205R(B-C-E-F-G)Tx";
 
-const STM32G4A1ME = STM32G4A1MESx;
+pub const STM32G4A1ME = STM32G4A1MESx;
 
-const STM32L031C4 = @"STM32L031C(4-6)Tx";
+pub const STM32L031C4 = @"STM32L031C(4-6)Tx";
 
-const STM32G4A1RE = STM32G4A1REIx;
+pub const STM32G4A1RE = STM32G4A1REIx;
 
-const STM32G031G8 = @"STM32G031G(4-6-8)Ux";
+pub const STM32G031G8 = @"STM32G031G(4-6-8)Ux";
 
-const STM32F103CB = @"STM32F103C(8-B)Tx";
+pub const STM32F103CB = @"STM32F103C(8-B)Tx";
 
-const STM32G051G6 = @"STM32G051G(6-8)Ux";
+pub const STM32G051G6 = @"STM32G051G(6-8)Ux";
 
-const STM32L486JG = STM32L486JGYx;
+pub const STM32L486JG = STM32L486JGYx;
 
-const STM32C031K4 = @"STM32C031K(4-6)Tx";
+pub const STM32C031K4 = @"STM32C031K(4-6)Tx";
 
-const STM32F100RB = @"STM32F100R(8-B)Hx";
+pub const STM32F100RB = @"STM32F100R(8-B)Hx";
 
-const @"STM32L152C6-A" = @"STM32L152C(6-8-B)TxA";
+pub const @"STM32L152C6-A" = @"STM32L152C(6-8-B)TxA";
 
-const STM32F437IG = @"STM32F437I(G-I)Hx";
+pub const STM32F437IG = @"STM32F437I(G-I)Hx";
 
-const STM32F030K6 = STM32F030K6Tx;
+pub const STM32F030K6 = STM32F030K6Tx;
 
-const STM32F058T8 = STM32F058T8Yx;
+pub const STM32F058T8 = STM32F058T8Yx;
 
-const STM32L4Q5AG = STM32L4Q5AGIx;
+pub const STM32L4Q5AG = STM32L4Q5AGIx;
 
-const STM32F101VD = @"STM32F101V(C-D-E)Tx";
+pub const STM32F101VD = @"STM32F101V(C-D-E)Tx";
 
-const STM32L071V8 = STM32L071V8Ix;
+pub const STM32L071V8 = STM32L071V8Ix;
 
-const STM32WB55CG = STM32WB55CGUx;
+pub const STM32WB55CG = STM32WB55CGUx;
 
-const STM32L073V8 = STM32L073V8Ix;
+pub const STM32L073V8 = STM32L073V8Ix;
 
-const STM32U073HC = STM32U073HCYx;
+pub const STM32U073HC = STM32U073HCYx;
 
-const STM32L412T8 = STM32L412T8Yx;
+pub const STM32L412T8 = STM32L412T8Yx;
 
-const STM32U535JE = STM32U535JEYxQ;
+pub const STM32U535JE = STM32U535JEYxQ;
 test "COMPILE CHECK" {
     //TODO: Fix G0
 
@@ -114350,22 +114350,6 @@ test "STM32L47 RCC calculations" {
 
 test "STM32H723 RCC calculations" {
     const base_file = STM32H723VG;
-    const base_tree = try STM32H723VG.get_clocks(.{});
-
-    const config_tree = try STM32H723VG.get_clocks(.{
-        .PLLSourceVirtual = .HSI,
-        .DIVM1 = 4,
-        .DIVN1 = 34,
-        .DIVP1 = 1,
-        .SYSCLKSource = .PLL1_P,
-        .HPRE = .Div2,
-        .D1PPRE = .Div2,
-        .D2PPRE1 = .Div2,
-        .D2PPRE2 = .Div2,
-        .D3PPRE = .Div2,
-        .USBCLockSelection = .HSI48,
-        .flags = .{ .USB_OTG_FSUsed_ForRCC = true },
-    });
 
     //if USB use PLL, HSE must to be the source
     try std.testing.expectError(error.InvalidConfig, STM32H723VG.get_clocks(.{
@@ -114382,6 +114366,23 @@ test "STM32H723 RCC calculations" {
         .USBCLockSelection = .PLL1_Q,
         .flags = .{ .USB_OTG_FSUsed_ForRCC = true },
     }));
+
+    const base_tree = try STM32H723VG.get_clocks(.{});
+
+    const config_tree = try STM32H723VG.get_clocks(.{
+        .PLLSourceVirtual = .HSI,
+        .DIVM1 = 4,
+        .DIVN1 = 34,
+        .DIVP1 = 1,
+        .SYSCLKSource = .PLL1_P,
+        .HPRE = .Div2,
+        .D1PPRE = .Div2,
+        .D2PPRE1 = .Div2,
+        .D2PPRE2 = .Div2,
+        .D3PPRE = .Div2,
+        .USBCLockSelection = .HSI48,
+        .flags = .{ .USB_OTG_FSUsed_ForRCC = true },
+    });
 
     try std.testing.expectEqual(base_tree.clock.AHBOutput, 64_000_000);
     try std.testing.expectEqual(base_tree.clock.APB1Output, 64_000_000);

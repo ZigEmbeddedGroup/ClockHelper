@@ -1580,6 +1580,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIRCDiv: u32,
+            LSE_VALUE: f32,
+            HSE_VALUE: f32,
             PRESCALERUSB: PRESCALERUSBList,
             SYSCLKSourceVirtual: SYSCLKSourceVirtualList,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
@@ -1734,6 +1736,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIRCDiv: u32,
+            LSE_VALUE: f32,
+            HSE_VALUE: f32,
             PRESCALERUSB: RCC_USBPRE,
             SYSCLKSourceVirtual: RCC_SW,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
@@ -1781,6 +1785,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .HSIRCDiv = cubemx_config.HSIRCDiv,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
                     .PRESCALERUSB = try cubemx_config.PRESCALERUSB.to_enum(),
                     .SYSCLKSourceVirtual = try cubemx_config.SYSCLKSourceVirtual.to_enum(),
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
@@ -4676,8 +4682,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(FLITFCLKFreq_ValueValue);
             ref_out.HSIRCDiv = HSIRCDivValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ref_out.PRESCALERUSB = PRESCALERUSBValue;
             ignore_value(USBFreq_ValueValue);
             ref_out.SYSCLKSourceVirtual = SYSCLKSourceVirtualValue;

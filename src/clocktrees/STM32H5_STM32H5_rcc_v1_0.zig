@@ -3509,6 +3509,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDiv: HSIDivList,
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: SYSCLKSourceList,
             PLLSourceVirtual: PLLSourceVirtualList,
             PLL2Source: PLL2SourceList,
@@ -3576,14 +3579,17 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             SPI6CLockSelection: SPI6CLockSelectionList,
             SPI2CLockSelection: SPI2CLockSelectionList,
             PLLN: u32,
+            PLLFRACN: u32,
             PLL1P: PLL1PList,
             PLL1Q: u32,
             PLL1R: u32,
             PLL2N: u32,
+            PLL2FRACN: u32,
             PLL2P: u32,
             PLL2Q: u32,
             PLL2R: u32,
             PLL3N: u32,
+            PLL3FRACN: u32,
             PLL3P: u32,
             PLL3Q: u32,
             PLL3R: u32,
@@ -3838,6 +3844,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDiv: RCC_HSIDIV,
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: RCC_SW,
             PLLSourceVirtual: RCC_PLLSRC,
             PLL2Source: RCC_PLLSRC,
@@ -3905,14 +3914,17 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             SPI6CLockSelection: RCC_SPI6SEL,
             SPI2CLockSelection: RCC_SPI2SEL,
             PLLN: u32,
+            PLLFRACN: u32,
             PLL1P: RCC_PLLDIV,
             PLL1Q: u32,
             PLL1R: u32,
             PLL2N: u32,
+            PLL2FRACN: u32,
             PLL2P: u32,
             PLL2Q: u32,
             PLL2R: u32,
             PLL3N: u32,
+            PLL3FRACN: u32,
             PLL3P: u32,
             PLL3Q: u32,
             PLL3R: u32,
@@ -3948,6 +3960,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .HSIDiv = try cubemx_config.HSIDiv.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSI_VALUE = cubemx_config.LSI_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .PLLSourceVirtual = try cubemx_config.PLLSourceVirtual.to_enum(),
                     .PLL2Source = try cubemx_config.PLL2Source.to_enum(),
@@ -4015,14 +4030,17 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                     .SPI6CLockSelection = try cubemx_config.SPI6CLockSelection.to_enum(),
                     .SPI2CLockSelection = try cubemx_config.SPI2CLockSelection.to_enum(),
                     .PLLN = cubemx_config.PLLN,
+                    .PLLFRACN = cubemx_config.PLLFRACN,
                     .PLL1P = try cubemx_config.PLL1P.to_enum(),
                     .PLL1Q = cubemx_config.PLL1Q,
                     .PLL1R = cubemx_config.PLL1R,
                     .PLL2N = cubemx_config.PLL2N,
+                    .PLL2FRACN = cubemx_config.PLL2FRACN,
                     .PLL2P = cubemx_config.PLL2P,
                     .PLL2Q = cubemx_config.PLL2Q,
                     .PLL2R = cubemx_config.PLL2R,
                     .PLL3N = cubemx_config.PLL3N,
+                    .PLL3FRACN = cubemx_config.PLL3FRACN,
                     .PLL3P = cubemx_config.PLL3P,
                     .PLL3Q = cubemx_config.PLL3Q,
                     .PLL3R = cubemx_config.PLL3R,
@@ -12447,9 +12465,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.HSIDiv = HSIDivValue;
             ignore_value(CRSFreq_ValueValue);
             ignore_value(HSI48_VALUEValue);
-            ignore_value(HSE_VALUEValue);
-            ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
+            ref_out.LSI_VALUE = LSI_VALUEValue;
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ignore_value(CSI_VALUEValue);
             ignore_value(EXTERNAL_CLOCK_VALUEValue);
             ref_out.SYSCLKSource = SYSCLKSourceValue;
@@ -12579,13 +12597,13 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.SPI2CLockSelection = SPI2CLockSelectionValue;
             ignore_value(SPI2Freq_ValueValue);
             ref_out.PLLN = PLLNValue;
-            ignore_value(PLLFRACNValue);
+            ref_out.PLLFRACN = PLLFRACNValue;
             ref_out.PLL1P = PLL1PValue;
             ref_out.PLL1Q = PLL1QValue;
             ignore_value(PLLQoutputFreq_ValueValue);
             ref_out.PLL1R = PLL1RValue;
             ref_out.PLL2N = PLL2NValue;
-            ignore_value(PLL2FRACNValue);
+            ref_out.PLL2FRACN = PLL2FRACNValue;
             ref_out.PLL2P = PLL2PValue;
             ignore_value(PLL2PoutputFreq_ValueValue);
             ref_out.PLL2Q = PLL2QValue;
@@ -12593,7 +12611,7 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.PLL2R = PLL2RValue;
             ignore_value(PLL2RoutputFreq_ValueValue);
             ref_out.PLL3N = PLL3NValue;
-            ignore_value(PLL3FRACNValue);
+            ref_out.PLL3FRACN = PLL3FRACNValue;
             ref_out.PLL3P = PLL3PValue;
             ignore_value(PLL3PoutputFreq_ValueValue);
             ref_out.PLL3Q = PLL3QValue;

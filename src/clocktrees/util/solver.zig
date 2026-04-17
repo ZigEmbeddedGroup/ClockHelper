@@ -229,8 +229,10 @@ pub const ClockNode = struct {
 
     fn print_multi_frac(node: *const ClockNode) []const u8 {
         const mul_val = node.value;
-        const frac_val = node.parents[1].value;
-        const frac_max = node.parents[0].value;
+        const frac = node.parents[1];
+        const frac_val = frac.value;
+        const frac_max = frac.limit.max orelse unreachable;
+
         return comptimePrint("{d} + ({d}/{d})", .{ mul_val, frac_val, frac_max });
     }
 

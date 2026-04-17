@@ -894,6 +894,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const CubeMXOutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             RCC_RTC_Clock_SourceVirtual: RCC_RTC_Clock_SourceVirtualList,
             RCC_RTC_Clock_Source_FROM_HSE: RCC_RTC_Clock_Source_FROM_HSEList,
             SYSCLKSource: SYSCLKSourceList,
@@ -1015,6 +1017,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const OutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             RCC_RTC_Clock_SourceVirtual: RCC_RTCSEL,
             RCC_RTC_Clock_Source_FROM_HSE: RCC_RTC_Clock_Source_FROM_HSEList,
             SYSCLKSource: RCC_SW,
@@ -1047,6 +1051,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn from_cubemx_output_config(cubemx_config: CubeMXOutputConfig) !OutputConfig {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .RCC_RTC_Clock_SourceVirtual = try cubemx_config.RCC_RTC_Clock_SourceVirtual.to_enum(),
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
@@ -3633,9 +3639,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             out.PLLI2SCLK = try PLLI2SCLK.get_extra_output();
             out.VCOI2SOutput = try VCOI2SOutput.get_extra_output();
             ignore_value(HSI_VALUEValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.RCC_RTC_Clock_SourceVirtual = RCC_RTC_Clock_SourceVirtualValue;
             ignore_value(RTCFreq_ValueValue);
             ignore_value(WatchDogFreq_ValueValue);

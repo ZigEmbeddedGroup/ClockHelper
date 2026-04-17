@@ -1883,6 +1883,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const CubeMXOutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: SYSCLKSourceList,
             PLLSourceVirtual: PLLSourceVirtualList,
             PLLM: u32,
@@ -2116,6 +2119,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const OutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSI_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: RCC_SW,
             PLLSourceVirtual: RCC_PLLSRC,
             PLLM: u32,
@@ -2190,6 +2196,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn from_cubemx_output_config(cubemx_config: CubeMXOutputConfig) !OutputConfig {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSI_VALUE = cubemx_config.LSI_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .PLLSourceVirtual = try cubemx_config.PLLSourceVirtual.to_enum(),
                     .PLLM = cubemx_config.PLLM,
@@ -7168,9 +7177,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             out.PLLI2SQCLK = try PLLI2SQCLK.get_extra_output();
             out.PLLI2SRCLK = try PLLI2SRCLK.get_extra_output();
             ignore_value(HSI_VALUEValue);
-            ignore_value(HSE_VALUEValue);
-            ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
+            ref_out.LSI_VALUE = LSI_VALUEValue;
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ignore_value(EXTERNAL_CLOCK_VALUEValue);
             ref_out.SYSCLKSource = SYSCLKSourceValue;
             ignore_value(SYSCLKFreq_VALUEValue);

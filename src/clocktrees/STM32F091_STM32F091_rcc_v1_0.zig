@@ -1017,7 +1017,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSICECDiv: u32,
+            LSE_VALUE: f32,
             CECClockSelection: CECClockSelectionList,
+            HSE_VALUE: f32,
             SYSCLKSource: SYSCLKSourceList,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
             RTCClockSelection: RTCClockSelectionList,
@@ -1146,7 +1148,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSICECDiv: u32,
+            LSE_VALUE: f32,
             CECClockSelection: RCC_CECSW,
+            HSE_VALUE: f32,
             SYSCLKSource: RCC_SW,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
             RTCClockSelection: RCC_RTCSEL,
@@ -1186,7 +1190,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .HSICECDiv = cubemx_config.HSICECDiv,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .CECClockSelection = try cubemx_config.CECClockSelection.to_enum(),
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
                     .RTCClockSelection = try cubemx_config.RTCClockSelection.to_enum(),
@@ -3685,10 +3691,10 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(HSI14_VALUEValue);
             ignore_value(ADCoutputFreq_ValueValue);
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.CECClockSelection = CECClockSelectionValue;
             ignore_value(CECFreq_ValueValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ref_out.SYSCLKSource = SYSCLKSourceValue;
             ignore_value(SYSCLKFreq_VALUEValue);
             ignore_value(I2SFreq_ValueValue);

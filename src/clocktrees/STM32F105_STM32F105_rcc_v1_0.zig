@@ -1019,6 +1019,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDivPLL: u32,
+            LSE_VALUE: f32,
+            HSE_VALUE: f32,
             Prediv2: Prediv2List,
             PLL2Mul: PLL2MulList,
             PLL2VCOMul2: u32,
@@ -1136,6 +1138,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDivPLL: u32,
+            LSE_VALUE: f32,
+            HSE_VALUE: f32,
             Prediv2: RCC_PREDIV1,
             PLL2Mul: RCC_PLL2MUL,
             PLL2VCOMul2: u32,
@@ -1172,6 +1176,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .HSIDivPLL = cubemx_config.HSIDivPLL,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
                     .Prediv2 = try cubemx_config.Prediv2.to_enum(),
                     .PLL2Mul = try cubemx_config.PLL2Mul.to_enum(),
                     .PLL2VCOMul2 = cubemx_config.PLL2VCOMul2,
@@ -3115,8 +3121,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(FLITFCLKFreq_ValueValue);
             ref_out.HSIDivPLL = HSIDivPLLValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ref_out.Prediv2 = Prediv2Value;
             ignore_value(Prediv2FreqValueValue);
             ref_out.PLL2Mul = PLL2MulValue;

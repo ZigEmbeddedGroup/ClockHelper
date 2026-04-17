@@ -699,6 +699,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDivPLL: u32,
+            LSE_VALUE: f32,
+            HSE_VALUE: f32,
             HSEDivPLL: HSEDivPLLList,
             SYSCLKSource: SYSCLKSourceList,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
@@ -783,6 +785,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             flags: OutputFlags = .{},
 
             HSIDivPLL: u32,
+            LSE_VALUE: f32,
+            HSE_VALUE: f32,
             HSEDivPLL: RCC_PREDIV1,
             SYSCLKSource: RCC_SW,
             RCC_RTC_Clock_Source_FROM_HSE: u32,
@@ -808,6 +812,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
                     .HSIDivPLL = cubemx_config.HSIDivPLL,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
                     .HSEDivPLL = try cubemx_config.HSEDivPLL.to_enum(),
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .RCC_RTC_Clock_Source_FROM_HSE = cubemx_config.RCC_RTC_Clock_Source_FROM_HSE,
@@ -2097,8 +2103,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(FLITFCLKFreq_ValueValue);
             ref_out.HSIDivPLL = HSIDivPLLValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ref_out.HSEDivPLL = HSEDivPLLValue;
             ref_out.SYSCLKSource = SYSCLKSourceValue;
             ignore_value(SYSCLKFreq_VALUEValue);

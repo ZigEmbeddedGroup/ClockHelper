@@ -1714,6 +1714,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const CubeMXOutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: SYSCLKSourceList,
             PLLSourceVirtual: PLLSourceVirtualList,
             PLLM: PLLMList,
@@ -1904,6 +1906,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
         pub const OutputConfig = struct {
             flags: OutputFlags = .{},
 
+            HSE_VALUE: f32,
+            LSE_VALUE: f32,
             SYSCLKSource: RCC_SW,
             PLLSourceVirtual: RCC_PLLSRC,
             PLLM: RCC_PLLM,
@@ -1961,6 +1965,8 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn from_cubemx_output_config(cubemx_config: CubeMXOutputConfig) !OutputConfig {
                 return OutputConfig{
                     .flags = cubemx_config.flags,
+                    .HSE_VALUE = cubemx_config.HSE_VALUE,
+                    .LSE_VALUE = cubemx_config.LSE_VALUE,
                     .SYSCLKSource = try cubemx_config.SYSCLKSource.to_enum(),
                     .PLLSourceVirtual = try cubemx_config.PLLSourceVirtual.to_enum(),
                     .PLLM = try cubemx_config.PLLM.to_enum(),
@@ -5933,9 +5939,9 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ignore_value(HSI_VALUEValue);
             ignore_value(HSI48_VALUEValue);
             ignore_value(CRSFreq_ValueValue);
-            ignore_value(HSE_VALUEValue);
+            ref_out.HSE_VALUE = HSE_VALUEValue;
             ignore_value(LSI_VALUEValue);
-            ignore_value(LSE_VALUEValue);
+            ref_out.LSE_VALUE = LSE_VALUEValue;
             ref_out.SYSCLKSource = SYSCLKSourceValue;
             ignore_value(SYSCLKFreq_VALUEValue);
             ref_out.PLLSourceVirtual = PLLSourceVirtualValue;
