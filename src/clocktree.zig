@@ -114350,23 +114350,6 @@ test "STM32L47 RCC calculations" {
 
 test "STM32H723 RCC calculations" {
     const base_file = STM32H723VG;
-
-    //if USB use PLL, HSE must to be the source
-    try std.testing.expectError(error.InvalidConfig, STM32H723VG.get_clocks(.{
-        .PLLSourceVirtual = .HSI,
-        .DIVM1 = 4,
-        .DIVN1 = 34,
-        .DIVP1 = 1,
-        .SYSCLKSource = .PLL1_P,
-        .HPRE = .Div2,
-        .D1PPRE = .Div2,
-        .D2PPRE1 = .Div2,
-        .D2PPRE2 = .Div2,
-        .D3PPRE = .Div2,
-        .USBCLockSelection = .PLL1_Q,
-        .flags = .{ .USB_OTG_FSUsed_ForRCC = true },
-    }));
-
     const base_tree = try STM32H723VG.get_clocks(.{});
 
     const config_tree = try STM32H723VG.get_clocks(.{
@@ -114383,6 +114366,22 @@ test "STM32H723 RCC calculations" {
         .USBCLockSelection = .HSI48,
         .flags = .{ .USB_OTG_FSUsed_ForRCC = true },
     });
+
+    //if USB use PLL, HSE must to be the source
+    try std.testing.expectError(error.InvalidConfig, STM32H723VG.get_clocks(.{
+        .PLLSourceVirtual = .HSI,
+        .DIVM1 = 4,
+        .DIVN1 = 34,
+        .DIVP1 = 1,
+        .SYSCLKSource = .PLL1_P,
+        .HPRE = .Div2,
+        .D1PPRE = .Div2,
+        .D2PPRE1 = .Div2,
+        .D2PPRE2 = .Div2,
+        .D3PPRE = .Div2,
+        .USBCLockSelection = .PLL1_Q,
+        .flags = .{ .USB_OTG_FSUsed_ForRCC = true },
+    }));
 
     try std.testing.expectEqual(base_tree.clock.AHBOutput, 64_000_000);
     try std.testing.expectEqual(base_tree.clock.APB1Output, 64_000_000);

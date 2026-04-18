@@ -157,7 +157,7 @@ pub const ClockNode = struct {
                     .NoParent => break :blk "No Parent list!",
                     .Overflow => |data| {
                         const max_str = if (data.node.limit.max_expr) |expr| expr else "";
-                        break :blk comptimePrint("Overflow | Recive: {d} max: {s}({d})\n Limit by: expr: {s} - diagnostic: {s}\n", .{
+                        break :blk comptimePrint("Overflow | Recive: {d} max: {s}({d}) Limit by: expr: {s} - diagnostic: {s}", .{
                             data.recive,
                             max_str,
                             data.limit,
@@ -232,7 +232,6 @@ pub const ClockNode = struct {
         const frac = node.parents[1];
         const frac_val = frac.value;
         const frac_max = frac.limit.max orelse unreachable;
-
         return comptimePrint("{d} + ({d}/{d})", .{ mul_val, frac_val, frac_max });
     }
 
