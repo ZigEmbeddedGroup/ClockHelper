@@ -157,7 +157,7 @@ pub const ClockNode = struct {
                     .NoParent => break :blk "No Parent list!",
                     .Overflow => |data| {
                         const max_str = if (data.node.limit.max_expr) |expr| expr else "";
-                        break :blk comptimePrint("Overflow | Recive: {d} max: {s}({d}) Limit by: expr: {s} - diagnostic: {s}", .{
+                        break :blk comptimePrint("Overflow | Recive: {d} max: {s}({d})\n Limit by: expr: {s} - diagnostic: {s}\n", .{
                             data.recive,
                             max_str,
                             data.limit,

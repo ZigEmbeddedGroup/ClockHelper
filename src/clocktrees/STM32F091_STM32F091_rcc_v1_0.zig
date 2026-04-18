@@ -18,77 +18,16 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
     return struct {
 
         //=======Embassy Enum Types========
-        pub const RCC_CECSW = enum(u1) {
-            HSI_DIV_244 = 0,
+        pub const RCC_RTCSEL = enum(u2) {
             LSE = 1,
-        };
-        pub const RCC_PLLSRC = enum(u2) {
-            HSI_Div2 = 0,
-            HSI_Div_PREDIV = 1,
-            HSE_Div_PREDIV = 2,
-            HSI48_Div_PREDIV = 3,
-        };
-        pub const RCC_LSEDRV = enum(u2) {
-            Low = 0,
-            MediumHigh = 1,
-            MediumLow = 2,
-            High = 3,
+            LSI = 2,
+            HSE = 3,
         };
         pub const RCC_USARTSW = enum(u2) {
             PCLK1 = 0,
             SYS = 1,
             LSE = 2,
             HSI = 3,
-        };
-        pub const RCC_SW = enum(u2) {
-            HSI = 0,
-            HSE = 1,
-            PLL1_P = 2,
-            HSI48 = 3,
-        };
-        pub const RCC_MCOSEL = enum(u4) {
-            HSI14 = 1,
-            LSI = 2,
-            LSE = 3,
-            SYS = 4,
-            HSI = 5,
-            HSE = 6,
-            PLL = 7,
-            HSI48 = 8,
-        };
-        pub const RCC_RTCSEL = enum(u2) {
-            LSE = 1,
-            LSI = 2,
-            HSE = 3,
-        };
-        pub const RCC_MCOPRE = enum(u3) {
-            Div1 = 0,
-            Div2 = 1,
-            Div4 = 2,
-            Div8 = 3,
-            Div16 = 4,
-            Div32 = 5,
-            Div64 = 6,
-            Div128 = 7,
-        };
-        pub const RCC_ICSW = enum(u1) {
-            HSI = 0,
-            SYS = 1,
-        };
-        pub const FLASH_LATENCY = enum(u3) {
-            WS0 = 0,
-            WS1 = 1,
-        };
-        pub const RCC_HPRE = enum(u4) {
-            Div1 = 0,
-            Div2 = 8,
-            Div4 = 9,
-            Div8 = 10,
-            Div16 = 11,
-            Div64 = 12,
-            Div128 = 13,
-            Div256 = 14,
-            Div512 = 15,
         };
         pub const RCC_PREDIV = enum(u4) {
             Div1 = 0,
@@ -108,6 +47,16 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             Div15 = 14,
             Div16 = 15,
         };
+        pub const RCC_PLLSRC = enum(u2) {
+            HSI_Div2 = 0,
+            HSI_Div_PREDIV = 1,
+            HSE_Div_PREDIV = 2,
+            HSI48_Div_PREDIV = 3,
+        };
+        pub const RCC_ICSW = enum(u1) {
+            HSI = 0,
+            SYS = 1,
+        };
         pub const RCC_PLLMUL = enum(u4) {
             Mul2 = 0,
             Mul3 = 1,
@@ -125,12 +74,63 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             Mul15 = 13,
             Mul16 = 14,
         };
+        pub const RCC_SW = enum(u2) {
+            HSI = 0,
+            HSE = 1,
+            PLL1_P = 2,
+            HSI48 = 3,
+        };
+        pub const RCC_MCOPRE = enum(u3) {
+            Div1 = 0,
+            Div2 = 1,
+            Div4 = 2,
+            Div8 = 3,
+            Div16 = 4,
+            Div32 = 5,
+            Div64 = 6,
+            Div128 = 7,
+        };
+        pub const FLASH_LATENCY = enum(u3) {
+            WS0 = 0,
+            WS1 = 1,
+        };
+        pub const RCC_HPRE = enum(u4) {
+            Div1 = 0,
+            Div2 = 8,
+            Div4 = 9,
+            Div8 = 10,
+            Div16 = 11,
+            Div64 = 12,
+            Div128 = 13,
+            Div256 = 14,
+            Div512 = 15,
+        };
+        pub const RCC_LSEDRV = enum(u2) {
+            Low = 0,
+            MediumHigh = 1,
+            MediumLow = 2,
+            High = 3,
+        };
+        pub const RCC_CECSW = enum(u1) {
+            HSI_DIV_244 = 0,
+            LSE = 1,
+        };
         pub const RCC_PPRE = enum(u3) {
             Div1 = 0,
             Div2 = 4,
             Div4 = 5,
             Div8 = 6,
             Div16 = 7,
+        };
+        pub const RCC_MCOSEL = enum(u4) {
+            HSI14 = 1,
+            LSI = 2,
+            LSE = 3,
+            SYS = 4,
+            HSI = 5,
+            HSE = 6,
+            PLL = 7,
+            HSI48 = 8,
         };
 
         pub const CECClockSelectionList = enum {
@@ -139,14 +139,14 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_CECSW {
                 return switch (self) {
-                    .RCC_CECCLKSOURCE_HSI => .HSI_DIV_244,
                     .RCC_CECCLKSOURCE_LSE => .LSE,
+                    .RCC_CECCLKSOURCE_HSI => .HSI_DIV_244,
                 };
             }
             pub fn from_enum(item: RCC_CECSW) anyerror!@This() {
                 return switch (item) {
-                    .HSI_DIV_244 => .RCC_CECCLKSOURCE_HSI,
                     .LSE => .RCC_CECCLKSOURCE_LSE,
+                    .HSI_DIV_244 => .RCC_CECCLKSOURCE_HSI,
                 };
             }
         };
@@ -159,17 +159,17 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_SW {
                 return switch (self) {
-                    .RCC_SYSCLKSOURCE_HSE => .HSE,
                     .RCC_SYSCLKSOURCE_HSI48 => .HSI48,
                     .RCC_SYSCLKSOURCE_HSI => .HSI,
+                    .RCC_SYSCLKSOURCE_HSE => .HSE,
                     .RCC_SYSCLKSOURCE_PLLCLK => .PLL1_P,
                 };
             }
             pub fn from_enum(item: RCC_SW) anyerror!@This() {
                 return switch (item) {
-                    .HSE => .RCC_SYSCLKSOURCE_HSE,
                     .HSI48 => .RCC_SYSCLKSOURCE_HSI48,
                     .HSI => .RCC_SYSCLKSOURCE_HSI,
+                    .HSE => .RCC_SYSCLKSOURCE_HSE,
                     .PLL1_P => .RCC_SYSCLKSOURCE_PLLCLK,
                 };
             }
@@ -182,15 +182,15 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_RTCSEL {
                 return switch (self) {
-                    .RCC_RTCCLKSOURCE_LSE => .LSE,
                     .RCC_RTCCLKSOURCE_HSE_DIV32 => .HSE,
+                    .RCC_RTCCLKSOURCE_LSE => .LSE,
                     .RCC_RTCCLKSOURCE_LSI => .LSI,
                 };
             }
             pub fn from_enum(item: RCC_RTCSEL) anyerror!@This() {
                 return switch (item) {
-                    .LSE => .RCC_RTCCLKSOURCE_LSE,
                     .HSE => .RCC_RTCCLKSOURCE_HSE_DIV32,
+                    .LSE => .RCC_RTCCLKSOURCE_LSE,
                     .LSI => .RCC_RTCCLKSOURCE_LSI,
                 };
             }
@@ -220,26 +220,26 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_MCOSEL {
                 return switch (self) {
+                    .RCC_MCO1SOURCE_HSI => .HSI,
                     .RCC_MCO1SOURCE_HSE => .HSE,
                     .RCC_MCO1SOURCE_LSE => .LSE,
-                    .RCC_MCO1SOURCE_HSI => .HSI,
-                    .RCC_MCO1SOURCE_HSI48 => .HSI48,
                     .MCOMultDivisor => .PLL,
-                    .RCC_MCO1SOURCE_LSI => .LSI,
                     .RCC_MCO1SOURCE_HSI14 => .HSI14,
+                    .RCC_MCO1SOURCE_HSI48 => .HSI48,
                     .RCC_MCO1SOURCE_SYSCLK => .SYS,
+                    .RCC_MCO1SOURCE_LSI => .LSI,
                 };
             }
             pub fn from_enum(item: RCC_MCOSEL) anyerror!@This() {
                 return switch (item) {
+                    .HSI => .RCC_MCO1SOURCE_HSI,
                     .HSE => .RCC_MCO1SOURCE_HSE,
                     .LSE => .RCC_MCO1SOURCE_LSE,
-                    .HSI => .RCC_MCO1SOURCE_HSI,
-                    .HSI48 => .RCC_MCO1SOURCE_HSI48,
                     .PLL => .MCOMultDivisor,
-                    .LSI => .RCC_MCO1SOURCE_LSI,
                     .HSI14 => .RCC_MCO1SOURCE_HSI14,
+                    .HSI48 => .RCC_MCO1SOURCE_HSI48,
                     .SYS => .RCC_MCO1SOURCE_SYSCLK,
+                    .LSI => .RCC_MCO1SOURCE_LSI,
                 };
             }
         };
@@ -257,25 +257,25 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn to_enum(self: @This()) anyerror!RCC_MCOPRE {
                 return switch (self) {
                     .RCC_MCODIV_4 => .Div4,
-                    .RCC_MCODIV_8 => .Div8,
+                    .RCC_MCODIV_1 => .Div1,
+                    .RCC_MCODIV_64 => .Div64,
                     .RCC_MCODIV_128 => .Div128,
                     .RCC_MCODIV_2 => .Div2,
-                    .RCC_MCODIV_32 => .Div32,
-                    .RCC_MCODIV_1 => .Div1,
                     .RCC_MCODIV_16 => .Div16,
-                    .RCC_MCODIV_64 => .Div64,
+                    .RCC_MCODIV_32 => .Div32,
+                    .RCC_MCODIV_8 => .Div8,
                 };
             }
             pub fn from_enum(item: RCC_MCOPRE) anyerror!@This() {
                 return switch (item) {
                     .Div4 => .RCC_MCODIV_4,
-                    .Div8 => .RCC_MCODIV_8,
+                    .Div1 => .RCC_MCODIV_1,
+                    .Div64 => .RCC_MCODIV_64,
                     .Div128 => .RCC_MCODIV_128,
                     .Div2 => .RCC_MCODIV_2,
-                    .Div32 => .RCC_MCODIV_32,
-                    .Div1 => .RCC_MCODIV_1,
                     .Div16 => .RCC_MCODIV_16,
-                    .Div64 => .RCC_MCODIV_64,
+                    .Div32 => .RCC_MCODIV_32,
+                    .Div8 => .RCC_MCODIV_8,
                 };
             }
             pub fn get(self: @This()) !f32 {
@@ -305,28 +305,28 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_HPRE {
                 return switch (self) {
-                    .RCC_SYSCLK_DIV4 => .Div4,
-                    .RCC_SYSCLK_DIV1 => .Div1,
-                    .RCC_SYSCLK_DIV64 => .Div64,
                     .RCC_SYSCLK_DIV256 => .Div256,
-                    .RCC_SYSCLK_DIV8 => .Div8,
-                    .RCC_SYSCLK_DIV128 => .Div128,
-                    .RCC_SYSCLK_DIV2 => .Div2,
-                    .RCC_SYSCLK_DIV512 => .Div512,
                     .RCC_SYSCLK_DIV16 => .Div16,
+                    .RCC_SYSCLK_DIV64 => .Div64,
+                    .RCC_SYSCLK_DIV512 => .Div512,
+                    .RCC_SYSCLK_DIV128 => .Div128,
+                    .RCC_SYSCLK_DIV1 => .Div1,
+                    .RCC_SYSCLK_DIV8 => .Div8,
+                    .RCC_SYSCLK_DIV4 => .Div4,
+                    .RCC_SYSCLK_DIV2 => .Div2,
                 };
             }
             pub fn from_enum(item: RCC_HPRE) anyerror!@This() {
                 return switch (item) {
-                    .Div4 => .RCC_SYSCLK_DIV4,
-                    .Div1 => .RCC_SYSCLK_DIV1,
-                    .Div64 => .RCC_SYSCLK_DIV64,
                     .Div256 => .RCC_SYSCLK_DIV256,
-                    .Div8 => .RCC_SYSCLK_DIV8,
-                    .Div128 => .RCC_SYSCLK_DIV128,
-                    .Div2 => .RCC_SYSCLK_DIV2,
-                    .Div512 => .RCC_SYSCLK_DIV512,
                     .Div16 => .RCC_SYSCLK_DIV16,
+                    .Div64 => .RCC_SYSCLK_DIV64,
+                    .Div512 => .RCC_SYSCLK_DIV512,
+                    .Div128 => .RCC_SYSCLK_DIV128,
+                    .Div1 => .RCC_SYSCLK_DIV1,
+                    .Div8 => .RCC_SYSCLK_DIV8,
+                    .Div4 => .RCC_SYSCLK_DIV4,
+                    .Div2 => .RCC_SYSCLK_DIV2,
                 };
             }
             pub fn get(self: @This()) !f32 {
@@ -365,20 +365,20 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_PPRE {
                 return switch (self) {
-                    .RCC_HCLK_DIV2 => .Div2,
-                    .RCC_HCLK_DIV1 => .Div1,
                     .RCC_HCLK_DIV4 => .Div4,
                     .RCC_HCLK_DIV8 => .Div8,
                     .RCC_HCLK_DIV16 => .Div16,
+                    .RCC_HCLK_DIV1 => .Div1,
+                    .RCC_HCLK_DIV2 => .Div2,
                 };
             }
             pub fn from_enum(item: RCC_PPRE) anyerror!@This() {
                 return switch (item) {
-                    .Div2 => .RCC_HCLK_DIV2,
-                    .Div1 => .RCC_HCLK_DIV1,
                     .Div4 => .RCC_HCLK_DIV4,
                     .Div8 => .RCC_HCLK_DIV8,
                     .Div16 => .RCC_HCLK_DIV16,
+                    .Div1 => .RCC_HCLK_DIV1,
+                    .Div2 => .RCC_HCLK_DIV2,
                 };
             }
             pub fn get(self: @This()) !f32 {
@@ -398,14 +398,14 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_ICSW {
                 return switch (self) {
-                    .RCC_I2C1CLKSOURCE_SYSCLK => .SYS,
                     .RCC_I2C1CLKSOURCE_HSI => .HSI,
+                    .RCC_I2C1CLKSOURCE_SYSCLK => .SYS,
                 };
             }
             pub fn from_enum(item: RCC_ICSW) anyerror!@This() {
                 return switch (item) {
-                    .SYS => .RCC_I2C1CLKSOURCE_SYSCLK,
                     .HSI => .RCC_I2C1CLKSOURCE_HSI,
+                    .SYS => .RCC_I2C1CLKSOURCE_SYSCLK,
                 };
             }
         };
@@ -418,18 +418,18 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_USARTSW {
                 return switch (self) {
-                    .RCC_USART1CLKSOURCE_PCLK1 => .PCLK1,
-                    .RCC_USART1CLKSOURCE_LSE => .LSE,
-                    .RCC_USART1CLKSOURCE_SYSCLK => .SYS,
                     .RCC_USART1CLKSOURCE_HSI => .HSI,
+                    .RCC_USART1CLKSOURCE_LSE => .LSE,
+                    .RCC_USART1CLKSOURCE_PCLK1 => .PCLK1,
+                    .RCC_USART1CLKSOURCE_SYSCLK => .SYS,
                 };
             }
             pub fn from_enum(item: RCC_USARTSW) anyerror!@This() {
                 return switch (item) {
-                    .PCLK1 => .RCC_USART1CLKSOURCE_PCLK1,
-                    .LSE => .RCC_USART1CLKSOURCE_LSE,
-                    .SYS => .RCC_USART1CLKSOURCE_SYSCLK,
                     .HSI => .RCC_USART1CLKSOURCE_HSI,
+                    .LSE => .RCC_USART1CLKSOURCE_LSE,
+                    .PCLK1 => .RCC_USART1CLKSOURCE_PCLK1,
+                    .SYS => .RCC_USART1CLKSOURCE_SYSCLK,
                 };
             }
         };
@@ -442,18 +442,18 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_USARTSW {
                 return switch (self) {
-                    .RCC_USART2CLKSOURCE_HSI => .HSI,
-                    .RCC_USART2CLKSOURCE_LSE => .LSE,
                     .RCC_USART2CLKSOURCE_SYSCLK => .SYS,
                     .RCC_USART2CLKSOURCE_PCLK1 => .PCLK1,
+                    .RCC_USART2CLKSOURCE_HSI => .HSI,
+                    .RCC_USART2CLKSOURCE_LSE => .LSE,
                 };
             }
             pub fn from_enum(item: RCC_USARTSW) anyerror!@This() {
                 return switch (item) {
-                    .HSI => .RCC_USART2CLKSOURCE_HSI,
-                    .LSE => .RCC_USART2CLKSOURCE_LSE,
                     .SYS => .RCC_USART2CLKSOURCE_SYSCLK,
                     .PCLK1 => .RCC_USART2CLKSOURCE_PCLK1,
+                    .HSI => .RCC_USART2CLKSOURCE_HSI,
+                    .LSE => .RCC_USART2CLKSOURCE_LSE,
                 };
             }
         };
@@ -466,18 +466,18 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_USARTSW {
                 return switch (self) {
-                    .RCC_USART3CLKSOURCE_HSI => .HSI,
+                    .RCC_USART3CLKSOURCE_LSE => .LSE,
                     .RCC_USART3CLKSOURCE_SYSCLK => .SYS,
                     .RCC_USART3CLKSOURCE_PCLK1 => .PCLK1,
-                    .RCC_USART3CLKSOURCE_LSE => .LSE,
+                    .RCC_USART3CLKSOURCE_HSI => .HSI,
                 };
             }
             pub fn from_enum(item: RCC_USARTSW) anyerror!@This() {
                 return switch (item) {
-                    .HSI => .RCC_USART3CLKSOURCE_HSI,
+                    .LSE => .RCC_USART3CLKSOURCE_LSE,
                     .SYS => .RCC_USART3CLKSOURCE_SYSCLK,
                     .PCLK1 => .RCC_USART3CLKSOURCE_PCLK1,
-                    .LSE => .RCC_USART3CLKSOURCE_LSE,
+                    .HSI => .RCC_USART3CLKSOURCE_HSI,
                 };
             }
         };
@@ -489,16 +489,16 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_PLLSRC {
                 return switch (self) {
+                    .RCC_PLLSOURCE_HSI => .HSI_Div_PREDIV,
                     .RCC_PLLSOURCE_HSE => .HSE_Div_PREDIV,
                     .RCC_PLLSOURCE_HSI48 => .HSI48_Div_PREDIV,
-                    .RCC_PLLSOURCE_HSI => .HSI_Div_PREDIV,
                 };
             }
             pub fn from_enum(item: RCC_PLLSRC) anyerror!@This() {
                 return switch (item) {
+                    .HSI_Div_PREDIV => .RCC_PLLSOURCE_HSI,
                     .HSE_Div_PREDIV => .RCC_PLLSOURCE_HSE,
                     .HSI48_Div_PREDIV => .RCC_PLLSOURCE_HSI48,
-                    .HSI_Div_PREDIV => .RCC_PLLSOURCE_HSI,
                     else => return comptime_fail_or_error(
                         error.UnmappedListItem,
                         "{s} - {s} cannot be mapped to {s}List",
@@ -529,41 +529,41 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             pub fn to_enum(self: @This()) anyerror!RCC_PREDIV {
                 return switch (self) {
                     .RCC_PREDIV_DIV12 => .Div12,
-                    .RCC_PREDIV_DIV5 => .Div5,
-                    .RCC_PREDIV_DIV9 => .Div9,
-                    .RCC_PREDIV_DIV15 => .Div15,
-                    .RCC_PREDIV_DIV11 => .Div11,
-                    .RCC_PREDIV_DIV10 => .Div10,
-                    .RCC_PREDIV_DIV14 => .Div14,
-                    .RCC_PREDIV_DIV8 => .Div8,
-                    .RCC_PREDIV_DIV1 => .Div1,
-                    .RCC_PREDIV_DIV13 => .Div13,
-                    .RCC_PREDIV_DIV16 => .Div16,
-                    .RCC_PREDIV_DIV2 => .Div2,
-                    .RCC_PREDIV_DIV3 => .Div3,
-                    .RCC_PREDIV_DIV6 => .Div6,
-                    .RCC_PREDIV_DIV7 => .Div7,
                     .RCC_PREDIV_DIV4 => .Div4,
+                    .RCC_PREDIV_DIV8 => .Div8,
+                    .RCC_PREDIV_DIV14 => .Div14,
+                    .RCC_PREDIV_DIV16 => .Div16,
+                    .RCC_PREDIV_DIV9 => .Div9,
+                    .RCC_PREDIV_DIV5 => .Div5,
+                    .RCC_PREDIV_DIV7 => .Div7,
+                    .RCC_PREDIV_DIV13 => .Div13,
+                    .RCC_PREDIV_DIV3 => .Div3,
+                    .RCC_PREDIV_DIV2 => .Div2,
+                    .RCC_PREDIV_DIV1 => .Div1,
+                    .RCC_PREDIV_DIV11 => .Div11,
+                    .RCC_PREDIV_DIV6 => .Div6,
+                    .RCC_PREDIV_DIV15 => .Div15,
+                    .RCC_PREDIV_DIV10 => .Div10,
                 };
             }
             pub fn from_enum(item: RCC_PREDIV) anyerror!@This() {
                 return switch (item) {
                     .Div12 => .RCC_PREDIV_DIV12,
-                    .Div5 => .RCC_PREDIV_DIV5,
-                    .Div9 => .RCC_PREDIV_DIV9,
-                    .Div15 => .RCC_PREDIV_DIV15,
-                    .Div11 => .RCC_PREDIV_DIV11,
-                    .Div10 => .RCC_PREDIV_DIV10,
-                    .Div14 => .RCC_PREDIV_DIV14,
-                    .Div8 => .RCC_PREDIV_DIV8,
-                    .Div1 => .RCC_PREDIV_DIV1,
-                    .Div13 => .RCC_PREDIV_DIV13,
-                    .Div16 => .RCC_PREDIV_DIV16,
-                    .Div2 => .RCC_PREDIV_DIV2,
-                    .Div3 => .RCC_PREDIV_DIV3,
-                    .Div6 => .RCC_PREDIV_DIV6,
-                    .Div7 => .RCC_PREDIV_DIV7,
                     .Div4 => .RCC_PREDIV_DIV4,
+                    .Div8 => .RCC_PREDIV_DIV8,
+                    .Div14 => .RCC_PREDIV_DIV14,
+                    .Div16 => .RCC_PREDIV_DIV16,
+                    .Div9 => .RCC_PREDIV_DIV9,
+                    .Div5 => .RCC_PREDIV_DIV5,
+                    .Div7 => .RCC_PREDIV_DIV7,
+                    .Div13 => .RCC_PREDIV_DIV13,
+                    .Div3 => .RCC_PREDIV_DIV3,
+                    .Div2 => .RCC_PREDIV_DIV2,
+                    .Div1 => .RCC_PREDIV_DIV1,
+                    .Div11 => .RCC_PREDIV_DIV11,
+                    .Div6 => .RCC_PREDIV_DIV6,
+                    .Div15 => .RCC_PREDIV_DIV15,
+                    .Div10 => .RCC_PREDIV_DIV10,
                 };
             }
             pub fn get(self: @This()) !f32 {
@@ -607,40 +607,40 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_PLLMUL {
                 return switch (self) {
-                    .RCC_PLL_MUL3 => .Mul3,
-                    .RCC_PLL_MUL14 => .Mul14,
-                    .RCC_PLL_MUL16 => .Mul16,
-                    .RCC_PLL_MUL9 => .Mul9,
-                    .RCC_PLL_MUL7 => .Mul7,
-                    .RCC_PLL_MUL2 => .Mul2,
-                    .RCC_PLL_MUL10 => .Mul10,
-                    .RCC_PLL_MUL11 => .Mul11,
-                    .RCC_PLL_MUL8 => .Mul8,
-                    .RCC_PLL_MUL13 => .Mul13,
-                    .RCC_PLL_MUL15 => .Mul15,
-                    .RCC_PLL_MUL12 => .Mul12,
-                    .RCC_PLL_MUL5 => .Mul5,
-                    .RCC_PLL_MUL6 => .Mul6,
                     .RCC_PLL_MUL4 => .Mul4,
+                    .RCC_PLL_MUL10 => .Mul10,
+                    .RCC_PLL_MUL7 => .Mul7,
+                    .RCC_PLL_MUL14 => .Mul14,
+                    .RCC_PLL_MUL9 => .Mul9,
+                    .RCC_PLL_MUL13 => .Mul13,
+                    .RCC_PLL_MUL5 => .Mul5,
+                    .RCC_PLL_MUL8 => .Mul8,
+                    .RCC_PLL_MUL11 => .Mul11,
+                    .RCC_PLL_MUL16 => .Mul16,
+                    .RCC_PLL_MUL6 => .Mul6,
+                    .RCC_PLL_MUL3 => .Mul3,
+                    .RCC_PLL_MUL12 => .Mul12,
+                    .RCC_PLL_MUL2 => .Mul2,
+                    .RCC_PLL_MUL15 => .Mul15,
                 };
             }
             pub fn from_enum(item: RCC_PLLMUL) anyerror!@This() {
                 return switch (item) {
-                    .Mul3 => .RCC_PLL_MUL3,
-                    .Mul14 => .RCC_PLL_MUL14,
-                    .Mul16 => .RCC_PLL_MUL16,
-                    .Mul9 => .RCC_PLL_MUL9,
-                    .Mul7 => .RCC_PLL_MUL7,
-                    .Mul2 => .RCC_PLL_MUL2,
-                    .Mul10 => .RCC_PLL_MUL10,
-                    .Mul11 => .RCC_PLL_MUL11,
-                    .Mul8 => .RCC_PLL_MUL8,
-                    .Mul13 => .RCC_PLL_MUL13,
-                    .Mul15 => .RCC_PLL_MUL15,
-                    .Mul12 => .RCC_PLL_MUL12,
-                    .Mul5 => .RCC_PLL_MUL5,
-                    .Mul6 => .RCC_PLL_MUL6,
                     .Mul4 => .RCC_PLL_MUL4,
+                    .Mul10 => .RCC_PLL_MUL10,
+                    .Mul7 => .RCC_PLL_MUL7,
+                    .Mul14 => .RCC_PLL_MUL14,
+                    .Mul9 => .RCC_PLL_MUL9,
+                    .Mul13 => .RCC_PLL_MUL13,
+                    .Mul5 => .RCC_PLL_MUL5,
+                    .Mul8 => .RCC_PLL_MUL8,
+                    .Mul11 => .RCC_PLL_MUL11,
+                    .Mul16 => .RCC_PLL_MUL16,
+                    .Mul6 => .RCC_PLL_MUL6,
+                    .Mul3 => .RCC_PLL_MUL3,
+                    .Mul12 => .RCC_PLL_MUL12,
+                    .Mul2 => .RCC_PLL_MUL2,
+                    .Mul15 => .RCC_PLL_MUL15,
                 };
             }
             pub fn get(self: @This()) !f32 {
@@ -683,14 +683,14 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!FLASH_LATENCY {
                 return switch (self) {
-                    .FLASH_LATENCY_0 => .WS0,
                     .FLASH_LATENCY_1 => .WS1,
+                    .FLASH_LATENCY_0 => .WS0,
                 };
             }
             pub fn from_enum(item: FLASH_LATENCY) anyerror!@This() {
                 return switch (item) {
-                    .WS0 => .FLASH_LATENCY_0,
                     .WS1 => .FLASH_LATENCY_1,
+                    .WS0 => .FLASH_LATENCY_0,
                 };
             }
         };
@@ -729,16 +729,16 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
 
             pub fn to_enum(self: @This()) anyerror!RCC_LSEDRV {
                 return switch (self) {
-                    .RCC_LSEDRIVE_LOW => .Low,
                     .RCC_LSEDRIVE_HIGH => .High,
+                    .RCC_LSEDRIVE_LOW => .Low,
                     .RCC_LSEDRIVE_MEDIUMLOW => .MediumLow,
                     .RCC_LSEDRIVE_MEDIUMHIGH => .MediumHigh,
                 };
             }
             pub fn from_enum(item: RCC_LSEDRV) anyerror!@This() {
                 return switch (item) {
-                    .Low => .RCC_LSEDRIVE_LOW,
                     .High => .RCC_LSEDRIVE_HIGH,
+                    .Low => .RCC_LSEDRIVE_LOW,
                     .MediumLow => .RCC_LSEDRIVE_MEDIUMLOW,
                     .MediumHigh => .RCC_LSEDRIVE_MEDIUMHIGH,
                 };
