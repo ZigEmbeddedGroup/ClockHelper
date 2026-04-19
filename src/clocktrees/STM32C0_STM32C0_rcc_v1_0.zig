@@ -2772,6 +2772,41 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LSEUsed = LSEUsedValue != 0;
             ref_out.flags.EnableCSSLSE = EnableCSSLSEValue == .true;
             ref_out.flags.EnbaleCSS = EnbaleCSSValue == .true;
+            ref_out.flags.HSEByPass = config.flags.HSEByPass;
+            ref_out.flags.HSEOscillator = config.flags.HSEOscillator;
+            ref_out.flags.LSEByPass = config.flags.LSEByPass;
+            ref_out.flags.LSEOscillator = config.flags.LSEOscillator;
+            ref_out.flags.MCOConfig = config.flags.MCOConfig;
+            ref_out.flags.MCO2Config = config.flags.MCO2Config;
+            ref_out.flags.LSCOConfig = config.flags.LSCOConfig;
+            ref_out.flags.AudioClockConfig = config.flags.AudioClockConfig;
+            ref_out.flags.EnableCSS = config.flags.EnableCSS;
+            ref_out.flags.I2C1_Used = config.flags.I2C1_Used;
+            ref_out.flags.SPI1_Used = config.flags.SPI1_Used;
+            ref_out.flags.I2S1_Used = config.flags.I2S1_Used;
+            ref_out.flags.RTC_Used = config.flags.RTC_Used;
+            ref_out.flags.IWDG_Used = config.flags.IWDG_Used;
+            ref_out.flags.USART1_Used = config.flags.USART1_Used;
+            ref_out.flags.RCC_SYSCLKSOURCE_HSE = config.flags.RCC_SYSCLKSOURCE_HSE;
+            ref_out.flags.RCC_MCO2SOURCE_LSE = config.flags.RCC_MCO2SOURCE_LSE;
+            ref_out.flags.RCC_MCO1SOURCE_LSE = config.flags.RCC_MCO1SOURCE_LSE;
+            ref_out.flags.TIM2 = config.flags.TIM2;
+            ref_out.flags.Semaphore_TIM2_L4_ETR_REMAPTIM2 = config.flags.Semaphore_TIM2_L4_ETR_REMAPTIM2;
+            ref_out.flags.SEM2RCC_LSE_REQUIRED_TIM2 = config.flags.SEM2RCC_LSE_REQUIRED_TIM2;
+            ref_out.flags.SEM2RCC_LSE_REQUIRED1_TIM16 = config.flags.SEM2RCC_LSE_REQUIRED1_TIM16;
+            ref_out.flags.TIM16 = config.flags.TIM16;
+            ref_out.flags.Semaphore_input_Channel1TIM16 = config.flags.Semaphore_input_Channel1TIM16;
+            ref_out.flags.RCC_SYSCLKSOURCE_LSE = config.flags.RCC_SYSCLKSOURCE_LSE;
+            ref_out.flags.ADC1_USED = config.flags.ADC1_USED;
+            ref_out.flags.RCC_RTCCLKSOURCE_LSE = config.flags.RCC_RTCCLKSOURCE_LSE;
+            ref_out.flags.RCC_RTCCLKSOURCE_LSI = config.flags.RCC_RTCCLKSOURCE_LSI;
+            ref_out.flags.RCC_MCO2SOURCE_HSI = config.flags.RCC_MCO2SOURCE_HSI;
+            ref_out.flags.RCC_APB1_DIV1 = config.flags.RCC_APB1_DIV1;
+            ref_out.flags.SEM2RCC_MCO_REQUIRED_TIM17 = config.flags.SEM2RCC_MCO_REQUIRED_TIM17;
+            ref_out.flags.TIM17 = config.flags.TIM17;
+            ref_out.flags.Semaphore_input_Channel1TIM17 = config.flags.Semaphore_input_Channel1TIM17;
+            ref_out.flags.RCC_MCO1SOURCE_HSI = config.flags.RCC_MCO1SOURCE_HSI;
+            ref_out.flags.RCC_SYSCLKSOURCE_HSI = config.flags.RCC_SYSCLKSOURCE_HSI;
 
             return CubemxTreeOutput{
                 .clock = out,

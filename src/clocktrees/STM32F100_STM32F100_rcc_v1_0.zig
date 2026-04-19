@@ -2158,6 +2158,33 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.LSIUsed = LSIUsedValue != 0;
             ref_out.flags.HSIUsed = HSIUsedValue != 0;
             ref_out.flags.EnbaleCSS = EnbaleCSSValue == .true;
+            ref_out.flags.HSEByPass = config.flags.HSEByPass;
+            ref_out.flags.HSEOscillator = config.flags.HSEOscillator;
+            ref_out.flags.LSEByPass = config.flags.LSEByPass;
+            ref_out.flags.LSEOscillator = config.flags.LSEOscillator;
+            ref_out.flags.MCOConfig = config.flags.MCOConfig;
+            ref_out.flags.RTCUsed_ForRCC = config.flags.RTCUsed_ForRCC;
+            ref_out.flags.IWDGUsed_ForRCC = config.flags.IWDGUsed_ForRCC;
+            ref_out.flags.FSMCUsed_ForRCC = config.flags.FSMCUsed_ForRCC;
+            ref_out.flags.USE_ADC1 = config.flags.USE_ADC1;
+            ref_out.flags.MCOUsed_ForRCC = config.flags.MCOUsed_ForRCC;
+            ref_out.flags.EnableCSS = config.flags.EnableCSS;
+            ref_out.flags.EnableCSSLSE = config.flags.EnableCSSLSE;
+            ref_out.flags.RCC_MCO1SOURCE_HSI = config.flags.RCC_MCO1SOURCE_HSI;
+            ref_out.flags.RCC_PLLSOURCE_HSI_DIV2 = config.flags.RCC_PLLSOURCE_HSI_DIV2;
+            ref_out.flags.Semaphore_input_Channel4TIM5 = config.flags.Semaphore_input_Channel4TIM5;
+            ref_out.flags.TIM5 = config.flags.TIM5;
+            ref_out.flags.SEM2RCC_LSI_REQUIRED_TIM5 = config.flags.SEM2RCC_LSI_REQUIRED_TIM5;
+            ref_out.flags.RCC_MCO1SOURCE_HSE = config.flags.RCC_MCO1SOURCE_HSE;
+            ref_out.flags.RCC_SYSCLKSOURCE_HSE = config.flags.RCC_SYSCLKSOURCE_HSE;
+            ref_out.flags.RCC_PLLSOURCE_HSE = config.flags.RCC_PLLSOURCE_HSE;
+            ref_out.flags.RCC_RTC_Clock_Source = config.flags.RCC_RTC_Clock_Source;
+            ref_out.flags.RCC_RTCCLKSOURCE_LSE = config.flags.RCC_RTCCLKSOURCE_LSE;
+            ref_out.flags.RCC_RTCCLKSOURCE_LSI = config.flags.RCC_RTCCLKSOURCE_LSI;
+            ref_out.flags.RCC_MCO1SOURCE_PLLCLK = config.flags.RCC_MCO1SOURCE_PLLCLK;
+            ref_out.flags.RCC_HCLK_DIV1 = config.flags.RCC_HCLK_DIV1;
+            ref_out.flags.RCC_SYSCLKSOURCE_HSI = config.flags.RCC_SYSCLKSOURCE_HSI;
+            ref_out.flags.RCC_SYSCLKSOURCE_PLLCLK = config.flags.RCC_SYSCLKSOURCE_PLLCLK;
 
             return CubemxTreeOutput{
                 .clock = out,

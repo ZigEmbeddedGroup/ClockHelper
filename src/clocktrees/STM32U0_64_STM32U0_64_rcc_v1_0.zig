@@ -4851,6 +4851,38 @@ pub fn ClockTree(comptime mcu_data: std.StaticStringMap(void)) type {
             ref_out.flags.HSIUsed = HSIUsedValue != 0;
             ref_out.flags.EnbaleCSS = EnbaleCSSValue == .true;
             ref_out.flags.HSI48Used = HSI48UsedValue != 0;
+            ref_out.flags.HSEByPass = config.flags.HSEByPass;
+            ref_out.flags.HSEOscillator = config.flags.HSEOscillator;
+            ref_out.flags.LSEByPass = config.flags.LSEByPass;
+            ref_out.flags.LSEOscillator = config.flags.LSEOscillator;
+            ref_out.flags.LSEByPassRTC = config.flags.LSEByPassRTC;
+            ref_out.flags.LSEOscillatorRTC = config.flags.LSEOscillatorRTC;
+            ref_out.flags.MCOConfig = config.flags.MCOConfig;
+            ref_out.flags.MCO2Config = config.flags.MCO2Config;
+            ref_out.flags.LSCOConfig = config.flags.LSCOConfig;
+            ref_out.flags.ADC1_Used = config.flags.ADC1_Used;
+            ref_out.flags.RNG_Used = config.flags.RNG_Used;
+            ref_out.flags.USB_Used = config.flags.USB_Used;
+            ref_out.flags.EnableCSS = config.flags.EnableCSS;
+            ref_out.flags.I2C3_Used = config.flags.I2C3_Used;
+            ref_out.flags.I2C1_Used = config.flags.I2C1_Used;
+            ref_out.flags.LPUART2_Used = config.flags.LPUART2_Used;
+            ref_out.flags.RTC_Used = config.flags.RTC_Used;
+            ref_out.flags.LCD_Used = config.flags.LCD_Used;
+            ref_out.flags.IWDG_Used = config.flags.IWDG_Used;
+            ref_out.flags.USART1_Used = config.flags.USART1_Used;
+            ref_out.flags.USART2_Used = config.flags.USART2_Used;
+            ref_out.flags.LPUART1_Used = config.flags.LPUART1_Used;
+            ref_out.flags.LPTIM1_Used = config.flags.LPTIM1_Used;
+            ref_out.flags.LPTIM2_Used = config.flags.LPTIM2_Used;
+            ref_out.flags.MCOC2onfig = config.flags.MCOC2onfig;
+            ref_out.flags.RTC_WAKEUP_INTERRUPT = config.flags.RTC_WAKEUP_INTERRUPT;
+            ref_out.flags.RCC_RTCCLKSOURCE_LSE = config.flags.RCC_RTCCLKSOURCE_LSE;
+            ref_out.flags.RCC_RTCCLKSOURCE_LSI = config.flags.RCC_RTCCLKSOURCE_LSI;
+            ref_out.flags.RCC_HCLK_DIV1 = config.flags.RCC_HCLK_DIV1;
+            ref_out.flags.TIM15 = config.flags.TIM15;
+            ref_out.flags.TIM1 = config.flags.TIM1;
+            ref_out.flags.USBCLKSOURCE_PLL = config.flags.USBCLKSOURCE_PLL;
 
             return CubemxTreeOutput{
                 .clock = out,
